@@ -1,0 +1,26 @@
+{
+  "cv_macro_f1_mean": 0.970846391100381,
+  "cv_macro_f1_sd": 0.018110434716845765,
+  "folds": [
+    0.9370193729665779,
+    0.9691054034934974,
+    0.9791666666666667,
+    0.9895788102475033,
+    0.9793617021276595
+  ],
+  "args": {
+    "mode": "cv",
+    "model": "runs/geberta/stage1/model",
+    "output": "runs/geberta/cv",
+    "augment_copies": 15,
+    "loss": "weighted_ce",
+    "gamma": 2.0,
+    "epochs": 8,
+    "lr": 2e-05,
+    "batch": 32,
+    "max_len": 128,
+    "seed": 42,
+    "target_accuracy": 0.97,
+    "no_fp16": false
+  }
+}

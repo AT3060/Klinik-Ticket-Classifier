@@ -1,14 +1,43 @@
 {
-  "active": "1.0.0",
+  "active": "2.0.0",
   "versions": {
     "1.0.0": {
       "source": "hf://Areftawana3/klinik-ticket-classifier-geberta-int8",
       "path": "models/1.0.0",
       "sha256": null,
-      "policy": {"min_confidence": 0.5, "min_margin": 0.0, "temperature": 1.0},
+      "policy": {
+        "min_confidence": 0.5,
+        "min_margin": 0.0,
+        "temperature": 1.0
+      },
       "metrics": {},
       "created": "2026-09-23",
-      "notes": "v1 model, trained on the v1 data. Thresholds were not chosen on a validation split. Kept for rollback only; replace with 2.0.0 after retraining on the v2 data."
+      "notes": "v1 model, trained on the v1 data; thresholds not chosen on a validation split. Private, not distributed; listed only to show the rollback mechanism."
+    },
+    "2.0.0": {
+      "source": "hf://Areftawana3/klinik-ticket-classifier-v2-int8@7c9f5b9eab9e25d6bdd47d35d95e2d101dbc5e93",
+      "path": "models/2.0.0",
+      "sha256": "bf5f173b5b431e5f272c129c7415d130782c919fdf87354107f5931e18d1d016",
+      "policy": {
+        "min_confidence": 0.9805,
+        "min_margin": 0.0,
+        "temperature": 1.4545964291371294
+      },
+      "metrics": {
+        "test_macro_f1": 0.975,
+        "test_macro_f1_ci95": [
+          0.9411,
+          1.0
+        ],
+        "test_macro_f1_int8": 0.975,
+        "test_auto_rate": 0.833,
+        "test_accuracy_on_auto": 1.0,
+        "out_of_scope_sent_to_review": 0.775,
+        "ambiguous_acceptable_or_review": 1.0,
+        "latency_ms_int8": 45.67
+      },
+      "created": "2026-12-13",
+      "notes": "v2 data (600 tickets), grouped split, two-stage GeBERTa-base, CE loss; threshold chosen on validation with 10% review budget."
     }
   }
 }

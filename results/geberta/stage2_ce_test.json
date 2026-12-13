@@ -1,0 +1,179 @@
+{
+  "name": "stage2_ce_test",
+  "n": 120,
+  "macro_f1": 0.975,
+  "macro_f1_ci95": [
+    0.9411,
+    1.0
+  ],
+  "accuracy": 0.975,
+  "accuracy_ci95": [
+    0.9417,
+    1.0
+  ],
+  "per_class": [
+    {
+      "label": "Hardware",
+      "precision": 0.967,
+      "recall": 0.967,
+      "f1": 0.967,
+      "support": 30
+    },
+    {
+      "label": "Software/Kliniksystem",
+      "precision": 0.968,
+      "recall": 1.0,
+      "f1": 0.984,
+      "support": 30
+    },
+    {
+      "label": "Access/Identity",
+      "precision": 1.0,
+      "recall": 0.967,
+      "f1": 0.983,
+      "support": 30
+    },
+    {
+      "label": "Netzwerk",
+      "precision": 0.967,
+      "recall": 0.967,
+      "f1": 0.967,
+      "support": 30
+    }
+  ],
+  "confusion_matrix": {
+    "labels": [
+      "Hardware",
+      "Software/Kliniksystem",
+      "Access/Identity",
+      "Netzwerk"
+    ],
+    "rows_gold_cols_pred": [
+      [
+        29,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        30,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        29,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        29
+      ]
+    ]
+  },
+  "by_style": {
+    "abbreviation": {
+      "n": 3,
+      "accuracy": 1.0
+    },
+    "colloquial": {
+      "n": 8,
+      "accuracy": 1.0
+    },
+    "hard": {
+      "n": 5,
+      "accuracy": 1.0
+    },
+    "standard": {
+      "n": 104,
+      "accuracy": 0.971
+    }
+  },
+  "coverage_curve": [
+    {
+      "threshold": 0.0,
+      "coverage": 1.0,
+      "accuracy_on_auto": 0.975,
+      "n_auto": 120
+    },
+    {
+      "threshold": 0.4,
+      "coverage": 1.0,
+      "accuracy_on_auto": 0.975,
+      "n_auto": 120
+    },
+    {
+      "threshold": 0.5,
+      "coverage": 1.0,
+      "accuracy_on_auto": 0.975,
+      "n_auto": 120
+    },
+    {
+      "threshold": 0.6,
+      "coverage": 1.0,
+      "accuracy_on_auto": 0.975,
+      "n_auto": 120
+    },
+    {
+      "threshold": 0.7,
+      "coverage": 1.0,
+      "accuracy_on_auto": 0.975,
+      "n_auto": 120
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.983,
+      "accuracy_on_auto": 0.983,
+      "n_auto": 118
+    },
+    {
+      "threshold": 0.9,
+      "coverage": 0.975,
+      "accuracy_on_auto": 0.983,
+      "n_auto": 117
+    },
+    {
+      "threshold": 0.95,
+      "coverage": 0.967,
+      "accuracy_on_auto": 0.983,
+      "n_auto": 116
+    }
+  ],
+  "ece": 0.0077,
+  "errors": [
+    {
+      "id": "t0249",
+      "text": "Die USV im Serverraum der Radiologie piept dauerhaft.",
+      "gold": "Hardware",
+      "pred": "Netzwerk",
+      "confidence": 0.978
+    },
+    {
+      "id": "t0421",
+      "text": "Der Zwei-Faktor-Code wird auf meinem neuen Handy nicht angezeigt.",
+      "gold": "Access/Identity",
+      "pred": "Software/Kliniksystem",
+      "confidence": 0.955
+    },
+    {
+      "id": "t0571",
+      "text": "Mehrere Access Points im Neubau blinken rot.",
+      "gold": "Netzwerk",
+      "pred": "Hardware",
+      "confidence": 0.787
+    }
+  ],
+  "policy": {
+    "min_confidence": 0.9805,
+    "min_margin": 0.0,
+    "temperature": 1.4545964291371294,
+    "auto_rate": 0.833,
+    "accuracy_on_auto": 1.0,
+    "errors_auto_routed": 0,
+    "errors_sent_to_review": 3
+  }
+}

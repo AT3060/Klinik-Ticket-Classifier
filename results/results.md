@@ -4,6 +4,17 @@
 |---|---|---|---|---|---|---|---|
 | tfidf_word + LogReg | 0.819 ± 0.025 | 0.798 [0.719, 0.868] | 0.800 | 12% | 1.0 | 95% | 100% |
 | tfidf_word_char + LogReg | 0.871 ± 0.013 | 0.925 [0.873, 0.967] | 0.925 | 61% | 1.0 | 88% | 100% |
+| geberta (ce) | – | 0.975 [0.941, 1.000] | 0.975 | 83% | 1.0 | 78% | 100% |
+| geberta (focal) | – | 0.967 [0.931, 0.993] | 0.967 | 84% | 0.99 | 88% | 100% |
+| geberta (weighted_ce) | 0.971 ± 0.018 | 0.967 [0.929, 0.993] | 0.967 | 90% | 0.991 | 72% | 97% |
+
+## Quantization – geberta
+
+| Variant | Size (MB) | Test macro-F1 | Latency (ms, 1 ticket, 2 CPU threads) |
+|---|---|---|---|
+| pytorch_fp32 | 531.1 | 0.975 | 221.28 |
+| onnx_fp32 | 531.9 | 0.975 | 58.41 |
+| onnx_int8 | 137.4 | 0.975 | 45.67 |
 
 ## Priority rules (gold labels per labelling guidelines)
 

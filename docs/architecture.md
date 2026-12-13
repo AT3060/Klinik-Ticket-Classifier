@@ -17,7 +17,7 @@ flowchart TB
   subgraph train["Training (scripts/train.py, GPU)"]
     T1 --> ST1[stage 1: GeBERTa-base<br/>general IT-ticket language]
     TR --> AUG[augment ×15<br/>train split only]
-    AUG --> ST2[stage 2: hospital domain<br/>weighted CE / focal / CE]
+    AUG --> ST2[stage 2: hospital domain<br/>CE (deployed) / weighted CE / focal]
     ST1 --> ST2
     VA --> ES[early stopping]
     ES --> ST2
@@ -69,8 +69,10 @@ flowchart LR
 A classifier always outputs one of its four labels, also for "Die Heizung ist kalt". The service therefore
 returns `decision = auto | review | invalid`. Only `auto` tickets are routed without a human; the thresholds
 (top-1 probability and margin to top-2, after temperature scaling) are chosen on the validation split so that
-at least 97 % of auto-routed validation tickets are correct, and their real effect is then measured on the
-test, out-of-scope and ambiguous sets.
+at least 97 % of auto-routed validation tickets are correct **and** at least 10 % of validation tickets (the
+least confident) go to review (review budget). Their real effect is then measured on the test, out-of-scope and
+ambiguous sets. Without the budget, a well-fitted model meets the accuracy target on every validation ticket and
+nothing is ever held back; in the first GPU run that let all 40 out-of-scope tickets through.
 
 ## Why priority is rule-based
 

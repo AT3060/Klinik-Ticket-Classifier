@@ -53,6 +53,9 @@ version number is refused.
 
 ## Current state
 
-- `1.0.0`: the v1 model, trained on the v1 data. Kept private and only for rollback; its thresholds were not
-  chosen on a validation split.
-- `2.0.0`: to be produced by the notebook on the v2 data (600 tickets, grouped split).
+- `2.0.0` (**active**): two-stage GeBERTa-base, CE loss, trained on the v2 data (600 tickets, grouped split),
+  int8 ONNX, pinned to commit `7c9f5b9` of `Areftawana3/klinik-ticket-classifier-v2-int8`. Threshold 0.9805
+  after temperature 1.45, chosen on validation with a 10 % review budget. Test macro-F1 0.975, 83 % auto-routed
+  with 0 errors, 31 of 40 out-of-scope tickets sent to review.
+- `1.0.0`: the v1 model, trained on the v1 data. Private, not distributed; listed only to show rollback. Its
+  thresholds were not chosen on a validation split.

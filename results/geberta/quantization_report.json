@@ -1,0 +1,17 @@
+{
+  "pytorch_fp32": {
+    "size_mb": 531.1,
+    "test_macro_f1": 0.975,
+    "latency_ms_single_ticket": 221.28
+  },
+  "onnx_fp32": {
+    "size_mb": 531.9,
+    "test_macro_f1": 0.975,
+    "latency_ms_single_ticket": 58.41
+  },
+  "onnx_int8": {
+    "size_mb": 137.4,
+    "test_macro_f1": 0.975,
+    "latency_ms_single_ticket": 45.67
+  }
+}

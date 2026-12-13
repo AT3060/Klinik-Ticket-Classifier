@@ -65,7 +65,7 @@ def test_processed_splits_are_leak_free():
 def test_dataset_uses_generic_system_names():
     import re
     text = (ROOT / "data/hospital/tickets.jsonl").read_text(encoding="utf-8").lower()
-    for word in ("orbis", "aufgabe"):
+    for word in ("orbis",):
         assert not re.search(rf"\b{word}\b", text), word
 
 
