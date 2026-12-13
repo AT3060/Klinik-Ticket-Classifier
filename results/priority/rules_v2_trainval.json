@@ -1,0 +1,580 @@
+{
+  "name": "rules_v2_trainval",
+  "n": 480,
+  "macro_f1": 0.6936,
+  "macro_f1_ci95": [
+    0.6497,
+    0.7362
+  ],
+  "exact_accuracy": 0.6854,
+  "within_one_level": 0.9521,
+  "under_triage_rate": 0.1375,
+  "over_triage_rate": 0.1771,
+  "critical_recall": 0.8871,
+  "critical_missed_by_two_or_more_levels": 1,
+  "per_class": [
+    {
+      "label": "Low",
+      "precision": 0.641,
+      "recall": 0.7,
+      "f1": 0.669,
+      "support": 120
+    },
+    {
+      "label": "Medium",
+      "precision": 0.743,
+      "recall": 0.667,
+      "f1": 0.703,
+      "support": 186
+    },
+    {
+      "label": "High",
+      "precision": 0.623,
+      "recall": 0.589,
+      "f1": 0.606,
+      "support": 112
+    },
+    {
+      "label": "Critical",
+      "precision": 0.724,
+      "recall": 0.887,
+      "f1": 0.797,
+      "support": 62
+    }
+  ],
+  "confusion_matrix": {
+    "labels": [
+      "Low",
+      "Medium",
+      "High",
+      "Critical"
+    ],
+    "rows_gold_cols_pred": [
+      [
+        84,
+        30,
+        6,
+        0
+      ],
+      [
+        32,
+        124,
+        28,
+        2
+      ],
+      [
+        14,
+        13,
+        66,
+        19
+      ],
+      [
+        1,
+        0,
+        6,
+        55
+      ]
+    ]
+  },
+  "deciding_rule_counts": {
+    "default": 62,
+    "user_blocked": 62,
+    "workstation_failure": 43,
+    "request": 43,
+    "core_system_down": 36,
+    "core_system_impaired": 28,
+    "critical_place_failure": 26,
+    "peripheral_issue": 26,
+    "network_issue": 21,
+    "unit_network_failure": 21,
+    "clinical_admin_issue": 19,
+    "patient_system_issue": 18,
+    "critical_place_network_down": 11,
+    "patient_system_failure": 10,
+    "patient_data_integrity": 10,
+    "safety_hazard": 10,
+    "site_wide_outage": 9,
+    "critical_place_during_procedure": 5,
+    "medication_id_failure": 5,
+    "outage": 4,
+    "failure_many_users": 4,
+    "emergency_access_blocked": 4,
+    "security_incident": 2,
+    "critical_place_outage": 1
+  },
+  "under_triage_by_rule": {
+    "default": 34,
+    "request": 7,
+    "peripheral_issue": 6,
+    "patient_system_issue": 6,
+    "workstation_failure": 3,
+    "unit_network_failure": 3,
+    "network_issue": 3,
+    "core_system_impaired": 3,
+    "user_blocked": 1
+  },
+  "under_triaged": [
+    {
+      "id": "t0037",
+      "text": "Pflegedokumentation speichert Einträge doppelt.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0054",
+      "text": "Bitte Berechtigung für Station 5 im KIS freischalten.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "request"
+    },
+    {
+      "id": "t0071",
+      "text": "Single Sign-On funktioniert nicht, muss mich überall einzeln anmelden.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0096",
+      "text": "Datenübertragung ins Rechenzentrum extrem langsam.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0115",
+      "text": "Der Etikettendrucker für Blutproben zieht das Papier schief ein.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "peripheral_issue"
+    },
+    {
+      "id": "t0123",
+      "text": "Die Anwendung zur digitalen Pflegedokumentation übernimmt gespeicherte Einträge nicht.",
+      "gold": "High",
+      "rules": "Medium",
+      "rule": "patient_system_issue"
+    },
+    {
+      "id": "t0136",
+      "text": "Mehrere Rechner auf der Station verlieren gleichzeitig ihre LAN-Verbindung.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0138",
+      "text": "Der Zugriff auf den internen DNS-Dienst schlägt aus dem Laborbereich fehl.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0139",
+      "text": "Die automatische DHCP-Zuweisung funktioniert auf mehreren Geräten nicht.",
+      "gold": "High",
+      "rules": "Medium",
+      "rule": "workstation_failure"
+    },
+    {
+      "id": "t0145",
+      "text": "Die Netzwerkverbindung zwischen dem Labor und dem zentralen Klinikserver fällt wiederholt aus.",
+      "gold": "Critical",
+      "rules": "High",
+      "rule": "unit_network_failure"
+    },
+    {
+      "id": "t0151",
+      "text": "Maus und Tastatur am Aufnahmeplatz ohne Funktion.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "peripheral_issue"
+    },
+    {
+      "id": "t0175",
+      "text": "Server nicht erreichbar, Zeitüberschreitung.",
+      "gold": "High",
+      "rules": "Medium",
+      "rule": "network_issue"
+    },
+    {
+      "id": "t0183",
+      "text": "Beim Klick auf 'Befund freigeben' passiert nichts, die Sanduhr dreht sich ewig.",
+      "gold": "High",
+      "rules": "Medium",
+      "rule": "patient_system_issue"
+    },
+    {
+      "id": "t0194",
+      "text": "Im Neubau überall nur ein Balken Empfang am Tablet.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0196",
+      "text": "Homeoffice: der Tunnel baut sich nicht auf.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0237",
+      "text": "Tastatur am Pflegestützpunkt nach Kaffee-Unfall ohne Funktion.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "peripheral_issue"
+    },
+    {
+      "id": "t0238",
+      "text": "Kaffee über die Tastatur gekippt, jetzt geht gar nichts mehr.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "peripheral_issue"
+    },
+    {
+      "id": "t0257",
+      "text": "Der Lautsprecher am Rufsystem-Rechner der Station 3 gibt keinen Ton.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "peripheral_issue"
+    },
+    {
+      "id": "t0285",
+      "text": "Der Monitor am Befundungsplatz der Radiologie zeigt Farbverfälschungen.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0303",
+      "text": "Das Ding für die Gesundheitskarte blinkt nur noch rot.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0355",
+      "text": "Der Dienstplan zeigt für nächste Woche keine Nachtdienste an.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "request"
+    },
+    {
+      "id": "t0371",
+      "text": "Die Anwendung für die Bettendisposition zeigt freie Betten als belegt an.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0372",
+      "text": "Bettenplanung: freie Betten erscheinen als belegt.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0383",
+      "text": "Der Virenscanner meldet bei jedem Start eine Datei aus dem Diktatordner.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0392",
+      "text": "Die Pathologie-Software kann keine Schnitte mehr dem Fall zuordnen.",
+      "gold": "High",
+      "rules": "Medium",
+      "rule": "patient_system_issue"
+    },
+    {
+      "id": "t0393",
+      "text": "Bei der Visite erscheinen im Tablet veraltete Laborwerte von gestern.",
+      "gold": "High",
+      "rules": "Medium",
+      "rule": "patient_system_issue"
+    },
+    {
+      "id": "t0428",
+      "text": "Der Notfallzugang für das KIS (Break-Glass) funktioniert in der ZNA nicht.",
+      "gold": "Critical",
+      "rules": "High",
+      "rule": "core_system_impaired"
+    },
+    {
+      "id": "t0450",
+      "text": "Bitte meine Benutzerrechte prüfen, ich sehe plötzlich Patienten anderer Stationen.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "request"
+    },
+    {
+      "id": "t0477",
+      "text": "Bitte die Berechtigung für den Medikamentenschrank auf der 7 für mich freischalten.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "request"
+    },
+    {
+      "id": "t0479",
+      "text": "Die Konten der Leasingkräfte auf der Intensivstation laufen heute ab.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0481",
+      "text": "Ich kann mich zwar anmelden, aber mein Profil lädt nicht und ich lande mit einem Temp-Profil.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0486",
+      "text": "Bitte prüfen, warum der Notarzt keinen Zugriff auf die Rettungsdienstprotokolle hat.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "request"
+    },
+    {
+      "id": "t0495",
+      "text": "Ich sehe im Dienstplan nur meine eigenen Schichten, nicht das ganze Team.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0499",
+      "text": "Bitte Rechte zum Freigeben von Laborbefunden für den neuen Laborarzt.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "request"
+    },
+    {
+      "id": "t0521",
+      "text": "DNS löst die Adresse des Befundservers nicht mehr auf.",
+      "gold": "High",
+      "rules": "Medium",
+      "rule": "patient_system_issue"
+    },
+    {
+      "id": "t0523",
+      "text": "Im Labor sind die Analysegeräte nicht mehr mit dem Server verbunden.",
+      "gold": "Critical",
+      "rules": "High",
+      "rule": "core_system_impaired"
+    },
+    {
+      "id": "t0531",
+      "text": "Der Fernzugang für den Wartungsdienstleister der Medizintechnik funktioniert nicht.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0536",
+      "text": "Ping auf den Fileserver hat hohe Paketverluste.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0547",
+      "text": "Die Server im Rechenzentrum sind von der Kinderklinik aus nicht erreichbar.",
+      "gold": "Critical",
+      "rules": "High",
+      "rule": "unit_network_failure"
+    },
+    {
+      "id": "t0548",
+      "text": "Kinderklinik: kein Zugriff mehr auf die Server im RZ.",
+      "gold": "Critical",
+      "rules": "High",
+      "rule": "unit_network_failure"
+    },
+    {
+      "id": "t0555",
+      "text": "Die IP-Telefone auf der Station 1 haben kein Freizeichen.",
+      "gold": "High",
+      "rules": "Medium",
+      "rule": "workstation_failure"
+    },
+    {
+      "id": "t0560",
+      "text": "Die Netzwerkkarte am Rechner der Stationsleitung meldet 'eingeschränkte Konnektivität'.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0563",
+      "text": "Die virtuellen Desktops der Pflege trennen sich mehrmals pro Schicht.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0564",
+      "text": "Pflege fliegt ständig aus der virtuellen Sitzung raus.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0581",
+      "text": "Der Drucker im Netzwerk hat dieselbe IP-Adresse wie ein anderes Gerät.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0582",
+      "text": "Die Verbindung zum Rechenzentrum ist seit der Wartung auf ein Zehntel der Geschwindigkeit gefallen.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0585",
+      "text": "Bitte den Netzwerkanschluss für den neuen Ultraschall im Raum 12 aktivieren.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "request"
+    },
+    {
+      "id": "t0599",
+      "text": "Bei allen Rechnern im Erdgeschoss dauert das Laden jeder Seite eine Minute.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0600",
+      "text": "Seit dem Gewitter funktioniert das Netz im Haus C nur teilweise.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0046",
+      "text": "Befundbericht lässt sich seit dem Update nicht mehr freigeben, Programm reagiert nicht.",
+      "gold": "High",
+      "rules": "Medium",
+      "rule": "patient_system_issue"
+    },
+    {
+      "id": "t0080",
+      "text": "VPN trennt sich im Homeoffice alle paar Minuten.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0087",
+      "text": "DNS-Fehler, interne Seiten nicht erreichbar.",
+      "gold": "High",
+      "rules": "Medium",
+      "rule": "network_issue"
+    },
+    {
+      "id": "t0089",
+      "text": "Telemetrie-Monitore verlieren die Verbindung zur Zentrale.",
+      "gold": "Critical",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0100",
+      "text": "Die Verbindung zum Citrix-Server bricht immer wieder ab.",
+      "gold": "High",
+      "rules": "Medium",
+      "rule": "network_issue"
+    },
+    {
+      "id": "t0178",
+      "text": "Das Ding vor mir bleibt schwarz, obwohl das Lämpchen grün leuchtet.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0195",
+      "text": "Seit heute früh laden Seiten auf keinem Rechner der Station, alles hängt.",
+      "gold": "High",
+      "rules": "Medium",
+      "rule": "workstation_failure"
+    },
+    {
+      "id": "t0221",
+      "text": "Röntgenaufnahmen öffnen sich im PACS nicht mehr.",
+      "gold": "Critical",
+      "rules": "High",
+      "rule": "core_system_impaired"
+    },
+    {
+      "id": "t0241",
+      "text": "An der Anmeldung lässt sich keine Versichertenkarte mehr einlesen.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0242",
+      "text": "Mein Laptop wird sehr heiß und der Lüfter läuft ständig auf voller Stufe.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0295",
+      "text": "Am Arbeitsplatz in der IMC funktionieren weder Maus noch Tastatur.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "peripheral_issue"
+    },
+    {
+      "id": "t0345",
+      "text": "Die Essensanforderung für Patienten lässt sich nicht mehr speichern.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0354",
+      "text": "Die Schnittstelle zwischen Labor und KIS schickt Befunde doppelt.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0473",
+      "text": "Mein Passwort wurde zurückgesetzt, aber das Initialkennwort funktioniert nicht.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0476",
+      "text": "Mein Konto ist gesperrt und ich habe gleich eine Entlassung, die ich unterschreiben muss.",
+      "gold": "High",
+      "rules": "Medium",
+      "rule": "user_blocked"
+    },
+    {
+      "id": "t0520",
+      "text": "Mobile Patientenmonitore verlieren in den Fahrstühlen die Verbindung.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0556",
+      "text": "Die Dateiübertragung zum externen Schreibdienst schlägt mit Timeout fehl.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "default"
+    }
+  ]
+}

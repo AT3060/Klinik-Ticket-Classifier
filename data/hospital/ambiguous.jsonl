@@ -1,0 +1,30 @@
+{"id": "a001", "text": "Der Netzwerkdrucker auf Station 3 ist nicht erreichbar.", "label": "Netzwerk", "acceptable": ["Netzwerk", "Hardware"]}
+{"id": "a002", "text": "Nach der Passwortänderung startet das KIS nicht mehr.", "label": "Access/Identity", "acceptable": ["Access/Identity", "Software/Kliniksystem"]}
+{"id": "a003", "text": "Die Famulantin sieht auf der Station keine Patientenübersicht.", "label": "Access/Identity", "acceptable": ["Access/Identity", "Software/Kliniksystem"]}
+{"id": "a004", "text": "Der Knopf zum Freigeben des Befunds reagiert nicht.", "label": "Software/Kliniksystem", "acceptable": ["Software/Kliniksystem", "Access/Identity"]}
+{"id": "a005", "text": "Das Tablet verbindet sich nicht, der Akku ist auch fast leer.", "label": "Netzwerk", "acceptable": ["Netzwerk", "Hardware"]}
+{"id": "a006", "text": "Der Kartenleser meldet 'Anmeldung fehlgeschlagen'.", "label": "Access/Identity", "acceptable": ["Access/Identity", "Hardware"]}
+{"id": "a007", "text": "Seit dem Update kommt keine Verbindung zum Laborsystem zustande.", "label": "Software/Kliniksystem", "acceptable": ["Software/Kliniksystem", "Netzwerk"]}
+{"id": "a008", "text": "Der Scanner speichert die Dateien nicht mehr im Netzwerkordner.", "label": "Netzwerk", "acceptable": ["Netzwerk", "Hardware", "Access/Identity"]}
+{"id": "a009", "text": "Ich komme nicht ins VPN, es heißt Benutzer gesperrt.", "label": "Access/Identity", "acceptable": ["Access/Identity", "Netzwerk"]}
+{"id": "a010", "text": "Das PACS ist sehr langsam, vielleicht liegt es am Netz?", "label": "Software/Kliniksystem", "acceptable": ["Software/Kliniksystem", "Netzwerk"]}
+{"id": "a011", "text": "Der Rechner ist so langsam, dass das KIS ständig hängt.", "label": "Hardware", "acceptable": ["Hardware", "Software/Kliniksystem"]}
+{"id": "a012", "text": "Outlook verbindet sich nicht mit dem Server.", "label": "Software/Kliniksystem", "acceptable": ["Software/Kliniksystem", "Netzwerk"]}
+{"id": "a013", "text": "Die Signaturkarte wird nicht erkannt, ich kann nichts freigeben.", "label": "Hardware", "acceptable": ["Hardware", "Access/Identity"]}
+{"id": "a014", "text": "Die Videosprechstunde startet, aber es gibt kein Bild und keinen Ton.", "label": "Hardware", "acceptable": ["Hardware", "Software/Kliniksystem", "Netzwerk"]}
+{"id": "a015", "text": "Die Analysegeräte im Labor übertragen keine Ergebnisse.", "label": "Netzwerk", "acceptable": ["Netzwerk", "Software/Kliniksystem"]}
+{"id": "a016", "text": "Das Diktiergerät wird erkannt, aber die Software findet es nicht.", "label": "Software/Kliniksystem", "acceptable": ["Software/Kliniksystem", "Hardware"]}
+{"id": "a017", "text": "Ich habe keine Rechte, den Netzwerkdrucker hinzuzufügen.", "label": "Access/Identity", "acceptable": ["Access/Identity", "Hardware"]}
+{"id": "a018", "text": "Das CTG kommt nicht mehr in der Zentrale an.", "label": "Netzwerk", "acceptable": ["Netzwerk", "Software/Kliniksystem"]}
+{"id": "a019", "text": "Beim Anmelden am Thin Client kommt nur ein schwarzer Bildschirm.", "label": "Hardware", "acceptable": ["Hardware", "Access/Identity", "Software/Kliniksystem"]}
+{"id": "a020", "text": "Das Medikamentenschrank-Terminal lässt mich nicht rein.", "label": "Access/Identity", "acceptable": ["Access/Identity", "Hardware"]}
+{"id": "a021", "text": "Die Bilder vom Ultraschall kommen nicht im Archiv an.", "label": "Software/Kliniksystem", "acceptable": ["Software/Kliniksystem", "Netzwerk"]}
+{"id": "a022", "text": "Mein Laptop findet das WLAN nicht, seit die Tastatur getauscht wurde.", "label": "Netzwerk", "acceptable": ["Netzwerk", "Hardware"]}
+{"id": "a023", "text": "Die Citrix-Anmeldung lädt endlos.", "label": "Access/Identity", "acceptable": ["Access/Identity", "Netzwerk", "Software/Kliniksystem"]}
+{"id": "a024", "text": "Der Barcode wird gescannt, aber im KIS erscheint der falsche Patient.", "label": "Software/Kliniksystem", "acceptable": ["Software/Kliniksystem", "Hardware"]}
+{"id": "a025", "text": "Die Zeiterfassung am Terminal nimmt meinen Ausweis nicht an.", "label": "Access/Identity", "acceptable": ["Access/Identity", "Hardware"]}
+{"id": "a026", "text": "Seit dem neuen Router geht die Anmeldung im Portal nicht.", "label": "Netzwerk", "acceptable": ["Netzwerk", "Access/Identity"]}
+{"id": "a027", "text": "Das Telefon hat kein Freizeichen und das Display ist dunkel.", "label": "Hardware", "acceptable": ["Hardware", "Netzwerk"]}
+{"id": "a028", "text": "Ich sehe im PACS die Bilder, aber kann keine Befunde schreiben.", "label": "Access/Identity", "acceptable": ["Access/Identity", "Software/Kliniksystem"]}
+{"id": "a029", "text": "Die Druckaufträge aus dem KIS kommen nicht am Drucker an.", "label": "Software/Kliniksystem", "acceptable": ["Software/Kliniksystem", "Hardware", "Netzwerk"]}
+{"id": "a030", "text": "Der virtuelle Desktop startet nicht, Fehlermeldung zum Profil.", "label": "Software/Kliniksystem", "acceptable": ["Software/Kliniksystem", "Access/Identity", "Netzwerk"]}

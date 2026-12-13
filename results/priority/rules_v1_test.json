@@ -1,0 +1,521 @@
+{
+  "name": "rules_v1_test",
+  "n": 120,
+  "macro_f1": 0.4059,
+  "macro_f1_ci95": [
+    0.302,
+    0.487
+  ],
+  "exact_accuracy": 0.4,
+  "within_one_level": 0.8667,
+  "under_triage_rate": 0.5167,
+  "over_triage_rate": 0.0833,
+  "critical_recall": 0.5714,
+  "critical_missed_by_two_or_more_levels": 3,
+  "per_class": [
+    {
+      "label": "Low",
+      "precision": 0.349,
+      "recall": 0.935,
+      "f1": 0.509,
+      "support": 31
+    },
+    {
+      "label": "Medium",
+      "precision": 0.364,
+      "recall": 0.082,
+      "f1": 0.133,
+      "support": 49
+    },
+    {
+      "label": "High",
+      "precision": 0.467,
+      "recall": 0.269,
+      "f1": 0.341,
+      "support": 26
+    },
+    {
+      "label": "Critical",
+      "precision": 0.727,
+      "recall": 0.571,
+      "f1": 0.64,
+      "support": 14
+    }
+  ],
+  "confusion_matrix": {
+    "labels": [
+      "Low",
+      "Medium",
+      "High",
+      "Critical"
+    ],
+    "rows_gold_cols_pred": [
+      [
+        29,
+        2,
+        0,
+        0
+      ],
+      [
+        40,
+        4,
+        5,
+        0
+      ],
+      [
+        13,
+        3,
+        7,
+        3
+      ],
+      [
+        1,
+        2,
+        3,
+        8
+      ]
+    ]
+  },
+  "deciding_rule_counts": {
+    "v1": 120
+  },
+  "under_triage_by_rule": {
+    "v1": 62
+  },
+  "under_triaged": [
+    {
+      "id": "t0002",
+      "text": "Etikettendrucker auf Station 7 druckt nur noch leere Etiketten.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0015",
+      "text": "Webcam für die Videosprechstunde wird nicht erkannt.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0023",
+      "text": "Touchscreen am Medikamentenschrank reagiert nicht auf Eingaben.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0026",
+      "text": "KIS stürzt beim Öffnen der Fieberkurve ab.",
+      "gold": "Critical",
+      "rules": "Medium",
+      "rule": "v1"
+    },
+    {
+      "id": "t0044",
+      "text": "kurvenblatt lädt extrem langsam",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0073",
+      "text": "PIN der Signaturkarte vergessen.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0081",
+      "text": "Mobile Visitenwagen verlieren beim Stationswechsel die Verbindung.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0084",
+      "text": "Verbindung zum Fileserver sehr instabil.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0098",
+      "text": "IP-Adresskonflikt am Rechner in der Ambulanz.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0113",
+      "text": "Das Netzteil des Stationsrechners wird ungewöhnlich heiß.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0118",
+      "text": "Im RIS fehlt die heute geplante radiologische Untersuchung.",
+      "gold": "High",
+      "rules": "Medium",
+      "rule": "v1"
+    },
+    {
+      "id": "t0141",
+      "text": "Die Verbindung zur zentralen VDI-Plattform weist seit dem Morgen hohe Latenzen auf.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0148",
+      "text": "rechner auf stat 4 geht nicht mehr an",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0150",
+      "text": "Kartenleser erkennt Versichertenkarten nicht.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0156",
+      "text": "Das RIS stürzt beim Terminieren ab.",
+      "gold": "High",
+      "rules": "Medium",
+      "rule": "v1"
+    },
+    {
+      "id": "t0159",
+      "text": "Diktate lassen sich nicht abspielen.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0182",
+      "text": "Die Kiste unterm Schreibtisch macht komische Geräusche und riecht verbrannt.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0204",
+      "text": "Beim Sichern von Einträgen in der elektronischen Akte erscheint ein Fehlerfenster.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0207",
+      "text": "Im Laborprogramm bleiben die Ergebnisfelder leer.",
+      "gold": "Critical",
+      "rules": "Medium",
+      "rule": "v1"
+    },
+    {
+      "id": "t0209",
+      "text": "Habe mein Kennwort nicht mehr im Kopf, bitte neu setzen.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0212",
+      "text": "Der Bestätigungscode für die Zwei-Faktor-Anmeldung erreicht mich nicht.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0226",
+      "text": "Der Etikettendrucker in der Blutentnahme druckt keine Patientenetiketten mehr.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0227",
+      "text": "Blutentnahme: Etiketten für die Röhrchen kommen nicht mehr raus.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0249",
+      "text": "Die USV im Serverraum der Radiologie piept dauerhaft.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0264",
+      "text": "Akku vom Visitenwagen ist nach einer Stunde leer.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0279",
+      "text": "Der Rechner in der Sterilgutversorgung ist sehr laut und stürzt ab, wenn er warm wird.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0281",
+      "text": "Diensthandy der Oberärztin geht nicht mehr an.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0282",
+      "text": "Das Handy für den Hintergrunddienst bleibt tot, auch am Ladegerät.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0283",
+      "text": "Der Etikettendrucker in der Apotheke druckt verschobene Etiketten.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0292",
+      "text": "Die Webcam für die Videosprechstunde zeigt nur ein schwarzes Bild.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0294",
+      "text": "Der Laptop der Hygienefachkraft hat einen gebrochenen Bildschirm.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0316",
+      "text": "Der Arbeitsplatzrechner der Sozialberatung startet nicht mehr.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0323",
+      "text": "Labor: Proben hängen ohne Auftrag im System.",
+      "gold": "Critical",
+      "rules": "High",
+      "rule": "v1"
+    },
+    {
+      "id": "t0367",
+      "text": "Die Software für die Sterilgutverfolgung findet keine Chargen mehr.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0375",
+      "text": "Die Dialyse-Software übernimmt die Gewichte der Patienten nicht.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0381",
+      "text": "Beim Export der Daten für das Krebsregister bricht das Programm ab.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0395",
+      "text": "Die Bildbearbeitung für die Endoskopie-Fotos startet nicht.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0396",
+      "text": "Programm zeigt nur noch eine Sanduhr, wenn ich den Fall öffnen will.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0421",
+      "text": "Der Zwei-Faktor-Code wird auf meinem neuen Handy nicht angezeigt.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0422",
+      "text": "Neues Handy, jetzt kommt kein Code für die Anmeldung mehr.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0436",
+      "text": "Bitte das Konto des verstorbenen Kollegen sperren und das Postfach sichern.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0443",
+      "text": "Die Rolle 'Stationsleitung' fehlt mir im Dienstplanprogramm.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0446",
+      "text": "Beim Einloggen in die mobile Visite kommt 'Token ungültig'.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0451",
+      "text": "Das Single-Sign-On fragt bei jedem Programm erneut nach dem Passwort.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0457",
+      "text": "Das Kennwort für das WLAN-Zertifikat auf dem Dienst-Tablet wird abgelehnt.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0464",
+      "text": "Meine Rechte für das Laborsystem sind nach dem Update verschwunden.",
+      "gold": "High",
+      "rules": "Medium",
+      "rule": "v1"
+    },
+    {
+      "id": "t0478",
+      "text": "Die App fragt nach einem Code, den ich nie bekommen habe.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0509",
+      "text": "Das WLAN auf Station 2 bricht im hinteren Flur ständig ab.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0510",
+      "text": "wlan stat 2 hinten im flur weg, immer wieder",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0518",
+      "text": "Der Switch im Verteilerschrank der Station 5 ist ausgefallen, die ganze Station ist offline.",
+      "gold": "Critical",
+      "rules": "High",
+      "rule": "v1"
+    },
+    {
+      "id": "t0532",
+      "text": "Das Funknetz auf der Intensivstation ist seit 5 Uhr gestört, Tablets offline.",
+      "gold": "Critical",
+      "rules": "High",
+      "rule": "v1"
+    },
+    {
+      "id": "t0534",
+      "text": "Die Rechner im Verwaltungsgebäude bekommen keine IP-Adresse.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0543",
+      "text": "Die Netzwerkverbindung des Arbeitsplatzes in der Ambulanz bricht jede Stunde kurz ab.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0545",
+      "text": "Das WLAN für die Patiententelefone in der Geriatrie ist ausgefallen.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0546",
+      "text": "Der Zugriff auf Internetseiten ist sehr langsam, interne Seiten gehen normal.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0551",
+      "text": "Die Verbindung zum Teleradiologie-Partner ist unterbrochen.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0552",
+      "text": "Teleradiologie nachts nicht erreichbar, Leitung tot.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0568",
+      "text": "Die Medizingeräte in der Dialyse senden keine Daten mehr ans Netz.",
+      "gold": "Critical",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0572",
+      "text": "Im Neubau leuchten die WLAN-Sender an der Decke rot.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0583",
+      "text": "Die Tablets der Physiotherapie verbinden sich nur noch mit dem Gäste-WLAN.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0584",
+      "text": "Die Netzwerkleitung zum Hubschrauberlandeplatz ist gestört, die Kamera ist offline.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0596",
+      "text": "Mein Rechner findet keine Netzwerklaufwerke mehr.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    }
+  ]
+}

@@ -1,0 +1,600 @@
+{"id": "t0001", "text": "Bildschirm am Pflegestützpunkt flackert seit heute Morgen.", "label": "Hardware", "priority": "Medium", "group": "g0001", "style": "standard", "source": "author_v1"}
+{"id": "t0002", "text": "Etikettendrucker auf Station 7 druckt nur noch leere Etiketten.", "label": "Hardware", "priority": "Medium", "group": "g0002", "style": "standard", "source": "author_v1"}
+{"id": "t0003", "text": "Barcodescanner für die Medikamentenausgabe liest nichts mehr.", "label": "Hardware", "priority": "High", "group": "g0003", "style": "standard", "source": "author_v1"}
+{"id": "t0004", "text": "PC im Arztzimmer startet nicht, nur schwarzer Bildschirm.", "label": "Hardware", "priority": "Medium", "group": "g0004", "style": "standard", "source": "author_v1"}
+{"id": "t0005", "text": "Tastatur im OP 3 reagiert nicht, Tasten kleben.", "label": "Hardware", "priority": "High", "group": "g0005", "style": "standard", "source": "author_v1"}
+{"id": "t0006", "text": "Headset für die Telefonie knackt und rauscht.", "label": "Hardware", "priority": "Low", "group": "g0006", "style": "standard", "source": "author_v1"}
+{"id": "t0007", "text": "Der Kartenleser für die Gesundheitskarte ist kaputt.", "label": "Hardware", "priority": "Medium", "group": "g0007", "style": "standard", "source": "author_v1"}
+{"id": "t0008", "text": "Dockingstation vom Laptop lädt nicht mehr.", "label": "Hardware", "priority": "Low", "group": "g0008", "style": "standard", "source": "author_v1"}
+{"id": "t0009", "text": "maus am visitenwagen geht nicht", "label": "Hardware", "priority": "Low", "group": "g0009", "style": "colloquial", "source": "author_v1"}
+{"id": "t0010", "text": "Drucker in der ZNA zeigt Toner leer an, bitte neuen Toner.", "label": "Hardware", "priority": "Low", "group": "g0010", "style": "standard", "source": "author_v1"}
+{"id": "t0011", "text": "Monitor am Anmeldeschalter bleibt dunkel.", "label": "Hardware", "priority": "Medium", "group": "g0011", "style": "standard", "source": "author_v1"}
+{"id": "t0012", "text": "Der Laptop auf dem Visitenwagen hat einen Displaybruch.", "label": "Hardware", "priority": "Medium", "group": "g0012", "style": "standard", "source": "author_v1"}
+{"id": "t0013", "text": "Scanner im Aufnahmebüro zieht das Papier schief ein.", "label": "Hardware", "priority": "Low", "group": "g0013", "style": "standard", "source": "author_v1"}
+{"id": "t0014", "text": "Akku vom mobilen Tablet hält nur noch 20 Minuten.", "label": "Hardware", "priority": "Low", "group": "g0014", "style": "standard", "source": "author_v1"}
+{"id": "t0015", "text": "Webcam für die Videosprechstunde wird nicht erkannt.", "label": "Hardware", "priority": "Medium", "group": "g0015", "style": "standard", "source": "author_v1"}
+{"id": "t0016", "text": "Lautsprecher am Rechner im Stationszimmer ohne Ton.", "label": "Hardware", "priority": "Low", "group": "g0016", "style": "standard", "source": "author_v1"}
+{"id": "t0017", "text": "Thin Client an Terminal 2 piept beim Einschalten dreimal.", "label": "Hardware", "priority": "Medium", "group": "g0017", "style": "standard", "source": "author_v1"}
+{"id": "t0018", "text": "Netzteil vom Rechner in der Radiologie riecht verschmort!", "label": "Hardware", "priority": "High", "group": "g0018", "style": "standard", "source": "author_v1"}
+{"id": "t0019", "text": "Kopierer im Sekretariat meldet Papierstau, obwohl kein Papier drin steckt.", "label": "Hardware", "priority": "Low", "group": "g0019", "style": "standard", "source": "author_v1"}
+{"id": "t0020", "text": "Zweiter Bildschirm am Befundungsplatz wird nicht erkannt.", "label": "Hardware", "priority": "Medium", "group": "g0020", "style": "standard", "source": "author_v1"}
+{"id": "t0021", "text": "Drucker auf der ITS druckt streifig.", "label": "Hardware", "priority": "Medium", "group": "g0021", "style": "standard", "source": "author_v1"}
+{"id": "t0022", "text": "USB-Anschluss am PC in der Ambulanz ist locker.", "label": "Hardware", "priority": "Low", "group": "g0022", "style": "standard", "source": "author_v1"}
+{"id": "t0023", "text": "Touchscreen am Medikamentenschrank reagiert nicht auf Eingaben.", "label": "Hardware", "priority": "High", "group": "g0023", "style": "standard", "source": "author_v1"}
+{"id": "t0024", "text": "Telefon im Dienstzimmer hat kein Display mehr.", "label": "Hardware", "priority": "Low", "group": "g0024", "style": "standard", "source": "author_v1"}
+{"id": "t0025", "text": "Festplatte macht klackernde Geräusche, Rechner fährt sehr langsam hoch.", "label": "Hardware", "priority": "Medium", "group": "g0025", "style": "standard", "source": "author_v1"}
+{"id": "t0026", "text": "KIS stürzt beim Öffnen der Fieberkurve ab.", "label": "Software/Kliniksystem", "priority": "Critical", "group": "g0026", "style": "standard", "source": "author_v1"}
+{"id": "t0027", "text": "Im PACS werden die CT-Bilder von heute nicht angezeigt.", "label": "Software/Kliniksystem", "priority": "Critical", "group": "g0027", "style": "standard", "source": "author_v1"}
+{"id": "t0028", "text": "Laborwerte kommen nicht im KIS an, Problem mit der LIS-Schnittstelle?", "label": "Software/Kliniksystem", "priority": "Critical", "group": "g0028", "style": "standard", "source": "author_v1"}
+{"id": "t0029", "text": "Arztbrief lässt sich nicht als PDF speichern.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0029", "style": "standard", "source": "author_v1"}
+{"id": "t0030", "text": "Das RIS zeigt die Terminliste der MRT nicht mehr an.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0030", "style": "standard", "source": "author_v1"}
+{"id": "t0031", "text": "Medikationsplan wird im PDMS nicht aktualisiert.", "label": "Software/Kliniksystem", "priority": "Critical", "group": "g0031", "style": "standard", "source": "author_v1"}
+{"id": "t0032", "text": "Outlook hängt sich beim Senden auf.", "label": "Software/Kliniksystem", "priority": "Low", "group": "g0032", "style": "standard", "source": "author_v1"}
+{"id": "t0033", "text": "Fehlermeldung 'Datenbank nicht verfügbar' im Dokumentationssystem.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0033", "style": "standard", "source": "author_v1"}
+{"id": "t0034", "text": "Befunde aus der Pathologie fehlen in der elektronischen Patientenakte.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0034", "style": "standard", "source": "author_v1"}
+{"id": "t0035", "text": "OP-Planung zeigt nach dem Update falsche Säle an.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0035", "style": "standard", "source": "author_v1"}
+{"id": "t0036", "text": "Word stürzt beim Öffnen von Vorlagen ab.", "label": "Software/Kliniksystem", "priority": "Low", "group": "g0036", "style": "standard", "source": "author_v1"}
+{"id": "t0037", "text": "Pflegedokumentation speichert Einträge doppelt.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0037", "style": "standard", "source": "author_v1"}
+{"id": "t0038", "text": "EKG-Befunde werden nicht ins KIS übertragen.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0038", "style": "standard", "source": "author_v1"}
+{"id": "t0039", "text": "DICOM-Export aus dem PACS bricht mit Fehler ab.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0039", "style": "standard", "source": "author_v1"}
+{"id": "t0040", "text": "Die Aufnahmemaske im KIS friert ein.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0040", "style": "standard", "source": "author_v1"}
+{"id": "t0041", "text": "Dienstplanprogramm zeigt die falschen Schichten an.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0041", "style": "standard", "source": "author_v1"}
+{"id": "t0042", "text": "Nach dem Windows-Update startet die Diktiersoftware nicht mehr.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0042", "style": "standard", "source": "author_v1"}
+{"id": "t0043", "text": "Etiketten für Blutproben werden im LIS falsch generiert.", "label": "Software/Kliniksystem", "priority": "Critical", "group": "g0043", "style": "standard", "source": "author_v1"}
+{"id": "t0044", "text": "kurvenblatt lädt extrem langsam", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0044", "style": "colloquial", "source": "author_v1"}
+{"id": "t0045", "text": "Bilder vom Ultraschallgerät landen nicht im PACS.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0045", "style": "standard", "source": "author_v1"}
+{"id": "t0046", "text": "Befundbericht lässt sich seit dem Update nicht mehr freigeben, Programm reagiert nicht.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0046", "style": "standard", "source": "author_v1"}
+{"id": "t0047", "text": "Excel-Datei mit der Bettenbelegung lässt sich nicht öffnen, Datei beschädigt.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0047", "style": "standard", "source": "author_v1"}
+{"id": "t0048", "text": "Das Programm für die Essensbestellung zeigt nur Fehlermeldungen.", "label": "Software/Kliniksystem", "priority": "Low", "group": "g0048", "style": "standard", "source": "author_v1"}
+{"id": "t0049", "text": "HL7-Nachrichten zwischen KIS und Labor hängen in der Warteschlange.", "label": "Software/Kliniksystem", "priority": "Critical", "group": "g0049", "style": "standard", "source": "author_v1"}
+{"id": "t0050", "text": "Virenscanner blockiert das Abrechnungsprogramm beim Start.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0050", "style": "standard", "source": "author_v1"}
+{"id": "t0051", "text": "Kann mich nicht am KIS anmelden, Passwort abgelaufen.", "label": "Access/Identity", "priority": "Medium", "group": "g0051", "style": "standard", "source": "author_v1"}
+{"id": "t0052", "text": "Neue Assistenzärztin braucht ab Montag Zugang zum PACS.", "label": "Access/Identity", "priority": "Low", "group": "g0052", "style": "standard", "source": "author_v1"}
+{"id": "t0053", "text": "Mein Konto ist gesperrt.", "label": "Access/Identity", "priority": "Medium", "group": "g0053", "style": "standard", "source": "author_v1"}
+{"id": "t0054", "text": "Bitte Berechtigung für Station 5 im KIS freischalten.", "label": "Access/Identity", "priority": "Medium", "group": "g0054", "style": "standard", "source": "author_v1"}
+{"id": "t0055", "text": "Windows-Passwort vergessen.", "label": "Access/Identity", "priority": "Medium", "group": "g0055", "style": "standard", "source": "author_v1"}
+{"id": "t0056", "text": "Authenticator-App zeigt keine Codes mehr an.", "label": "Access/Identity", "priority": "Medium", "group": "g0056", "style": "standard", "source": "author_v1"}
+{"id": "t0057", "text": "Mitarbeiter hat die Klinik verlassen, bitte Account deaktivieren.", "label": "Access/Identity", "priority": "Medium", "group": "g0057", "style": "standard", "source": "author_v1"}
+{"id": "t0058", "text": "Anmeldung mit dem Mitarbeiterausweis wird abgelehnt: Benutzer unbekannt.", "label": "Access/Identity", "priority": "Medium", "group": "g0058", "style": "standard", "source": "author_v1"}
+{"id": "t0059", "text": "Zugriff auf den Laufwerksordner der Kardiologie verweigert.", "label": "Access/Identity", "priority": "Medium", "group": "g0059", "style": "standard", "source": "author_v1"}
+{"id": "t0060", "text": "benutzername und passwort stimmen, trotzdem kein login", "label": "Access/Identity", "priority": "Medium", "group": "g0060", "style": "colloquial", "source": "author_v1"}
+{"id": "t0061", "text": "Ich brauche Leserechte auf das Laufwerk vom Qualitätsmanagement.", "label": "Access/Identity", "priority": "Low", "group": "g0061", "style": "standard", "source": "author_v1"}
+{"id": "t0062", "text": "Nach Namensänderung durch Heirat bitte den Benutzernamen anpassen.", "label": "Access/Identity", "priority": "Low", "group": "g0062", "style": "standard", "source": "author_v1"}
+{"id": "t0063", "text": "SMS mit dem Einmalcode kommt nicht an.", "label": "Access/Identity", "priority": "Medium", "group": "g0063", "style": "standard", "source": "author_v1"}
+{"id": "t0064", "text": "Bitte Zugriff auf das Stationspostfach für die neue Stationsleitung einrichten.", "label": "Access/Identity", "priority": "Low", "group": "g0064", "style": "standard", "source": "author_v1"}
+{"id": "t0065", "text": "Account nach der Elternzeit bitte wieder freischalten.", "label": "Access/Identity", "priority": "Low", "group": "g0065", "style": "standard", "source": "author_v1"}
+{"id": "t0066", "text": "Kennwort muss geändert werden, aber das neue wird nicht akzeptiert.", "label": "Access/Identity", "priority": "Medium", "group": "g0066", "style": "standard", "source": "author_v1"}
+{"id": "t0067", "text": "Ich sehe im KIS die Medikation nicht, meine Rolle hat wohl die falschen Rechte.", "label": "Access/Identity", "priority": "High", "group": "g0067", "style": "standard", "source": "author_v1"}
+{"id": "t0068", "text": "Gastarzt braucht für zwei Wochen einen Benutzer.", "label": "Access/Identity", "priority": "Low", "group": "g0068", "style": "standard", "source": "author_v1"}
+{"id": "t0069", "text": "Nach dreimaliger Falscheingabe gesperrt, bitte entsperren.", "label": "Access/Identity", "priority": "Medium", "group": "g0069", "style": "standard", "source": "author_v1"}
+{"id": "t0070", "text": "Adminrechte für eine Softwareinstallation im Labor beantragen.", "label": "Access/Identity", "priority": "Low", "group": "g0070", "style": "standard", "source": "author_v1"}
+{"id": "t0071", "text": "Single Sign-On funktioniert nicht, muss mich überall einzeln anmelden.", "label": "Access/Identity", "priority": "Medium", "group": "g0071", "style": "standard", "source": "author_v1"}
+{"id": "t0072", "text": "Zertifikat für die Anmeldung ist abgelaufen.", "label": "Access/Identity", "priority": "Medium", "group": "g0072", "style": "standard", "source": "author_v1"}
+{"id": "t0073", "text": "PIN der Signaturkarte vergessen.", "label": "Access/Identity", "priority": "Medium", "group": "g0073", "style": "standard", "source": "author_v1"}
+{"id": "t0074", "text": "Mir fehlt der Zugang zum Dienstplan-Portal.", "label": "Access/Identity", "priority": "Low", "group": "g0074", "style": "standard", "source": "author_v1"}
+{"id": "t0075", "text": "Praktikantin braucht einen eigenen Benutzeraccount.", "label": "Access/Identity", "priority": "Low", "group": "g0075", "style": "standard", "source": "author_v1"}
+{"id": "t0076", "text": "WLAN im Patientenzimmer 312 bricht ständig ab.", "label": "Netzwerk", "priority": "Low", "group": "g0076", "style": "standard", "source": "author_v1"}
+{"id": "t0077", "text": "Kein Netzwerk im ganzen Haus B!", "label": "Netzwerk", "priority": "Critical", "group": "g0077", "style": "standard", "source": "author_v1"}
+{"id": "t0078", "text": "Internet in der Verwaltung sehr langsam.", "label": "Netzwerk", "priority": "Low", "group": "g0078", "style": "standard", "source": "author_v1"}
+{"id": "t0079", "text": "Netzwerkdose im Arztzimmer ohne Funktion.", "label": "Netzwerk", "priority": "Medium", "group": "g0079", "style": "standard", "source": "author_v1"}
+{"id": "t0080", "text": "VPN trennt sich im Homeoffice alle paar Minuten.", "label": "Netzwerk", "priority": "Medium", "group": "g0080", "style": "standard", "source": "author_v1"}
+{"id": "t0081", "text": "Mobile Visitenwagen verlieren beim Stationswechsel die Verbindung.", "label": "Netzwerk", "priority": "High", "group": "g0081", "style": "standard", "source": "author_v1"}
+{"id": "t0082", "text": "Gäste-WLAN für Patienten nicht erreichbar.", "label": "Netzwerk", "priority": "Low", "group": "g0082", "style": "standard", "source": "author_v1"}
+{"id": "t0083", "text": "Switch im Technikraum blinkt orange, mehrere Rechner offline.", "label": "Netzwerk", "priority": "High", "group": "g0083", "style": "standard", "source": "author_v1"}
+{"id": "t0084", "text": "Verbindung zum Fileserver sehr instabil.", "label": "Netzwerk", "priority": "Medium", "group": "g0084", "style": "standard", "source": "author_v1"}
+{"id": "t0085", "text": "ping zum server timeout", "label": "Netzwerk", "priority": "Medium", "group": "g0085", "style": "colloquial", "source": "author_v1"}
+{"id": "t0086", "text": "Seit dem Stromausfall keine Netzwerkverbindung auf der IMC.", "label": "Netzwerk", "priority": "Critical", "group": "g0086", "style": "standard", "source": "author_v1"}
+{"id": "t0087", "text": "DNS-Fehler, interne Seiten nicht erreichbar.", "label": "Netzwerk", "priority": "High", "group": "g0087", "style": "standard", "source": "author_v1"}
+{"id": "t0088", "text": "WLAN-Accesspoint auf dem Flur ausgefallen.", "label": "Netzwerk", "priority": "Medium", "group": "g0088", "style": "standard", "source": "author_v1"}
+{"id": "t0089", "text": "Telemetrie-Monitore verlieren die Verbindung zur Zentrale.", "label": "Netzwerk", "priority": "Critical", "group": "g0089", "style": "standard", "source": "author_v1"}
+{"id": "t0090", "text": "Firewall blockiert die Verbindung zum externen Labor.", "label": "Netzwerk", "priority": "High", "group": "g0090", "style": "standard", "source": "author_v1"}
+{"id": "t0091", "text": "Netzwerkkabel am Stationsdrucker abgerissen.", "label": "Netzwerk", "priority": "Low", "group": "g0091", "style": "standard", "source": "author_v1"}
+{"id": "t0092", "text": "Hohe Latenz bei Videokonferenzen aus dem Konferenzraum.", "label": "Netzwerk", "priority": "Low", "group": "g0092", "style": "standard", "source": "author_v1"}
+{"id": "t0093", "text": "Tablets der Pflege finden das WLAN nicht.", "label": "Netzwerk", "priority": "High", "group": "g0093", "style": "standard", "source": "author_v1"}
+{"id": "t0094", "text": "Keine Verbindung zum Internet in der Kinderklinik.", "label": "Netzwerk", "priority": "High", "group": "g0094", "style": "standard", "source": "author_v1"}
+{"id": "t0095", "text": "Standortvernetzung zur Außenstelle unterbrochen.", "label": "Netzwerk", "priority": "High", "group": "g0095", "style": "standard", "source": "author_v1"}
+{"id": "t0096", "text": "Datenübertragung ins Rechenzentrum extrem langsam.", "label": "Netzwerk", "priority": "Medium", "group": "g0096", "style": "standard", "source": "author_v1"}
+{"id": "t0097", "text": "LAN-Anschluss im Hörsaal tot.", "label": "Netzwerk", "priority": "Low", "group": "g0097", "style": "standard", "source": "author_v1"}
+{"id": "t0098", "text": "IP-Adresskonflikt am Rechner in der Ambulanz.", "label": "Netzwerk", "priority": "Medium", "group": "g0098", "style": "standard", "source": "author_v1"}
+{"id": "t0099", "text": "Funkabdeckung im Keller bei der Sterilgutversorgung zu schwach.", "label": "Netzwerk", "priority": "Low", "group": "g0099", "style": "standard", "source": "author_v1"}
+{"id": "t0100", "text": "Die Verbindung zum Citrix-Server bricht immer wieder ab.", "label": "Netzwerk", "priority": "High", "group": "g0100", "style": "standard", "source": "author_v1"}
+{"id": "t0101", "text": "Der Bildschirm im Behandlungsraum bleibt nach dem Einschalten schwarz.", "label": "Hardware", "priority": "Medium", "group": "g0101", "style": "standard", "source": "author_v1"}
+{"id": "t0102", "text": "Die Anwendung zur Verwaltung der Patientendaten startet nicht mehr.", "label": "Software/Kliniksystem", "priority": "Critical", "group": "g0102", "style": "standard", "source": "author_v1"}
+{"id": "t0103", "text": "Ich kann mich mit meinem Benutzerkonto nicht am Klinikportal anmelden.", "label": "Access/Identity", "priority": "Medium", "group": "g0103", "style": "standard", "source": "author_v1"}
+{"id": "t0104", "text": "Seit heute Morgen kann die Station keine Verbindung zum internen Netzwerk herstellen.", "label": "Netzwerk", "priority": "High", "group": "g0104", "style": "standard", "source": "author_v1"}
+{"id": "t0105", "text": "Der Barcode-Leser an der Anmeldung erkennt die Etiketten nicht.", "label": "Hardware", "priority": "Medium", "group": "g0105", "style": "standard", "source": "author_v1"}
+{"id": "t0106", "text": "Der Barcode-Scanner an der Patientenaufnahme liest keine Etiketten mehr.", "label": "Hardware", "priority": "Medium", "group": "g0106", "style": "standard", "source": "author_v1"}
+{"id": "t0107", "text": "Am Arbeitsplatz der Intensivstation bleibt der Rechner beim Einschalten ohne Bild.", "label": "Hardware", "priority": "High", "group": "g0107", "style": "standard", "source": "author_v1"}
+{"id": "t0108", "text": "Das Bedienpanel des EKG-Geräts reagiert nur noch verzögert auf Eingaben.", "label": "Hardware", "priority": "Medium", "group": "g0108", "style": "standard", "source": "author_v1"}
+{"id": "t0109", "text": "Der USB-Anschluss am Pflegearbeitsplatz erkennt angeschlossene Geräte nicht.", "label": "Hardware", "priority": "Low", "group": "g0109", "style": "standard", "source": "author_v1"}
+{"id": "t0110", "text": "Das Headset der Ambulanz überträgt keinen Ton an den Computer.", "label": "Hardware", "priority": "Low", "group": "g0110", "style": "standard", "source": "author_v1"}
+{"id": "t0111", "text": "Der Kartenleser für die elektronische Gesundheitskarte funktioniert nicht.", "label": "Hardware", "priority": "Medium", "group": "g0111", "style": "standard", "source": "author_v1"}
+{"id": "t0112", "text": "Der zweite Bildschirm im OP-Bereich flackert während der Nutzung.", "label": "Hardware", "priority": "High", "group": "g0112", "style": "standard", "source": "author_v1"}
+{"id": "t0113", "text": "Das Netzteil des Stationsrechners wird ungewöhnlich heiß.", "label": "Hardware", "priority": "Medium", "group": "g0113", "style": "standard", "source": "author_v1"}
+{"id": "t0114", "text": "Die Dokumentenkamera im Besprechungsraum lässt sich nicht einschalten.", "label": "Hardware", "priority": "Low", "group": "g0114", "style": "standard", "source": "author_v1"}
+{"id": "t0115", "text": "Der Etikettendrucker für Blutproben zieht das Papier schief ein.", "label": "Hardware", "priority": "Medium", "group": "g0115", "style": "standard", "source": "author_v1"}
+{"id": "t0116", "text": "Im KIS werden die aktuellen Patientendaten auf der Visitenkarte nicht angezeigt.", "label": "Software/Kliniksystem", "priority": "Critical", "group": "g0116", "style": "standard", "source": "author_v1"}
+{"id": "t0117", "text": "Das PACS öffnet die Aufnahmen einer CT-Untersuchung nicht.", "label": "Software/Kliniksystem", "priority": "Critical", "group": "g0117", "style": "standard", "source": "author_v1"}
+{"id": "t0118", "text": "Im RIS fehlt die heute geplante radiologische Untersuchung.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0118", "style": "standard", "source": "author_v1"}
+{"id": "t0119", "text": "Die LIS-Anwendung übernimmt die neuen Laborbefunde nicht.", "label": "Software/Kliniksystem", "priority": "Critical", "group": "g0119", "style": "standard", "source": "author_v1"}
+{"id": "t0120", "text": "Beim Abschluss eines Arztbriefs erscheint im KIS eine unerwartete Fehlermeldung.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0120", "style": "standard", "source": "author_v1"}
+{"id": "t0121", "text": "Die elektronische Medikationsliste lässt sich im Patientenmodul nicht öffnen.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0121", "style": "standard", "source": "author_v1"}
+{"id": "t0122", "text": "Nach der Aktualisierung werden die OP-Termine im Klinikportal falsch dargestellt.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0122", "style": "standard", "source": "author_v1"}
+{"id": "t0123", "text": "Die Anwendung zur digitalen Pflegedokumentation übernimmt gespeicherte Einträge nicht.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0123", "style": "standard", "source": "author_v1"}
+{"id": "t0124", "text": "Der Befundbericht kann im medizinischen Dokumentationssystem nicht signiert werden.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0124", "style": "standard", "source": "author_v1"}
+{"id": "t0125", "text": "Patientenaufnahmen aus dem DICOM-Archiv werden in der Befundungssoftware nicht geladen.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0125", "style": "standard", "source": "author_v1"}
+{"id": "t0126", "text": "Die AD-Anmeldung des neuen Pflegekontos wurde noch nicht freigeschaltet.", "label": "Access/Identity", "priority": "Medium", "group": "g0126", "style": "standard", "source": "author_v1"}
+{"id": "t0127", "text": "Nach der Passwortänderung wird der Zugriff auf das Klinikportal verweigert.", "label": "Access/Identity", "priority": "Medium", "group": "g0127", "style": "standard", "source": "author_v1"}
+{"id": "t0128", "text": "Der MFA-Code für den externen Zugriff kommt nicht auf dem registrierten Gerät an.", "label": "Access/Identity", "priority": "Medium", "group": "g0128", "style": "standard", "source": "author_v1"}
+{"id": "t0129", "text": "Eine Ärztin benötigt Berechtigungen für die elektronische Patientenakte.", "label": "Access/Identity", "priority": "Medium", "group": "g0129", "style": "standard", "source": "author_v1"}
+{"id": "t0130", "text": "Mein Benutzerkonto ist nach mehreren falschen Anmeldeversuchen deaktiviert.", "label": "Access/Identity", "priority": "Medium", "group": "g0130", "style": "standard", "source": "author_v1"}
+{"id": "t0131", "text": "Der Zugang eines ausgeschiedenen Mitarbeiters soll im AD entfernt werden.", "label": "Access/Identity", "priority": "Medium", "group": "g0131", "style": "standard", "source": "author_v1"}
+{"id": "t0132", "text": "Für die neue Station muss meine Rolle im KIS angepasst werden.", "label": "Access/Identity", "priority": "Medium", "group": "g0132", "style": "standard", "source": "author_v1"}
+{"id": "t0133", "text": "Die Anmeldung per Smartcard wird vom Arbeitsplatz nicht akzeptiert.", "label": "Access/Identity", "priority": "Medium", "group": "g0133", "style": "standard", "source": "author_v1"}
+{"id": "t0134", "text": "Ich brauche eine Freischaltung für das PACS zur radiologischen Befundung.", "label": "Access/Identity", "priority": "Medium", "group": "g0134", "style": "standard", "source": "author_v1"}
+{"id": "t0135", "text": "Der temporäre Account für den externen Servicetechniker ist noch nicht aktiviert.", "label": "Access/Identity", "priority": "Low", "group": "g0135", "style": "standard", "source": "author_v1"}
+{"id": "t0136", "text": "Mehrere Rechner auf der Station verlieren gleichzeitig ihre LAN-Verbindung.", "label": "Netzwerk", "priority": "High", "group": "g0136", "style": "standard", "source": "author_v1"}
+{"id": "t0137", "text": "Die VDI-Sitzung der Pflegearbeitsplätze wird regelmäßig unterbrochen.", "label": "Netzwerk", "priority": "High", "group": "g0137", "style": "standard", "source": "author_v1"}
+{"id": "t0138", "text": "Der Zugriff auf den internen DNS-Dienst schlägt aus dem Laborbereich fehl.", "label": "Netzwerk", "priority": "High", "group": "g0138", "style": "standard", "source": "author_v1"}
+{"id": "t0139", "text": "Die automatische DHCP-Zuweisung funktioniert auf mehreren Geräten nicht.", "label": "Netzwerk", "priority": "High", "group": "g0139", "style": "standard", "source": "author_v1"}
+{"id": "t0140", "text": "Der Zugriff auf den Dateiserver ist aus dem OP-Netz nicht möglich.", "label": "Netzwerk", "priority": "High", "group": "g0140", "style": "standard", "source": "author_v1"}
+{"id": "t0141", "text": "Die Verbindung zur zentralen VDI-Plattform weist seit dem Morgen hohe Latenzen auf.", "label": "Netzwerk", "priority": "Medium", "group": "g0141", "style": "standard", "source": "author_v1"}
+{"id": "t0142", "text": "Über VPN ist der Zugriff auf die internen Ressourcen nur sporadisch möglich.", "label": "Netzwerk", "priority": "Medium", "group": "g0142", "style": "standard", "source": "author_v1"}
+{"id": "t0143", "text": "Das WLAN-Signal im Bereich der Notaufnahme ist zeitweise nicht verfügbar.", "label": "Netzwerk", "priority": "High", "group": "g0143", "style": "standard", "source": "author_v1"}
+{"id": "t0144", "text": "Der Server im Rechenzentrum ist von mehreren Stationen aus nicht erreichbar.", "label": "Netzwerk", "priority": "Critical", "group": "g0144", "style": "standard", "source": "author_v1"}
+{"id": "t0145", "text": "Die Netzwerkverbindung zwischen dem Labor und dem zentralen Klinikserver fällt wiederholt aus.", "label": "Netzwerk", "priority": "Critical", "group": "g0145", "style": "standard", "source": "author_v1"}
+{"id": "t0146", "text": "Drucker in der Notaufnahme zieht kein Papier ein.", "label": "Hardware", "priority": "High", "group": "g0146", "style": "standard", "source": "author_v1"}
+{"id": "t0147", "text": "Barcode-Leser an der Blutentnahme defekt.", "label": "Hardware", "priority": "Medium", "group": "g0147", "style": "standard", "source": "author_v1"}
+{"id": "t0148", "text": "rechner auf stat 4 geht nicht mehr an", "label": "Hardware", "priority": "Medium", "group": "g0148", "style": "colloquial", "source": "author_v1"}
+{"id": "t0149", "text": "Der Monitor am Überwachungsplatz flimmert stark.", "label": "Hardware", "priority": "High", "group": "g0149", "style": "standard", "source": "author_v1"}
+{"id": "t0150", "text": "Kartenleser erkennt Versichertenkarten nicht.", "label": "Hardware", "priority": "Medium", "group": "g0150", "style": "standard", "source": "author_v1"}
+{"id": "t0151", "text": "Maus und Tastatur am Aufnahmeplatz ohne Funktion.", "label": "Hardware", "priority": "Medium", "group": "g0151", "style": "standard", "source": "author_v1"}
+{"id": "t0152", "text": "Beamer im Besprechungsraum zeigt kein Bild.", "label": "Hardware", "priority": "Low", "group": "g0152", "style": "standard", "source": "author_v1"}
+{"id": "t0153", "text": "Laptop-Akku bläht sich auf.", "label": "Hardware", "priority": "High", "group": "g0153", "style": "standard", "source": "author_v1"}
+{"id": "t0154", "text": "KIS meldet beim Speichern der Anamnese einen Fehler.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0154", "style": "standard", "source": "author_v1"}
+{"id": "t0155", "text": "Laborbefunde erscheinen nicht in der Kurve.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0155", "style": "standard", "source": "author_v1"}
+{"id": "t0156", "text": "Das RIS stürzt beim Terminieren ab.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0156", "style": "standard", "source": "author_v1"}
+{"id": "t0157", "text": "Arztbriefschreibung seit dem Update extrem langsam.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0157", "style": "standard", "source": "author_v1"}
+{"id": "t0158", "text": "Im PDMS fehlen die Vitalwerte der Nacht.", "label": "Software/Kliniksystem", "priority": "Critical", "group": "g0158", "style": "standard", "source": "author_v1"}
+{"id": "t0159", "text": "Diktate lassen sich nicht abspielen.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0159", "style": "standard", "source": "author_v1"}
+{"id": "t0160", "text": "Befunde im PACS dem falschen Patienten zugeordnet!", "label": "Software/Kliniksystem", "priority": "Critical", "group": "g0160", "style": "standard", "source": "author_v1"}
+{"id": "t0161", "text": "Outlook-Kalender zeigt keine neuen Termine.", "label": "Software/Kliniksystem", "priority": "Low", "group": "g0161", "style": "standard", "source": "author_v1"}
+{"id": "t0162", "text": "Neuer Pfleger braucht einen KIS-Zugang.", "label": "Access/Identity", "priority": "Low", "group": "g0162", "style": "standard", "source": "author_v1"}
+{"id": "t0163", "text": "Kennwort abgelaufen, komme nicht mehr rein.", "label": "Access/Identity", "priority": "Medium", "group": "g0163", "style": "standard", "source": "author_v1"}
+{"id": "t0164", "text": "Keine Berechtigung für den Ordner der Anästhesie.", "label": "Access/Identity", "priority": "Medium", "group": "g0164", "style": "standard", "source": "author_v1"}
+{"id": "t0165", "text": "2FA-Code kommt nicht an.", "label": "Access/Identity", "priority": "Medium", "group": "g0165", "style": "standard", "source": "author_v1"}
+{"id": "t0166", "text": "bitte account von dr. weber entsperren", "label": "Access/Identity", "priority": "Medium", "group": "g0166", "style": "colloquial", "source": "author_v1"}
+{"id": "t0167", "text": "Zugriffsrechte auf das PACS für Studierende beantragen.", "label": "Access/Identity", "priority": "Low", "group": "g0167", "style": "standard", "source": "author_v1"}
+{"id": "t0168", "text": "Anmeldung am Terminal: Benutzer oder Kennwort falsch.", "label": "Access/Identity", "priority": "Medium", "group": "g0168", "style": "standard", "source": "author_v1"}
+{"id": "t0169", "text": "Konto einer ausgeschiedenen Mitarbeiterin sperren.", "label": "Access/Identity", "priority": "Medium", "group": "g0169", "style": "standard", "source": "author_v1"}
+{"id": "t0170", "text": "Gesamte ITS ohne Netzwerk.", "label": "Netzwerk", "priority": "Critical", "group": "g0170", "style": "standard", "source": "author_v1"}
+{"id": "t0171", "text": "Internetverbindung in der Radiologie bricht ab.", "label": "Netzwerk", "priority": "High", "group": "g0171", "style": "standard", "source": "author_v1"}
+{"id": "t0172", "text": "VPN-Verbindung aus dem Homeoffice klappt nicht.", "label": "Netzwerk", "priority": "Medium", "group": "g0172", "style": "standard", "source": "author_v1"}
+{"id": "t0173", "text": "Netzwerkdose in Zimmer 12 tot.", "label": "Netzwerk", "priority": "Low", "group": "g0173", "style": "standard", "source": "author_v1"}
+{"id": "t0174", "text": "wlan im op-trakt langsam", "label": "Netzwerk", "priority": "High", "group": "g0174", "style": "colloquial", "source": "author_v1"}
+{"id": "t0175", "text": "Server nicht erreichbar, Zeitüberschreitung.", "label": "Netzwerk", "priority": "High", "group": "g0175", "style": "standard", "source": "author_v1"}
+{"id": "t0176", "text": "Mehrere Stationen offline nach dem Switch-Tausch.", "label": "Netzwerk", "priority": "Critical", "group": "g0176", "style": "standard", "source": "author_v1"}
+{"id": "t0177", "text": "Verbindung zur Außenstelle unterbrochen.", "label": "Netzwerk", "priority": "High", "group": "g0177", "style": "standard", "source": "author_v1"}
+{"id": "t0178", "text": "Das Ding vor mir bleibt schwarz, obwohl das Lämpchen grün leuchtet.", "label": "Hardware", "priority": "Medium", "group": "g0178", "style": "hard", "source": "author_v1"}
+{"id": "t0179", "text": "Aus dem Gerät neben der Pflegekurve kommt nur Papiersalat.", "label": "Hardware", "priority": "Low", "group": "g0179", "style": "hard", "source": "author_v1"}
+{"id": "t0180", "text": "etikettiergerät spinnt schon wieder", "label": "Hardware", "priority": "Low", "group": "g0180", "style": "hard", "source": "author_v1"}
+{"id": "t0181", "text": "Visitenwagen-Laptop geht nach 5 Minuten einfach aus, Akku?", "label": "Hardware", "priority": "Medium", "group": "g0181", "style": "hard", "source": "author_v1"}
+{"id": "t0182", "text": "Die Kiste unterm Schreibtisch macht komische Geräusche und riecht verbrannt.", "label": "Hardware", "priority": "High", "group": "g0182", "style": "hard", "source": "author_v1"}
+{"id": "t0183", "text": "Beim Klick auf 'Befund freigeben' passiert nichts, die Sanduhr dreht sich ewig.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0183", "style": "hard", "source": "author_v1"}
+{"id": "t0184", "text": "Seit gestern Abend sind in der Kurve die Werte vom Labor nicht mehr aktuell.", "label": "Software/Kliniksystem", "priority": "Critical", "group": "g0184", "style": "hard", "source": "author_v1"}
+{"id": "t0185", "text": "Radiologe meldet: Aufnahmen vom Vormittag tauchen im Viewer nicht auf.", "label": "Software/Kliniksystem", "priority": "Critical", "group": "g0185", "style": "hard", "source": "author_v1"}
+{"id": "t0186", "text": "Das KIS friert beim Öffnen der Fallakte ein.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0186", "style": "hard", "source": "author_v1"}
+{"id": "t0187", "text": "Programm zeigt Fehlercode 0x80004005 und schließt sich.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0187", "style": "hard", "source": "author_v1"}
+{"id": "t0188", "text": "Ich komme seit dem Urlaub nicht mehr rein, es heißt Konto abgelaufen.", "label": "Access/Identity", "priority": "Medium", "group": "g0188", "style": "hard", "source": "author_v1"}
+{"id": "t0189", "text": "Brauche für die neue Kollegin aus der Gyn einen Zugang, sie fängt Montag an.", "label": "Access/Identity", "priority": "Low", "group": "g0189", "style": "hard", "source": "author_v1"}
+{"id": "t0190", "text": "Beim Einloggen ins KIS kommt: ungültige Anmeldedaten.", "label": "Access/Identity", "priority": "Medium", "group": "g0190", "style": "hard", "source": "author_v1"}
+{"id": "t0191", "text": "Handy-App für die Bestätigung neu eingerichtet, jetzt klappt nix mehr.", "label": "Access/Identity", "priority": "Medium", "group": "g0191", "style": "hard", "source": "author_v1"}
+{"id": "t0192", "text": "Unsere Studentin sieht im System keine Patientenlisten.", "label": "Access/Identity", "priority": "Medium", "group": "g0192", "style": "hard", "source": "author_v1"}
+{"id": "t0193", "text": "Alle Rechner auf der 5B zeigen 'kein Internetzugriff'.", "label": "Netzwerk", "priority": "High", "group": "g0193", "style": "hard", "source": "author_v1"}
+{"id": "t0194", "text": "Im Neubau überall nur ein Balken Empfang am Tablet.", "label": "Netzwerk", "priority": "Medium", "group": "g0194", "style": "hard", "source": "author_v1"}
+{"id": "t0195", "text": "Seit heute früh laden Seiten auf keinem Rechner der Station, alles hängt.", "label": "Netzwerk", "priority": "High", "group": "g0195", "style": "hard", "source": "author_v1"}
+{"id": "t0196", "text": "Homeoffice: der Tunnel baut sich nicht auf.", "label": "Netzwerk", "priority": "Medium", "group": "g0196", "style": "hard", "source": "author_v1"}
+{"id": "t0197", "text": "Die Telemetrie auf der Kardio verliert immer wieder die Verbindung.", "label": "Netzwerk", "priority": "Critical", "group": "g0197", "style": "hard", "source": "author_v1"}
+{"id": "t0198", "text": "Auf Station 2 ist ein Bildschirm kaputtgegangen.", "label": "Hardware", "priority": "Medium", "group": "g0198", "style": "standard", "source": "reworded"}
+{"id": "t0199", "text": "An Arbeitsplatz 6 bleiben mehrere Tasten der Tastatur hängen.", "label": "Hardware", "priority": "Low", "group": "g0199", "style": "standard", "source": "reworded"}
+{"id": "t0200", "text": "Im Chefarztsekretariat steckt Papier im Drucker fest.", "label": "Hardware", "priority": "Low", "group": "g0200", "style": "standard", "source": "reworded"}
+{"id": "t0201", "text": "Der Mauszeiger bewegt sich überhaupt nicht mehr.", "label": "Hardware", "priority": "Low", "group": "g0201", "style": "standard", "source": "reworded"}
+{"id": "t0202", "text": "Das Anschlusskabel vom Dokumentenscanner ist eingerissen.", "label": "Hardware", "priority": "Low", "group": "g0202", "style": "standard", "source": "reworded"}
+{"id": "t0203", "text": "Radiologische Bilder lassen sich im PACS gerade gar nicht aufrufen.", "label": "Software/Kliniksystem", "priority": "Critical", "group": "g0203", "style": "standard", "source": "reworded"}
+{"id": "t0204", "text": "Beim Sichern von Einträgen in der elektronischen Akte erscheint ein Fehlerfenster.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0204", "style": "standard", "source": "reworded"}
+{"id": "t0205", "text": "Das Krankenhausinformationssystem friert mehrmals pro Stunde ein.", "label": "Software/Kliniksystem", "priority": "Critical", "group": "g0205", "style": "standard", "source": "reworded"}
+{"id": "t0206", "text": "Der Export von Untersuchungsbefunden als Bericht bricht jedes Mal ab.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0206", "style": "standard", "source": "reworded"}
+{"id": "t0207", "text": "Im Laborprogramm bleiben die Ergebnisfelder leer.", "label": "Software/Kliniksystem", "priority": "Critical", "group": "g0207", "style": "standard", "source": "reworded"}
+{"id": "t0208", "text": "Ich komme mit meinen Zugangsdaten nicht ins System.", "label": "Access/Identity", "priority": "Medium", "group": "g0208", "style": "standard", "source": "reworded"}
+{"id": "t0209", "text": "Habe mein Kennwort nicht mehr im Kopf, bitte neu setzen.", "label": "Access/Identity", "priority": "Medium", "group": "g0209", "style": "standard", "source": "reworded"}
+{"id": "t0210", "text": "Nach mehreren Fehlversuchen ist mein Benutzer blockiert.", "label": "Access/Identity", "priority": "Medium", "group": "g0210", "style": "standard", "source": "reworded"}
+{"id": "t0211", "text": "Für einen Kollegen, der nächste Woche anfängt, werden die passenden Rechte benötigt.", "label": "Access/Identity", "priority": "Low", "group": "g0211", "style": "standard", "source": "reworded"}
+{"id": "t0212", "text": "Der Bestätigungscode für die Zwei-Faktor-Anmeldung erreicht mich nicht.", "label": "Access/Identity", "priority": "Medium", "group": "g0212", "style": "standard", "source": "reworded"}
+{"id": "t0213", "text": "Im Personalrestaurant lädt über das Funknetz kaum etwas.", "label": "Netzwerk", "priority": "Low", "group": "g0213", "style": "standard", "source": "reworded"}
+{"id": "t0214", "text": "Im Behandlungsraum 3 ist der Rechner ohne Internet.", "label": "Netzwerk", "priority": "Medium", "group": "g0214", "style": "standard", "source": "reworded"}
+{"id": "t0215", "text": "Der Fernzugang von zu Hause reißt alle paar Minuten ab.", "label": "Netzwerk", "priority": "Medium", "group": "g0215", "style": "standard", "source": "reworded"}
+{"id": "t0216", "text": "Das LAN-Kabel am Arbeitsplatz hat wohl einen Wackelkontakt.", "label": "Netzwerk", "priority": "Low", "group": "g0216", "style": "standard", "source": "reworded"}
+{"id": "t0217", "text": "Zum Anwendungsserver gibt es immer wieder kurze Aussetzer.", "label": "Netzwerk", "priority": "Medium", "group": "g0217", "style": "standard", "source": "reworded"}
+{"id": "t0218", "text": "Im Saal 2 zeigt der Monitor am Narkosearbeitsplatz kein Bild mehr.", "label": "Hardware", "priority": "High", "group": "g0218", "style": "standard", "source": "reworded"}
+{"id": "t0219", "text": "Meine Tastatur hat den Geist aufgegeben.", "label": "Hardware", "priority": "Low", "group": "g0219", "style": "standard", "source": "reworded"}
+{"id": "t0220", "text": "Der Rechner startet, aber Windows bleibt beim Laden hängen.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0220", "style": "standard", "source": "reworded"}
+{"id": "t0221", "text": "Röntgenaufnahmen öffnen sich im PACS nicht mehr.", "label": "Software/Kliniksystem", "priority": "Critical", "group": "g0221", "style": "standard", "source": "reworded"}
+{"id": "t0222", "text": "Die Anmeldung am PC klappt bei mir seit heute nicht.", "label": "Access/Identity", "priority": "Medium", "group": "g0222", "style": "standard", "source": "reworded"}
+{"id": "t0223", "text": "Mein Account ist blockiert, bitte freigeben.", "label": "Access/Identity", "priority": "Medium", "group": "g0223", "style": "standard", "source": "reworded"}
+{"id": "t0224", "text": "Im Wartebereich der Ambulanz gibt es keine Netzverbindung.", "label": "Netzwerk", "priority": "Low", "group": "g0224", "style": "standard", "source": "reworded"}
+{"id": "t0225", "text": "Auf der Intensivstation ist das Funknetz komplett ausgefallen.", "label": "Netzwerk", "priority": "Critical", "group": "g0225", "style": "standard", "source": "reworded"}
+{"id": "t0226", "text": "Der Etikettendrucker in der Blutentnahme druckt keine Patientenetiketten mehr.", "label": "Hardware", "priority": "High", "group": "g0226", "style": "standard", "source": "author_v2"}
+{"id": "t0227", "text": "Blutentnahme: Etiketten für die Röhrchen kommen nicht mehr raus.", "label": "Hardware", "priority": "High", "group": "g0226", "style": "colloquial", "source": "author_v2"}
+{"id": "t0228", "text": "Monitor am Narkosearbeitsplatz in Saal 4 fällt während der OP immer wieder aus.", "label": "Hardware", "priority": "Critical", "group": "g0227", "style": "standard", "source": "author_v2"}
+{"id": "t0229", "text": "OP 4: Bildschirm Anästhesie geht mitten in der Narkose aus!", "label": "Hardware", "priority": "Critical", "group": "g0227", "style": "abbreviation", "source": "author_v2"}
+{"id": "t0230", "text": "Der Drucker auf Station 6 meldet dauerhaft 'Papierstau', es steckt aber nichts drin.", "label": "Hardware", "priority": "Low", "group": "g0228", "style": "standard", "source": "author_v2"}
+{"id": "t0231", "text": "drucker stat 6 sagt papierstau, ist aber leer", "label": "Hardware", "priority": "Low", "group": "g0228", "style": "colloquial", "source": "author_v2"}
+{"id": "t0232", "text": "Die Docking-Station am Visitenwagen erkennt den Laptop nicht mehr.", "label": "Hardware", "priority": "Medium", "group": "g0229", "style": "standard", "source": "author_v2"}
+{"id": "t0233", "text": "Der Thin Client im Schwesternzimmer startet nur bis zum Logo und bleibt dann stehen.", "label": "Hardware", "priority": "Medium", "group": "g0230", "style": "standard", "source": "author_v2"}
+{"id": "t0234", "text": "Kiste im Schwesternzimmer bleibt beim Hochfahren beim Logo hängen.", "label": "Hardware", "priority": "Medium", "group": "g0230", "style": "hard", "source": "author_v2"}
+{"id": "t0235", "text": "Bitte einen zusätzlichen Monitor für den Arbeitsplatz in der Codierung bestellen.", "label": "Hardware", "priority": "Low", "group": "g0231", "style": "standard", "source": "author_v2"}
+{"id": "t0236", "text": "Der Scanner am Empfang zieht immer zwei Blätter gleichzeitig ein.", "label": "Hardware", "priority": "Low", "group": "g0232", "style": "standard", "source": "author_v2"}
+{"id": "t0237", "text": "Tastatur am Pflegestützpunkt nach Kaffee-Unfall ohne Funktion.", "label": "Hardware", "priority": "Medium", "group": "g0233", "style": "standard", "source": "author_v2"}
+{"id": "t0238", "text": "Kaffee über die Tastatur gekippt, jetzt geht gar nichts mehr.", "label": "Hardware", "priority": "Medium", "group": "g0233", "style": "colloquial", "source": "author_v2"}
+{"id": "t0239", "text": "Der Akku des Tablets für die Wunddokumentation lädt nicht mehr auf.", "label": "Hardware", "priority": "Medium", "group": "g0234", "style": "standard", "source": "author_v2"}
+{"id": "t0240", "text": "Kartenlesegerät in der Ambulanzanmeldung zeigt 'Karte nicht lesbar' bei allen Karten.", "label": "Hardware", "priority": "Medium", "group": "g0235", "style": "standard", "source": "author_v2"}
+{"id": "t0241", "text": "An der Anmeldung lässt sich keine Versichertenkarte mehr einlesen.", "label": "Hardware", "priority": "Medium", "group": "g0235", "style": "standard", "source": "author_v2"}
+{"id": "t0242", "text": "Mein Laptop wird sehr heiß und der Lüfter läuft ständig auf voller Stufe.", "label": "Hardware", "priority": "Medium", "group": "g0236", "style": "standard", "source": "author_v2"}
+{"id": "t0243", "text": "Der Bildschirm im Dienstarztzimmer hat einen breiten grünen Streifen.", "label": "Hardware", "priority": "Low", "group": "g0237", "style": "standard", "source": "author_v2"}
+{"id": "t0244", "text": "Barcodeleser für die Medikamentengabe auf der Intensivstation reagiert nicht.", "label": "Hardware", "priority": "High", "group": "g0238", "style": "standard", "source": "author_v2"}
+{"id": "t0245", "text": "ITS: Scanner für die Medikamente liest nichts mehr ein.", "label": "Hardware", "priority": "High", "group": "g0238", "style": "abbreviation", "source": "author_v2"}
+{"id": "t0246", "text": "Der Drucker in der Zentralen Notaufnahme druckt keine Aufnahmebögen mehr.", "label": "Hardware", "priority": "High", "group": "g0239", "style": "standard", "source": "author_v2"}
+{"id": "t0247", "text": "ZNA-Drucker streikt, keine Aufnahmebögen.", "label": "Hardware", "priority": "High", "group": "g0239", "style": "abbreviation", "source": "author_v2"}
+{"id": "t0248", "text": "Bitte einen Ersatz für die defekte Webcam im Konferenzraum 2 besorgen.", "label": "Hardware", "priority": "Low", "group": "g0240", "style": "standard", "source": "author_v2"}
+{"id": "t0249", "text": "Die USV im Serverraum der Radiologie piept dauerhaft.", "label": "Hardware", "priority": "High", "group": "g0241", "style": "standard", "source": "author_v2"}
+{"id": "t0250", "text": "Die Maus am Befundungsplatz springt ständig hin und her.", "label": "Hardware", "priority": "Low", "group": "g0242", "style": "standard", "source": "author_v2"}
+{"id": "t0251", "text": "Zeiger hüpft am Befundplatz wild über den Schirm.", "label": "Hardware", "priority": "Low", "group": "g0242", "style": "hard", "source": "author_v2"}
+{"id": "t0252", "text": "Der Diktiergerät-Fußschalter im Schreibbüro wird nicht erkannt.", "label": "Hardware", "priority": "Low", "group": "g0243", "style": "standard", "source": "author_v2"}
+{"id": "t0253", "text": "Das Display des Stationstelefons ist gesprungen.", "label": "Hardware", "priority": "Low", "group": "g0244", "style": "standard", "source": "author_v2"}
+{"id": "t0254", "text": "PC im OP-Saal 1 schaltet sich während der Operation einfach ab.", "label": "Hardware", "priority": "Critical", "group": "g0245", "style": "standard", "source": "author_v2"}
+{"id": "t0255", "text": "Rechner in Saal 1 geht mitten im Eingriff aus!", "label": "Hardware", "priority": "Critical", "group": "g0245", "style": "colloquial", "source": "author_v2"}
+{"id": "t0256", "text": "Der Etikettendrucker im Labor druckt die Barcodes unscharf, die Analysegeräte lesen sie nicht.", "label": "Hardware", "priority": "High", "group": "g0246", "style": "standard", "source": "author_v2"}
+{"id": "t0257", "text": "Der Lautsprecher am Rufsystem-Rechner der Station 3 gibt keinen Ton.", "label": "Hardware", "priority": "Medium", "group": "g0247", "style": "standard", "source": "author_v2"}
+{"id": "t0258", "text": "Der zweite Monitor in der Abrechnung bleibt schwarz.", "label": "Hardware", "priority": "Low", "group": "g0248", "style": "standard", "source": "author_v2"}
+{"id": "t0259", "text": "abrechnung: zweiter bildschirm zeigt nix", "label": "Hardware", "priority": "Low", "group": "g0248", "style": "colloquial", "source": "author_v2"}
+{"id": "t0260", "text": "Der Laptop für die Visite fährt nach dem Update nicht mehr hoch.", "label": "Hardware", "priority": "Medium", "group": "g0249", "style": "standard", "source": "author_v2"}
+{"id": "t0261", "text": "Bitte neuen Toner für den Drucker im Sekretariat der Chirurgie.", "label": "Hardware", "priority": "Low", "group": "g0250", "style": "standard", "source": "author_v2"}
+{"id": "t0262", "text": "Headset im Callcenter der Terminvergabe hat Wackelkontakt.", "label": "Hardware", "priority": "Low", "group": "g0251", "style": "standard", "source": "author_v2"}
+{"id": "t0263", "text": "Der Touchscreen am Infusionsplanungs-PC reagiert nur noch in der oberen Hälfte.", "label": "Hardware", "priority": "Medium", "group": "g0252", "style": "standard", "source": "author_v2"}
+{"id": "t0264", "text": "Akku vom Visitenwagen ist nach einer Stunde leer.", "label": "Hardware", "priority": "Medium", "group": "g0253", "style": "standard", "source": "author_v2"}
+{"id": "t0265", "text": "Visitenwagen macht nach einer Stunde schlapp, Strom alle.", "label": "Hardware", "priority": "Medium", "group": "g0253", "style": "colloquial", "source": "author_v2"}
+{"id": "t0266", "text": "Der Rechner am Arbeitsplatz der Stationsleitung piept beim Start viermal.", "label": "Hardware", "priority": "Medium", "group": "g0254", "style": "standard", "source": "author_v2"}
+{"id": "t0267", "text": "Aus dem Netzteil des Rechners in der Physiotherapie kommt Rauch.", "label": "Hardware", "priority": "High", "group": "g0255", "style": "standard", "source": "author_v2"}
+{"id": "t0268", "text": "Es qualmt aus dem Gerät unter dem Schreibtisch in der Physio!", "label": "Hardware", "priority": "High", "group": "g0255", "style": "hard", "source": "author_v2"}
+{"id": "t0269", "text": "Bitte eine ergonomische Tastatur für die Mitarbeiterin im Schreibdienst bestellen.", "label": "Hardware", "priority": "Low", "group": "g0256", "style": "standard", "source": "author_v2"}
+{"id": "t0270", "text": "Der Beamer im Hörsaal schaltet sich nach zehn Minuten ab.", "label": "Hardware", "priority": "Low", "group": "g0257", "style": "standard", "source": "author_v2"}
+{"id": "t0271", "text": "Die Festplatte im Arztrechner meldet SMART-Fehler.", "label": "Hardware", "priority": "Medium", "group": "g0258", "style": "standard", "source": "author_v2"}
+{"id": "t0272", "text": "Der Drucker auf der Kinderstation zieht nur jedes zweite Blatt ein.", "label": "Hardware", "priority": "Low", "group": "g0259", "style": "standard", "source": "author_v2"}
+{"id": "t0273", "text": "Der Scanner für die Patientenarmbänder in der Geburtshilfe ist ausgefallen.", "label": "Hardware", "priority": "High", "group": "g0260", "style": "standard", "source": "author_v2"}
+{"id": "t0274", "text": "Kreißsaal: Armband-Scanner tot.", "label": "Hardware", "priority": "High", "group": "g0260", "style": "abbreviation", "source": "author_v2"}
+{"id": "t0275", "text": "Kein Bild auf dem Großbildschirm in der Leitstelle der ZNA.", "label": "Hardware", "priority": "High", "group": "g0261", "style": "standard", "source": "author_v2"}
+{"id": "t0276", "text": "Mein Monitor flackert, wenn ich das Kabel bewege.", "label": "Hardware", "priority": "Low", "group": "g0262", "style": "standard", "source": "author_v2"}
+{"id": "t0277", "text": "Die Tastatur am Aufnahmeplatz schreibt bei einigen Tasten doppelte Buchstaben.", "label": "Hardware", "priority": "Low", "group": "g0263", "style": "standard", "source": "author_v2"}
+{"id": "t0278", "text": "Tastatur schreibt alles doppellt", "label": "Hardware", "priority": "Low", "group": "g0263", "style": "colloquial", "source": "author_v2"}
+{"id": "t0279", "text": "Der Rechner in der Sterilgutversorgung ist sehr laut und stürzt ab, wenn er warm wird.", "label": "Hardware", "priority": "Medium", "group": "g0264", "style": "standard", "source": "author_v2"}
+{"id": "t0280", "text": "Bitte ein Ladekabel für das Diensthandy der Rufbereitschaft.", "label": "Hardware", "priority": "Low", "group": "g0265", "style": "standard", "source": "author_v2"}
+{"id": "t0281", "text": "Diensthandy der Oberärztin geht nicht mehr an.", "label": "Hardware", "priority": "Medium", "group": "g0266", "style": "standard", "source": "author_v2"}
+{"id": "t0282", "text": "Das Handy für den Hintergrunddienst bleibt tot, auch am Ladegerät.", "label": "Hardware", "priority": "Medium", "group": "g0266", "style": "standard", "source": "author_v2"}
+{"id": "t0283", "text": "Der Etikettendrucker in der Apotheke druckt verschobene Etiketten.", "label": "Hardware", "priority": "Medium", "group": "g0267", "style": "standard", "source": "author_v2"}
+{"id": "t0284", "text": "Fingerabdruckleser am Medikamentenschrank erkennt niemanden mehr.", "label": "Hardware", "priority": "High", "group": "g0268", "style": "standard", "source": "author_v2"}
+{"id": "t0285", "text": "Der Monitor am Befundungsplatz der Radiologie zeigt Farbverfälschungen.", "label": "Hardware", "priority": "Medium", "group": "g0269", "style": "standard", "source": "author_v2"}
+{"id": "t0286", "text": "Der PC in der Patientenaufnahme ist nach einem Wasserschaden ausgefallen.", "label": "Hardware", "priority": "Medium", "group": "g0270", "style": "standard", "source": "author_v2"}
+{"id": "t0287", "text": "Der Drucker im Arztzimmer druckt nur noch leere Seiten.", "label": "Hardware", "priority": "Low", "group": "g0271", "style": "standard", "source": "author_v2"}
+{"id": "t0288", "text": "Blätter kommen weiß raus, obwohl Toner neu ist.", "label": "Hardware", "priority": "Low", "group": "g0271", "style": "hard", "source": "author_v2"}
+{"id": "t0289", "text": "Die Kamera für die Wundfotos wird am PC nicht erkannt.", "label": "Hardware", "priority": "Low", "group": "g0272", "style": "standard", "source": "author_v2"}
+{"id": "t0290", "text": "Der Mini-PC am Bettenterminal in Zimmer 214 reagiert nicht mehr.", "label": "Hardware", "priority": "Low", "group": "g0273", "style": "standard", "source": "author_v2"}
+{"id": "t0291", "text": "Bitte die defekte Maus im Stationszimmer der 8A austauschen.", "label": "Hardware", "priority": "Low", "group": "g0274", "style": "standard", "source": "author_v2"}
+{"id": "t0292", "text": "Die Webcam für die Videosprechstunde zeigt nur ein schwarzes Bild.", "label": "Hardware", "priority": "Medium", "group": "g0275", "style": "standard", "source": "author_v2"}
+{"id": "t0293", "text": "Der Drucker in der Pathologie zerknittert jedes Blatt.", "label": "Hardware", "priority": "Low", "group": "g0276", "style": "standard", "source": "author_v2"}
+{"id": "t0294", "text": "Der Laptop der Hygienefachkraft hat einen gebrochenen Bildschirm.", "label": "Hardware", "priority": "Medium", "group": "g0277", "style": "standard", "source": "author_v2"}
+{"id": "t0295", "text": "Am Arbeitsplatz in der IMC funktionieren weder Maus noch Tastatur.", "label": "Hardware", "priority": "High", "group": "g0278", "style": "standard", "source": "author_v2"}
+{"id": "t0296", "text": "IMC: Eingabegeräte am PC komplett ohne Reaktion.", "label": "Hardware", "priority": "High", "group": "g0278", "style": "abbreviation", "source": "author_v2"}
+{"id": "t0297", "text": "Der Rechner in der Endoskopie startet ständig neu.", "label": "Hardware", "priority": "High", "group": "g0279", "style": "standard", "source": "author_v2"}
+{"id": "t0298", "text": "Bitte einen USB-Stick mit Verschlüsselung für die Qualitätsbeauftragte.", "label": "Hardware", "priority": "Low", "group": "g0280", "style": "standard", "source": "author_v2"}
+{"id": "t0299", "text": "Kein Ton aus den Lautsprechern im Seminarraum.", "label": "Hardware", "priority": "Low", "group": "g0281", "style": "standard", "source": "author_v2"}
+{"id": "t0300", "text": "Der Akku vom Diktiergerät hält keinen halben Tag mehr.", "label": "Hardware", "priority": "Low", "group": "g0282", "style": "standard", "source": "author_v2"}
+{"id": "t0301", "text": "Der Plotter in der Haustechnik druckt nur noch halbe Pläne.", "label": "Hardware", "priority": "Low", "group": "g0283", "style": "standard", "source": "author_v2"}
+{"id": "t0302", "text": "Bitte das Gerät auf meinem Schreibtisch tauschen, es ist uralt und ganz langsam.", "label": "Hardware", "priority": "Low", "group": "g0284", "style": "hard", "source": "author_v2"}
+{"id": "t0303", "text": "Das Ding für die Gesundheitskarte blinkt nur noch rot.", "label": "Hardware", "priority": "Medium", "group": "g0285", "style": "hard", "source": "author_v2"}
+{"id": "t0304", "text": "Der Drucker für die Arztbriefe in der Kardiologie meldet einen Fixierfehler.", "label": "Hardware", "priority": "Medium", "group": "g0286", "style": "standard", "source": "author_v2"}
+{"id": "t0305", "text": "Kardio-Drucker: Fehler Fixiereinheit, druckt nix mehr", "label": "Hardware", "priority": "Medium", "group": "g0286", "style": "colloquial", "source": "author_v2"}
+{"id": "t0306", "text": "Der Monitor an der zentralen Überwachung der Station flackert und wird dunkel.", "label": "Hardware", "priority": "High", "group": "g0287", "style": "standard", "source": "author_v2"}
+{"id": "t0307", "text": "Am Pflegewagen ist die Halterung für das Tablet abgebrochen.", "label": "Hardware", "priority": "Low", "group": "g0288", "style": "standard", "source": "author_v2"}
+{"id": "t0308", "text": "Bitte zwei zusätzliche Headsets für die Telefonzentrale.", "label": "Hardware", "priority": "Low", "group": "g0289", "style": "standard", "source": "author_v2"}
+{"id": "t0309", "text": "Der Rechner im Kreißsaal zeigt nach dem Einschalten nur 'No Boot Device'.", "label": "Hardware", "priority": "High", "group": "g0290", "style": "standard", "source": "author_v2"}
+{"id": "t0310", "text": "KRS-PC: 'no boot device', fährt nicht hoch.", "label": "Hardware", "priority": "High", "group": "g0290", "style": "abbreviation", "source": "author_v2"}
+{"id": "t0311", "text": "Der Barcodescanner an der Apothekenausgabe piept, überträgt aber nichts.", "label": "Hardware", "priority": "Medium", "group": "g0291", "style": "standard", "source": "author_v2"}
+{"id": "t0312", "text": "Die Tastatur am Laptop der Nachtschicht hat mehrere fehlende Tasten.", "label": "Hardware", "priority": "Low", "group": "g0292", "style": "standard", "source": "author_v2"}
+{"id": "t0313", "text": "Der Schirm im Untersuchungsraum 5 bleibt dunkel, die Lampe am Gerät leuchtet aber.", "label": "Hardware", "priority": "Medium", "group": "g0293", "style": "hard", "source": "author_v2"}
+{"id": "t0314", "text": "Der Drucker im Labor druckt die Probenlisten unleserlich.", "label": "Hardware", "priority": "Medium", "group": "g0294", "style": "standard", "source": "author_v2"}
+{"id": "t0315", "text": "Bitte den defekten Monitor im Wartebereich für die Aufrufanzeige ersetzen.", "label": "Hardware", "priority": "Low", "group": "g0295", "style": "standard", "source": "author_v2"}
+{"id": "t0316", "text": "Der Arbeitsplatzrechner der Sozialberatung startet nicht mehr.", "label": "Hardware", "priority": "Medium", "group": "g0296", "style": "standard", "source": "author_v2"}
+{"id": "t0317", "text": "In der Dialyse hat der PC am Behandlungsplatz 3 einen Bluescreen nach dem anderen.", "label": "Hardware", "priority": "High", "group": "g0297", "style": "standard", "source": "author_v2"}
+{"id": "t0318", "text": "Das Etikettengerät in der Zentralsterilisation klebt die Etiketten schief und doppelt.", "label": "Hardware", "priority": "Low", "group": "g0298", "style": "standard", "source": "author_v2"}
+{"id": "t0319", "text": "Im KIS lassen sich keine neuen Patienten aufnehmen, die Maske bricht mit einem Fehler ab.", "label": "Software/Kliniksystem", "priority": "Critical", "group": "g0299", "style": "standard", "source": "author_v2"}
+{"id": "t0320", "text": "Aufnahme im KIS unmöglich, Fehler beim Anlegen neuer Fälle.", "label": "Software/Kliniksystem", "priority": "Critical", "group": "g0299", "style": "abbreviation", "source": "author_v2"}
+{"id": "t0321", "text": "Das PACS zeigt bei allen Patienten die Voraufnahmen nicht mehr an.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0300", "style": "standard", "source": "author_v2"}
+{"id": "t0322", "text": "Im LIS werden eingegangene Proben nicht mehr dem Auftrag zugeordnet.", "label": "Software/Kliniksystem", "priority": "Critical", "group": "g0301", "style": "standard", "source": "author_v2"}
+{"id": "t0323", "text": "Labor: Proben hängen ohne Auftrag im System.", "label": "Software/Kliniksystem", "priority": "Critical", "group": "g0301", "style": "colloquial", "source": "author_v2"}
+{"id": "t0324", "text": "Die Pflegedokumentation zeigt bei Station 4 nur eine leere Patientenliste.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0302", "style": "standard", "source": "author_v2"}
+{"id": "t0325", "text": "Der Medikationsplan im KIS rechnet die Dosierung in falschen Einheiten um.", "label": "Software/Kliniksystem", "priority": "Critical", "group": "g0303", "style": "standard", "source": "author_v2"}
+{"id": "t0326", "text": "Dosis wird im Medikationsmodul in mg statt µg angezeigt!", "label": "Software/Kliniksystem", "priority": "Critical", "group": "g0303", "style": "colloquial", "source": "author_v2"}
+{"id": "t0327", "text": "Die OP-Planungssoftware lässt sich nach dem Update nicht mehr starten.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0304", "style": "standard", "source": "author_v2"}
+{"id": "t0328", "text": "Der Arztbrief übernimmt die Diagnosen nicht aus der Fallakte.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0305", "style": "standard", "source": "author_v2"}
+{"id": "t0329", "text": "Diagnosen fehlen im Brief, obwohl sie in der Akte stehen.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0305", "style": "hard", "source": "author_v2"}
+{"id": "t0330", "text": "Excel stürzt beim Öffnen der Dienstplanvorlage ab.", "label": "Software/Kliniksystem", "priority": "Low", "group": "g0306", "style": "standard", "source": "author_v2"}
+{"id": "t0331", "text": "Im RIS lassen sich keine Termine für das CT anlegen.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0307", "style": "standard", "source": "author_v2"}
+{"id": "t0332", "text": "RIS: CT-Termine können nicht gebucht werden.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0307", "style": "abbreviation", "source": "author_v2"}
+{"id": "t0333", "text": "Das Laborprogramm druckt die Befunde mit falschem Datum.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0308", "style": "standard", "source": "author_v2"}
+{"id": "t0334", "text": "Die Vitalwerte von den Überwachungsmonitoren kommen nicht im PDMS an.", "label": "Software/Kliniksystem", "priority": "Critical", "group": "g0309", "style": "standard", "source": "author_v2"}
+{"id": "t0335", "text": "ITS: Werte vom Monitor landen nicht mehr in der Kurve.", "label": "Software/Kliniksystem", "priority": "Critical", "group": "g0309", "style": "abbreviation", "source": "author_v2"}
+{"id": "t0336", "text": "Outlook synchronisiert den gemeinsamen Kalender der Ambulanz nicht.", "label": "Software/Kliniksystem", "priority": "Low", "group": "g0310", "style": "standard", "source": "author_v2"}
+{"id": "t0337", "text": "Beim Öffnen von Befunden im Dokumentenarchiv kommt 'Zugriff fehlgeschlagen: Datei beschädigt'.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0311", "style": "standard", "source": "author_v2"}
+{"id": "t0338", "text": "Die Spracherkennung für Arztbriefe erkennt seit dem Update kaum noch Wörter.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0312", "style": "standard", "source": "author_v2"}
+{"id": "t0339", "text": "Diktat wird nur noch als Kauderwelsch übernommen.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0312", "style": "hard", "source": "author_v2"}
+{"id": "t0340", "text": "Das KIS zeigt bei einer Patientin die Allergien eines anderen Patienten an.", "label": "Software/Kliniksystem", "priority": "Critical", "group": "g0313", "style": "standard", "source": "author_v2"}
+{"id": "t0341", "text": "Im Entlassmanagement-Modul lässt sich der Entlassbrief nicht abschließen.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0314", "style": "standard", "source": "author_v2"}
+{"id": "t0342", "text": "Der PDF-Reader öffnet keine Dateien mehr.", "label": "Software/Kliniksystem", "priority": "Low", "group": "g0315", "style": "standard", "source": "author_v2"}
+{"id": "t0343", "text": "pdfs gehen nicht mehr auf", "label": "Software/Kliniksystem", "priority": "Low", "group": "g0315", "style": "colloquial", "source": "author_v2"}
+{"id": "t0344", "text": "Die Blutbank-Software zeigt bei Konserven den falschen Ablaufstatus.", "label": "Software/Kliniksystem", "priority": "Critical", "group": "g0316", "style": "standard", "source": "author_v2"}
+{"id": "t0345", "text": "Die Essensanforderung für Patienten lässt sich nicht mehr speichern.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0317", "style": "standard", "source": "author_v2"}
+{"id": "t0346", "text": "Das Abrechnungsprogramm meldet bei jedem Fall 'Grouper nicht verfügbar'.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0318", "style": "standard", "source": "author_v2"}
+{"id": "t0347", "text": "Das PACS lädt Aufnahmen extrem langsam, ein CT braucht mehrere Minuten.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0319", "style": "standard", "source": "author_v2"}
+{"id": "t0348", "text": "Bilder bauen sich im Viewer quälend langsam auf.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0319", "style": "hard", "source": "author_v2"}
+{"id": "t0349", "text": "Im KIS fehlen seit heute Nacht alle Verlegungen.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0320", "style": "standard", "source": "author_v2"}
+{"id": "t0350", "text": "Nach dem Update ist in Word die Rechtschreibprüfung auf Englisch.", "label": "Software/Kliniksystem", "priority": "Low", "group": "g0321", "style": "standard", "source": "author_v2"}
+{"id": "t0351", "text": "Die App für die mobile Visite stürzt beim Öffnen der Medikation ab.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0322", "style": "standard", "source": "author_v2"}
+{"id": "t0352", "text": "Visiten-App crasht, sobald man die Medikamente öffnet.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0322", "style": "colloquial", "source": "author_v2"}
+{"id": "t0353", "text": "Das Wunddokumentationsprogramm speichert keine Fotos mehr.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0323", "style": "standard", "source": "author_v2"}
+{"id": "t0354", "text": "Die Schnittstelle zwischen Labor und KIS schickt Befunde doppelt.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0324", "style": "standard", "source": "author_v2"}
+{"id": "t0355", "text": "Der Dienstplan zeigt für nächste Woche keine Nachtdienste an.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0325", "style": "standard", "source": "author_v2"}
+{"id": "t0356", "text": "Bitte die neue Version der Statistiksoftware auf meinem Rechner installieren.", "label": "Software/Kliniksystem", "priority": "Low", "group": "g0326", "style": "standard", "source": "author_v2"}
+{"id": "t0357", "text": "Im OP-Dokumentationssystem lassen sich keine Implantate erfassen.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0327", "style": "standard", "source": "author_v2"}
+{"id": "t0358", "text": "Das Programm für die Pflegeplanung hängt bei jedem Speichern eine Minute.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0328", "style": "standard", "source": "author_v2"}
+{"id": "t0359", "text": "pflegeplanung speichern dauert ewig", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0328", "style": "colloquial", "source": "author_v2"}
+{"id": "t0360", "text": "Der Befund-Viewer in der Ambulanz zeigt nur graue Kästchen statt Bilder.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0329", "style": "standard", "source": "author_v2"}
+{"id": "t0361", "text": "Teams startet nicht mehr, Fehlermeldung beim Laden des Profils.", "label": "Software/Kliniksystem", "priority": "Low", "group": "g0330", "style": "standard", "source": "author_v2"}
+{"id": "t0362", "text": "Im KIS werden Laborwerte ohne Referenzbereich angezeigt.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0331", "style": "standard", "source": "author_v2"}
+{"id": "t0363", "text": "Das Ticketsystem der Haustechnik lässt keine neuen Meldungen zu.", "label": "Software/Kliniksystem", "priority": "Low", "group": "g0332", "style": "standard", "source": "author_v2"}
+{"id": "t0364", "text": "In der Kurve werden die Uhrzeiten der Medikamentengaben um eine Stunde verschoben angezeigt.", "label": "Software/Kliniksystem", "priority": "Critical", "group": "g0333", "style": "standard", "source": "author_v2"}
+{"id": "t0365", "text": "Zeiten der Gaben in der Kurve stimmen nicht, alles eine Stunde daneben.", "label": "Software/Kliniksystem", "priority": "Critical", "group": "g0333", "style": "hard", "source": "author_v2"}
+{"id": "t0366", "text": "Das Terminbuchungsportal für Patienten zeigt keine freien Termine mehr.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0334", "style": "standard", "source": "author_v2"}
+{"id": "t0367", "text": "Die Software für die Sterilgutverfolgung findet keine Chargen mehr.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0335", "style": "standard", "source": "author_v2"}
+{"id": "t0368", "text": "Beim Drucken aus dem KIS erscheint 'Formular nicht gefunden'.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0336", "style": "standard", "source": "author_v2"}
+{"id": "t0369", "text": "Der Browser zeigt das Intranet nur noch verzerrt an.", "label": "Software/Kliniksystem", "priority": "Low", "group": "g0337", "style": "standard", "source": "author_v2"}
+{"id": "t0370", "text": "Das EKG-Archiv öffnet keine Kurven von vor dem Update.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0338", "style": "standard", "source": "author_v2"}
+{"id": "t0371", "text": "Die Anwendung für die Bettendisposition zeigt freie Betten als belegt an.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0339", "style": "standard", "source": "author_v2"}
+{"id": "t0372", "text": "Bettenplanung: freie Betten erscheinen als belegt.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0339", "style": "standard", "source": "author_v2"}
+{"id": "t0373", "text": "Bitte das Programm für die Rechnungsprüfung aktualisieren, es ist eine neue Version erschienen.", "label": "Software/Kliniksystem", "priority": "Low", "group": "g0340", "style": "standard", "source": "author_v2"}
+{"id": "t0374", "text": "Im Patientenportal kommen die hochgeladenen Vorbefunde nicht an.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0341", "style": "standard", "source": "author_v2"}
+{"id": "t0375", "text": "Die Dialyse-Software übernimmt die Gewichte der Patienten nicht.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0342", "style": "standard", "source": "author_v2"}
+{"id": "t0376", "text": "Das Fallakten-Fenster im KIS schließt sich beim Scrollen von selbst.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0343", "style": "standard", "source": "author_v2"}
+{"id": "t0377", "text": "Fallakte macht beim Runterscrollen einfach zu", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0343", "style": "colloquial", "source": "author_v2"}
+{"id": "t0378", "text": "Das Qualitätsmanagement-Handbuch im Intranet zeigt Fehler 500.", "label": "Software/Kliniksystem", "priority": "Low", "group": "g0344", "style": "standard", "source": "author_v2"}
+{"id": "t0379", "text": "Die Anästhesie-Dokumentation lässt sich im OP nicht öffnen.", "label": "Software/Kliniksystem", "priority": "Critical", "group": "g0345", "style": "standard", "source": "author_v2"}
+{"id": "t0380", "text": "Narkoseprotokoll im Saal 3 startet nicht!", "label": "Software/Kliniksystem", "priority": "Critical", "group": "g0345", "style": "abbreviation", "source": "author_v2"}
+{"id": "t0381", "text": "Beim Export der Daten für das Krebsregister bricht das Programm ab.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0346", "style": "standard", "source": "author_v2"}
+{"id": "t0382", "text": "Das Formular für die Pflegeüberleitung ist nach dem Update leer.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0347", "style": "standard", "source": "author_v2"}
+{"id": "t0383", "text": "Der Virenscanner meldet bei jedem Start eine Datei aus dem Diktatordner.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0348", "style": "standard", "source": "author_v2"}
+{"id": "t0384", "text": "Mein Excel-Makro für die Statistik läuft nicht mehr.", "label": "Software/Kliniksystem", "priority": "Low", "group": "g0349", "style": "standard", "source": "author_v2"}
+{"id": "t0385", "text": "Die Anordnungen im KIS werden nicht an die Pflege weitergeleitet.", "label": "Software/Kliniksystem", "priority": "Critical", "group": "g0350", "style": "standard", "source": "author_v2"}
+{"id": "t0386", "text": "Ärztliche Anordnungen kommen bei der Pflege nicht an.", "label": "Software/Kliniksystem", "priority": "Critical", "group": "g0350", "style": "hard", "source": "author_v2"}
+{"id": "t0387", "text": "Das Programm für die Medizinprodukte-Verwaltung zeigt keine Wartungstermine.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0351", "style": "standard", "source": "author_v2"}
+{"id": "t0388", "text": "Der Konsilschein lässt sich im KIS nicht versenden.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0352", "style": "standard", "source": "author_v2"}
+{"id": "t0389", "text": "Fehlercode 0xC0000142 beim Start der Archivsoftware.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0353", "style": "standard", "source": "author_v2"}
+{"id": "t0390", "text": "Archivprogramm: Anwendung konnte nicht korrekt gestartet werden (0xc0000142).", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0353", "style": "standard", "source": "author_v2"}
+{"id": "t0391", "text": "Der Speiseplan im Intranet ist seit zwei Wochen nicht aktualisiert.", "label": "Software/Kliniksystem", "priority": "Low", "group": "g0354", "style": "standard", "source": "author_v2"}
+{"id": "t0392", "text": "Die Pathologie-Software kann keine Schnitte mehr dem Fall zuordnen.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0355", "style": "standard", "source": "author_v2"}
+{"id": "t0393", "text": "Bei der Visite erscheinen im Tablet veraltete Laborwerte von gestern.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0356", "style": "standard", "source": "author_v2"}
+{"id": "t0394", "text": "Das Patientenaufrufsystem in der Ambulanz zeigt falsche Nummern.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0357", "style": "standard", "source": "author_v2"}
+{"id": "t0395", "text": "Die Bildbearbeitung für die Endoskopie-Fotos startet nicht.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0358", "style": "standard", "source": "author_v2"}
+{"id": "t0396", "text": "Programm zeigt nur noch eine Sanduhr, wenn ich den Fall öffnen will.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0359", "style": "hard", "source": "author_v2"}
+{"id": "t0397", "text": "Seit dem Patch lässt sich im Kalender kein Termin mehr verschieben.", "label": "Software/Kliniksystem", "priority": "Low", "group": "g0360", "style": "colloquial", "source": "author_v2"}
+{"id": "t0398", "text": "Bitte die Lizenz für das Grafikprogramm im Marketing verlängern.", "label": "Software/Kliniksystem", "priority": "Low", "group": "g0361", "style": "standard", "source": "author_v2"}
+{"id": "t0399", "text": "Die Medikationsprüfung meldet keine Wechselwirkungen mehr.", "label": "Software/Kliniksystem", "priority": "Critical", "group": "g0362", "style": "standard", "source": "author_v2"}
+{"id": "t0400", "text": "Das Krankenhausinformationssystem ist auf allen Rechnern der Chirurgie extrem langsam.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0363", "style": "standard", "source": "author_v2"}
+{"id": "t0401", "text": "KIS in der ganzen Chirurgie zäh wie Kaugummi.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0363", "style": "colloquial", "source": "author_v2"}
+{"id": "t0402", "text": "Nach der Umstellung auf die neue Version fehlen im KIS die Pflegediagnosen.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0364", "style": "standard", "source": "author_v2"}
+{"id": "t0403", "text": "Die Rezeptschreibung im Ambulanzmodul druckt kein Rezept aus.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0365", "style": "standard", "source": "author_v2"}
+{"id": "t0404", "text": "Rezept geht aus dem Programm nicht raus, Druck tut nix.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0365", "style": "hard", "source": "author_v2"}
+{"id": "t0405", "text": "Der Arztbrief-Editor springt beim Tippen immer an den Anfang.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0366", "style": "standard", "source": "author_v2"}
+{"id": "t0406", "text": "Im PACS werden die Aufnahmen eines Patienten unter einem anderen Namen angezeigt.", "label": "Software/Kliniksystem", "priority": "Critical", "group": "g0367", "style": "standard", "source": "author_v2"}
+{"id": "t0407", "text": "Das Programm für die Hygienestatistik zeigt keine Daten mehr seit Montag.", "label": "Software/Kliniksystem", "priority": "Low", "group": "g0368", "style": "standard", "source": "author_v2"}
+{"id": "t0408", "text": "Bitte Adobe Acrobat Pro auf dem Rechner im Sekretariat installieren.", "label": "Software/Kliniksystem", "priority": "Low", "group": "g0369", "style": "standard", "source": "author_v2"}
+{"id": "t0409", "text": "Die Fieberkurve lädt bei Kindern keine Gewichtsdaten.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0370", "style": "standard", "source": "author_v2"}
+{"id": "t0410", "text": "Beim Scannen in die Akte erscheint 'Import fehlgeschlagen'.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0371", "style": "standard", "source": "author_v2"}
+{"id": "t0411", "text": "Die Leistungserfassung im OP speichert keine Schnitt-Naht-Zeiten.", "label": "Software/Kliniksystem", "priority": "Medium", "group": "g0372", "style": "standard", "source": "author_v2"}
+{"id": "t0412", "text": "Laborauftrag lässt sich im KIS nicht abschicken, Button grau.", "label": "Software/Kliniksystem", "priority": "High", "group": "g0373", "style": "colloquial", "source": "author_v2"}
+{"id": "t0413", "text": "Die neue Stationsärztin der Inneren braucht ab dem 1. einen KIS-Zugang mit Arztrolle.", "label": "Access/Identity", "priority": "Low", "group": "g0374", "style": "standard", "source": "author_v2"}
+{"id": "t0414", "text": "KIS-Benutzer für neue Ärztin Innere ab Monatsanfang anlegen.", "label": "Access/Identity", "priority": "Low", "group": "g0374", "style": "abbreviation", "source": "author_v2"}
+{"id": "t0415", "text": "Mein Passwort ist abgelaufen und ich bin gerade im Nachtdienst auf der ITS.", "label": "Access/Identity", "priority": "High", "group": "g0375", "style": "standard", "source": "author_v2"}
+{"id": "t0416", "text": "ITS-Nachtdienst: komme nicht rein, Kennwort abgelaufen!", "label": "Access/Identity", "priority": "High", "group": "g0375", "style": "abbreviation", "source": "author_v2"}
+{"id": "t0417", "text": "Bitte meinen Benutzer entsperren, ich habe mich dreimal vertippt.", "label": "Access/Identity", "priority": "Medium", "group": "g0376", "style": "standard", "source": "author_v2"}
+{"id": "t0418", "text": "hab mich vertippt, jetzt bin ich gesperrt", "label": "Access/Identity", "priority": "Medium", "group": "g0376", "style": "colloquial", "source": "author_v2"}
+{"id": "t0419", "text": "Der Assistenzarzt sieht im PACS nur seine eigenen Patienten, nicht die der Station.", "label": "Access/Identity", "priority": "Medium", "group": "g0377", "style": "standard", "source": "author_v2"}
+{"id": "t0420", "text": "Für das Audit braucht die externe Prüferin eine Woche lang Lesezugriff auf das QM-Laufwerk.", "label": "Access/Identity", "priority": "Low", "group": "g0378", "style": "standard", "source": "author_v2"}
+{"id": "t0421", "text": "Der Zwei-Faktor-Code wird auf meinem neuen Handy nicht angezeigt.", "label": "Access/Identity", "priority": "Medium", "group": "g0379", "style": "standard", "source": "author_v2"}
+{"id": "t0422", "text": "Neues Handy, jetzt kommt kein Code für die Anmeldung mehr.", "label": "Access/Identity", "priority": "Medium", "group": "g0379", "style": "hard", "source": "author_v2"}
+{"id": "t0423", "text": "Eine Pflegekraft hat das Haus verlassen, ihr Zugang ist aber noch aktiv.", "label": "Access/Identity", "priority": "Medium", "group": "g0380", "style": "standard", "source": "author_v2"}
+{"id": "t0424", "text": "Ich kann mich am PC anmelden, aber das KIS sagt 'keine Berechtigung'.", "label": "Access/Identity", "priority": "Medium", "group": "g0381", "style": "standard", "source": "author_v2"}
+{"id": "t0425", "text": "Bitte Schreibrechte auf den Ordner 'Dienstplanung' für die Stationsleitung der 3B.", "label": "Access/Identity", "priority": "Low", "group": "g0382", "style": "standard", "source": "author_v2"}
+{"id": "t0426", "text": "Mein Mitarbeiterausweis wird am Anmeldeterminal nicht mehr akzeptiert.", "label": "Access/Identity", "priority": "Medium", "group": "g0383", "style": "standard", "source": "author_v2"}
+{"id": "t0427", "text": "Karte ans Terminal gehalten, nichts passiert, komme nicht rein.", "label": "Access/Identity", "priority": "Medium", "group": "g0383", "style": "hard", "source": "author_v2"}
+{"id": "t0428", "text": "Der Notfallzugang für das KIS (Break-Glass) funktioniert in der ZNA nicht.", "label": "Access/Identity", "priority": "Critical", "group": "g0384", "style": "standard", "source": "author_v2"}
+{"id": "t0429", "text": "ZNA: Notfall-Login ins KIS geht nicht!", "label": "Access/Identity", "priority": "Critical", "group": "g0384", "style": "abbreviation", "source": "author_v2"}
+{"id": "t0430", "text": "Die Signaturkarte ist gesperrt, ich kann keine Befunde mehr freigeben.", "label": "Access/Identity", "priority": "High", "group": "g0385", "style": "standard", "source": "author_v2"}
+{"id": "t0431", "text": "Bitte für die Famulantin einen befristeten Zugang bis Ende September.", "label": "Access/Identity", "priority": "Low", "group": "g0386", "style": "standard", "source": "author_v2"}
+{"id": "t0432", "text": "Kennwortrichtlinie: Mein neues Passwort wird immer als zu schwach abgelehnt.", "label": "Access/Identity", "priority": "Medium", "group": "g0387", "style": "standard", "source": "author_v2"}
+{"id": "t0433", "text": "Der Oberarzt braucht Zugriff auf die Befunde der Privatambulanz.", "label": "Access/Identity", "priority": "Medium", "group": "g0388", "style": "standard", "source": "author_v2"}
+{"id": "t0434", "text": "Mein Benutzername wird beim Login nicht gefunden.", "label": "Access/Identity", "priority": "Medium", "group": "g0389", "style": "standard", "source": "author_v2"}
+{"id": "t0435", "text": "benutzer unbekannt beim anmelden", "label": "Access/Identity", "priority": "Medium", "group": "g0389", "style": "colloquial", "source": "author_v2"}
+{"id": "t0436", "text": "Bitte das Konto des verstorbenen Kollegen sperren und das Postfach sichern.", "label": "Access/Identity", "priority": "Medium", "group": "g0390", "style": "standard", "source": "author_v2"}
+{"id": "t0437", "text": "Ich habe nach dem Stationswechsel noch die alten Rechte und sehe die neuen Patienten nicht.", "label": "Access/Identity", "priority": "Medium", "group": "g0391", "style": "standard", "source": "author_v2"}
+{"id": "t0438", "text": "Die Anmeldung per Fingerabdruck am Medikamentenschrank klappt bei mir nicht.", "label": "Access/Identity", "priority": "High", "group": "g0392", "style": "standard", "source": "author_v2"}
+{"id": "t0439", "text": "Bitte Adminrechte für die Installation der Messsoftware in der Lungenfunktion.", "label": "Access/Identity", "priority": "Low", "group": "g0393", "style": "standard", "source": "author_v2"}
+{"id": "t0440", "text": "VPN-Zugang für den Homeoffice-Tag der Codierkräfte freischalten.", "label": "Access/Identity", "priority": "Low", "group": "g0394", "style": "standard", "source": "author_v2"}
+{"id": "t0441", "text": "Codierung braucht Fernzugang fürs Homeoffice, bitte freischalten.", "label": "Access/Identity", "priority": "Low", "group": "g0394", "style": "standard", "source": "author_v2"}
+{"id": "t0442", "text": "Mein Konto wurde nach dem Urlaub deaktiviert.", "label": "Access/Identity", "priority": "Medium", "group": "g0395", "style": "standard", "source": "author_v2"}
+{"id": "t0443", "text": "Die Rolle 'Stationsleitung' fehlt mir im Dienstplanprogramm.", "label": "Access/Identity", "priority": "Medium", "group": "g0396", "style": "standard", "source": "author_v2"}
+{"id": "t0444", "text": "Der Servicetechniker der Medizintechnik braucht morgen einen Gastzugang.", "label": "Access/Identity", "priority": "Low", "group": "g0397", "style": "standard", "source": "author_v2"}
+{"id": "t0445", "text": "Ich komme in das Lernportal nicht rein, es sagt 'Benutzer nicht lizenziert'.", "label": "Access/Identity", "priority": "Low", "group": "g0398", "style": "standard", "source": "author_v2"}
+{"id": "t0446", "text": "Beim Einloggen in die mobile Visite kommt 'Token ungültig'.", "label": "Access/Identity", "priority": "Medium", "group": "g0399", "style": "standard", "source": "author_v2"}
+{"id": "t0447", "text": "Bitte die E-Mail-Weiterleitung für die Abwesenheit meiner Kollegin einrichten.", "label": "Access/Identity", "priority": "Low", "group": "g0400", "style": "standard", "source": "author_v2"}
+{"id": "t0448", "text": "Die Anästhesistin kann im OP die Narkosedokumentation nicht öffnen: 'Rolle fehlt'.", "label": "Access/Identity", "priority": "Critical", "group": "g0401", "style": "standard", "source": "author_v2"}
+{"id": "t0449", "text": "Narkoseärztin im Saal hat keine Rechte für das Protokoll!", "label": "Access/Identity", "priority": "Critical", "group": "g0401", "style": "hard", "source": "author_v2"}
+{"id": "t0450", "text": "Bitte meine Benutzerrechte prüfen, ich sehe plötzlich Patienten anderer Stationen.", "label": "Access/Identity", "priority": "High", "group": "g0402", "style": "standard", "source": "author_v2"}
+{"id": "t0451", "text": "Das Single-Sign-On fragt bei jedem Programm erneut nach dem Passwort.", "label": "Access/Identity", "priority": "Medium", "group": "g0403", "style": "standard", "source": "author_v2"}
+{"id": "t0452", "text": "Mein Zertifikat für die elektronische Signatur läuft nächste Woche ab.", "label": "Access/Identity", "priority": "Low", "group": "g0404", "style": "standard", "source": "author_v2"}
+{"id": "t0453", "text": "Ich bin aus dem Gemeinschaftspostfach der Ambulanz ausgesperrt.", "label": "Access/Identity", "priority": "Medium", "group": "g0405", "style": "standard", "source": "author_v2"}
+{"id": "t0454", "text": "Komme nicht mehr ins gemeinsame Ambulanz-Postfach.", "label": "Access/Identity", "priority": "Medium", "group": "g0405", "style": "colloquial", "source": "author_v2"}
+{"id": "t0455", "text": "Bitte einen Sammelaccount für das Labor-Terminal abschaffen und persönliche Konten anlegen.", "label": "Access/Identity", "priority": "Low", "group": "g0406", "style": "standard", "source": "author_v2"}
+{"id": "t0456", "text": "Der neue Chefarzt hat keine Berechtigung für die Abteilungsstatistik.", "label": "Access/Identity", "priority": "Medium", "group": "g0407", "style": "standard", "source": "author_v2"}
+{"id": "t0457", "text": "Das Kennwort für das WLAN-Zertifikat auf dem Dienst-Tablet wird abgelehnt.", "label": "Access/Identity", "priority": "Medium", "group": "g0408", "style": "standard", "source": "author_v2"}
+{"id": "t0458", "text": "Meine Anmeldung am Citrix-Portal schlägt mit 'Ungültige Anmeldeinformationen' fehl.", "label": "Access/Identity", "priority": "Medium", "group": "g0409", "style": "standard", "source": "author_v2"}
+{"id": "t0459", "text": "Bitte die Rechte des Praktikanten nach Ende seines Einsatzes entfernen.", "label": "Access/Identity", "priority": "Low", "group": "g0410", "style": "standard", "source": "author_v2"}
+{"id": "t0460", "text": "Die Hebamme kann im Kreißsaal keine Geburtsdokumentation anlegen, Berechtigung fehlt.", "label": "Access/Identity", "priority": "High", "group": "g0411", "style": "standard", "source": "author_v2"}
+{"id": "t0461", "text": "Kreißsaal: Hebamme darf keine Geburt dokumentieren, Rechte fehlen.", "label": "Access/Identity", "priority": "High", "group": "g0411", "style": "abbreviation", "source": "author_v2"}
+{"id": "t0462", "text": "Ich habe meinen Hardware-Token verloren.", "label": "Access/Identity", "priority": "Medium", "group": "g0412", "style": "standard", "source": "author_v2"}
+{"id": "t0463", "text": "Account für die neue Stationssekretärin der Urologie anlegen.", "label": "Access/Identity", "priority": "Low", "group": "g0413", "style": "standard", "source": "author_v2"}
+{"id": "t0464", "text": "Meine Rechte für das Laborsystem sind nach dem Update verschwunden.", "label": "Access/Identity", "priority": "High", "group": "g0414", "style": "standard", "source": "author_v2"}
+{"id": "t0465", "text": "Das System sagt, mein Konto ist abgelaufen, ich bin aber unbefristet angestellt.", "label": "Access/Identity", "priority": "Medium", "group": "g0415", "style": "hard", "source": "author_v2"}
+{"id": "t0466", "text": "Bitte Zugriff auf das Archiv der alten Patientenakten für die Forschungsgruppe.", "label": "Access/Identity", "priority": "Low", "group": "g0416", "style": "standard", "source": "author_v2"}
+{"id": "t0467", "text": "Ich bekomme beim Login die Meldung 'Ihre Sitzung ist auf einem anderen Gerät aktiv'.", "label": "Access/Identity", "priority": "Medium", "group": "g0417", "style": "standard", "source": "author_v2"}
+{"id": "t0468", "text": "Der Pförtner braucht ein Konto für das Besuchermanagement.", "label": "Access/Identity", "priority": "Low", "group": "g0418", "style": "standard", "source": "author_v2"}
+{"id": "t0469", "text": "Nach dem Namenswechsel kann ich mich mit dem neuen Benutzernamen nicht anmelden.", "label": "Access/Identity", "priority": "Medium", "group": "g0419", "style": "standard", "source": "author_v2"}
+{"id": "t0470", "text": "Bitte die Gruppenmitgliedschaft 'Radiologie-Befunder' für den neuen Facharzt ergänzen.", "label": "Access/Identity", "priority": "Low", "group": "g0420", "style": "standard", "source": "author_v2"}
+{"id": "t0471", "text": "Mehrere Kolleginnen der Station 9 sind gleichzeitig gesperrt worden.", "label": "Access/Identity", "priority": "High", "group": "g0421", "style": "standard", "source": "author_v2"}
+{"id": "t0472", "text": "Auf der 9 kommt keiner mehr ins System, alle Konten gesperrt.", "label": "Access/Identity", "priority": "High", "group": "g0421", "style": "colloquial", "source": "author_v2"}
+{"id": "t0473", "text": "Mein Passwort wurde zurückgesetzt, aber das Initialkennwort funktioniert nicht.", "label": "Access/Identity", "priority": "Medium", "group": "g0422", "style": "standard", "source": "author_v2"}
+{"id": "t0474", "text": "Die Azubis brauchen für den Einsatz in der Notaufnahme Leserechte im KIS.", "label": "Access/Identity", "priority": "Low", "group": "g0423", "style": "standard", "source": "author_v2"}
+{"id": "t0475", "text": "Wie bekomme ich Zugriff auf das Dokumentenmanagement der Verwaltung?", "label": "Access/Identity", "priority": "Low", "group": "g0424", "style": "standard", "source": "author_v2"}
+{"id": "t0476", "text": "Mein Konto ist gesperrt und ich habe gleich eine Entlassung, die ich unterschreiben muss.", "label": "Access/Identity", "priority": "High", "group": "g0425", "style": "standard", "source": "author_v2"}
+{"id": "t0477", "text": "Bitte die Berechtigung für den Medikamentenschrank auf der 7 für mich freischalten.", "label": "Access/Identity", "priority": "Medium", "group": "g0426", "style": "standard", "source": "author_v2"}
+{"id": "t0478", "text": "Die App fragt nach einem Code, den ich nie bekommen habe.", "label": "Access/Identity", "priority": "Medium", "group": "g0427", "style": "hard", "source": "author_v2"}
+{"id": "t0479", "text": "Die Konten der Leasingkräfte auf der Intensivstation laufen heute ab.", "label": "Access/Identity", "priority": "High", "group": "g0428", "style": "standard", "source": "author_v2"}
+{"id": "t0480", "text": "Bitte den Zugriff des ehemaligen Dienstleisters auf das Fernwartungsportal entziehen.", "label": "Access/Identity", "priority": "Medium", "group": "g0429", "style": "standard", "source": "author_v2"}
+{"id": "t0481", "text": "Ich kann mich zwar anmelden, aber mein Profil lädt nicht und ich lande mit einem Temp-Profil.", "label": "Access/Identity", "priority": "Medium", "group": "g0430", "style": "standard", "source": "author_v2"}
+{"id": "t0482", "text": "Ausweis verloren, bitte sperren und neuen mit Anmeldefunktion ausstellen.", "label": "Access/Identity", "priority": "Medium", "group": "g0431", "style": "standard", "source": "author_v2"}
+{"id": "t0483", "text": "Leserechte auf das Laufwerk der Hygiene für die neue Hygienebeauftragte.", "label": "Access/Identity", "priority": "Low", "group": "g0432", "style": "standard", "source": "author_v2"}
+{"id": "t0484", "text": "Mein Konto wird alle paar Minuten neu gesperrt, obwohl ich nichts falsch eingebe.", "label": "Access/Identity", "priority": "Medium", "group": "g0433", "style": "standard", "source": "author_v2"}
+{"id": "t0485", "text": "Werde ständig wieder ausgesperrt, ohne etwas falsch einzugeben.", "label": "Access/Identity", "priority": "Medium", "group": "g0433", "style": "colloquial", "source": "author_v2"}
+{"id": "t0486", "text": "Bitte prüfen, warum der Notarzt keinen Zugriff auf die Rettungsdienstprotokolle hat.", "label": "Access/Identity", "priority": "High", "group": "g0434", "style": "standard", "source": "author_v2"}
+{"id": "t0487", "text": "Die Benutzerverwaltung zeigt bei mir zwei Konten an, welches soll ich nutzen?", "label": "Access/Identity", "priority": "Low", "group": "g0435", "style": "standard", "source": "author_v2"}
+{"id": "t0488", "text": "Für die Visite brauche ich auf dem Tablet dieselben Rechte wie am PC.", "label": "Access/Identity", "priority": "Medium", "group": "g0436", "style": "standard", "source": "author_v2"}
+{"id": "t0489", "text": "Die Konsiliarärztin aus der Partnerklinik braucht Lesezugriff auf zwei Fälle.", "label": "Access/Identity", "priority": "Low", "group": "g0437", "style": "standard", "source": "author_v2"}
+{"id": "t0490", "text": "Nach dem Umzug der Abteilung fehlen mir die Rechte für den neuen Drucker-Pool.", "label": "Access/Identity", "priority": "Low", "group": "g0438", "style": "standard", "source": "author_v2"}
+{"id": "t0491", "text": "Mein Login funktioniert nur noch an einem einzigen Rechner der Station.", "label": "Access/Identity", "priority": "Medium", "group": "g0439", "style": "standard", "source": "author_v2"}
+{"id": "t0492", "text": "Studierende im PJ sehen im KIS keine Laborwerte.", "label": "Access/Identity", "priority": "Medium", "group": "g0440", "style": "standard", "source": "author_v2"}
+{"id": "t0493", "text": "Bitte das Kennwort des Funktionskontos für das EKG-Gerät zurücksetzen.", "label": "Access/Identity", "priority": "Medium", "group": "g0441", "style": "standard", "source": "author_v2"}
+{"id": "t0494", "text": "Bitte das Benutzerkonto der Reinigungsleitung für das Zeiterfassungsportal anlegen.", "label": "Access/Identity", "priority": "Low", "group": "g0442", "style": "standard", "source": "author_v2"}
+{"id": "t0495", "text": "Ich sehe im Dienstplan nur meine eigenen Schichten, nicht das ganze Team.", "label": "Access/Identity", "priority": "Medium", "group": "g0443", "style": "standard", "source": "author_v2"}
+{"id": "t0496", "text": "Mein Kennwort wurde offenbar von jemand anderem geändert.", "label": "Access/Identity", "priority": "High", "group": "g0444", "style": "standard", "source": "author_v2"}
+{"id": "t0497", "text": "Jemand hat mein Passwort geändert, ich war das nicht!", "label": "Access/Identity", "priority": "High", "group": "g0444", "style": "colloquial", "source": "author_v2"}
+{"id": "t0498", "text": "Der gemeinsame Account am Leitstand der ZNA ist gesperrt.", "label": "Access/Identity", "priority": "Critical", "group": "g0445", "style": "standard", "source": "author_v2"}
+{"id": "t0499", "text": "Bitte Rechte zum Freigeben von Laborbefunden für den neuen Laborarzt.", "label": "Access/Identity", "priority": "Medium", "group": "g0446", "style": "standard", "source": "author_v2"}
+{"id": "t0500", "text": "Die Passwort-Zurücksetzen-Funktion im Portal schickt keine E-Mail.", "label": "Access/Identity", "priority": "Medium", "group": "g0447", "style": "standard", "source": "author_v2"}
+{"id": "t0501", "text": "Bekomme beim Anmelden 'Konto deaktiviert, wenden Sie sich an den Administrator'.", "label": "Access/Identity", "priority": "Medium", "group": "g0448", "style": "standard", "source": "author_v2"}
+{"id": "t0502", "text": "Bitte die Zugangsdaten für das externe Befundportal des Partnerlabors einrichten.", "label": "Access/Identity", "priority": "Low", "group": "g0449", "style": "standard", "source": "author_v2"}
+{"id": "t0503", "text": "Ich komme seit der Umstellung auf die neue Anmeldung nicht mehr an meine Ordner.", "label": "Access/Identity", "priority": "Medium", "group": "g0450", "style": "hard", "source": "author_v2"}
+{"id": "t0504", "text": "Der Sozialdienst braucht Lesezugriff auf die Entlassplanung.", "label": "Access/Identity", "priority": "Low", "group": "g0451", "style": "standard", "source": "author_v2"}
+{"id": "t0505", "text": "Sozialdienst soll Entlassplanung sehen dürfen, bitte Rechte.", "label": "Access/Identity", "priority": "Low", "group": "g0451", "style": "standard", "source": "author_v2"}
+{"id": "t0506", "text": "Mein Konto ist nach dem Wechsel in die Teilzeit gesperrt worden.", "label": "Access/Identity", "priority": "Medium", "group": "g0452", "style": "standard", "source": "author_v2"}
+{"id": "t0507", "text": "Im gesamten OP-Bereich ist das Netzwerk ausgefallen.", "label": "Netzwerk", "priority": "Critical", "group": "g0453", "style": "standard", "source": "author_v2"}
+{"id": "t0508", "text": "Kein Netz im ganzen OP-Trakt!", "label": "Netzwerk", "priority": "Critical", "group": "g0453", "style": "colloquial", "source": "author_v2"}
+{"id": "t0509", "text": "Das WLAN auf Station 2 bricht im hinteren Flur ständig ab.", "label": "Netzwerk", "priority": "Medium", "group": "g0454", "style": "standard", "source": "author_v2"}
+{"id": "t0510", "text": "wlan stat 2 hinten im flur weg, immer wieder", "label": "Netzwerk", "priority": "Medium", "group": "g0454", "style": "colloquial", "source": "author_v2"}
+{"id": "t0511", "text": "Die Telemetrie der Kardiologie verliert auf der ganzen Station die Verbindung zur Zentrale.", "label": "Netzwerk", "priority": "Critical", "group": "g0455", "style": "standard", "source": "author_v2"}
+{"id": "t0512", "text": "VPN-Verbindung aus dem Homeoffice bricht beim Hochladen großer Dateien ab.", "label": "Netzwerk", "priority": "Medium", "group": "g0456", "style": "standard", "source": "author_v2"}
+{"id": "t0513", "text": "Die Netzwerkdose im Besprechungsraum 1 liefert keine Verbindung.", "label": "Netzwerk", "priority": "Low", "group": "g0457", "style": "standard", "source": "author_v2"}
+{"id": "t0514", "text": "Alle Rechner in der Radiologie zeigen 'Netzwerkkabel nicht angeschlossen'.", "label": "Netzwerk", "priority": "Critical", "group": "g0458", "style": "standard", "source": "author_v2"}
+{"id": "t0515", "text": "Radiologie komplett offline, überall Kabel-nicht-verbunden-Meldung.", "label": "Netzwerk", "priority": "Critical", "group": "g0458", "style": "colloquial", "source": "author_v2"}
+{"id": "t0516", "text": "Das Gäste-WLAN in der Eingangshalle verlangt keine Anmeldung mehr und ist offen.", "label": "Netzwerk", "priority": "Medium", "group": "g0459", "style": "standard", "source": "author_v2"}
+{"id": "t0517", "text": "Die Verbindung zur Außenstelle der Psychiatrie ist sehr langsam.", "label": "Netzwerk", "priority": "Medium", "group": "g0460", "style": "standard", "source": "author_v2"}
+{"id": "t0518", "text": "Der Switch im Verteilerschrank der Station 5 ist ausgefallen, die ganze Station ist offline.", "label": "Netzwerk", "priority": "Critical", "group": "g0461", "style": "standard", "source": "author_v2"}
+{"id": "t0519", "text": "Die Videokonferenz mit der Partnerklinik ruckelt und bricht ab.", "label": "Netzwerk", "priority": "Low", "group": "g0462", "style": "standard", "source": "author_v2"}
+{"id": "t0520", "text": "Mobile Patientenmonitore verlieren in den Fahrstühlen die Verbindung.", "label": "Netzwerk", "priority": "Medium", "group": "g0463", "style": "standard", "source": "author_v2"}
+{"id": "t0521", "text": "DNS löst die Adresse des Befundservers nicht mehr auf.", "label": "Netzwerk", "priority": "High", "group": "g0464", "style": "standard", "source": "author_v2"}
+{"id": "t0522", "text": "Befundserver per Name nicht erreichbar, per IP geht's.", "label": "Netzwerk", "priority": "High", "group": "g0464", "style": "abbreviation", "source": "author_v2"}
+{"id": "t0523", "text": "Im Labor sind die Analysegeräte nicht mehr mit dem Server verbunden.", "label": "Netzwerk", "priority": "Critical", "group": "g0465", "style": "standard", "source": "author_v2"}
+{"id": "t0524", "text": "Laborgeräte senden nichts mehr, Verbindung zum Server weg.", "label": "Netzwerk", "priority": "Critical", "group": "g0465", "style": "colloquial", "source": "author_v2"}
+{"id": "t0525", "text": "Der WLAN-Empfang im Patientenzimmer 418 ist sehr schwach.", "label": "Netzwerk", "priority": "Low", "group": "g0466", "style": "standard", "source": "author_v2"}
+{"id": "t0526", "text": "Seit dem Umbau gibt es im Anbau kein WLAN.", "label": "Netzwerk", "priority": "Medium", "group": "g0467", "style": "standard", "source": "author_v2"}
+{"id": "t0527", "text": "Die Internetverbindung des ganzen Hauses ist extrem langsam.", "label": "Netzwerk", "priority": "High", "group": "g0468", "style": "standard", "source": "author_v2"}
+{"id": "t0528", "text": "Internet überall im Haus kriecht.", "label": "Netzwerk", "priority": "High", "group": "g0468", "style": "colloquial", "source": "author_v2"}
+{"id": "t0529", "text": "Die Netzwerkdrucker auf der 4A sind nicht mehr erreichbar.", "label": "Netzwerk", "priority": "Medium", "group": "g0469", "style": "standard", "source": "author_v2"}
+{"id": "t0530", "text": "Die Firewall blockiert das Hochladen von Befunden an die Kassenärztliche Vereinigung.", "label": "Netzwerk", "priority": "Medium", "group": "g0470", "style": "standard", "source": "author_v2"}
+{"id": "t0531", "text": "Der Fernzugang für den Wartungsdienstleister der Medizintechnik funktioniert nicht.", "label": "Netzwerk", "priority": "Medium", "group": "g0471", "style": "standard", "source": "author_v2"}
+{"id": "t0532", "text": "Das Funknetz auf der Intensivstation ist seit 5 Uhr gestört, Tablets offline.", "label": "Netzwerk", "priority": "Critical", "group": "g0472", "style": "standard", "source": "author_v2"}
+{"id": "t0533", "text": "ITS: Funk seit 5 Uhr gestört, Tablets alle offline.", "label": "Netzwerk", "priority": "Critical", "group": "g0472", "style": "abbreviation", "source": "author_v2"}
+{"id": "t0534", "text": "Die Rechner im Verwaltungsgebäude bekommen keine IP-Adresse.", "label": "Netzwerk", "priority": "High", "group": "g0473", "style": "standard", "source": "author_v2"}
+{"id": "t0535", "text": "Die Verbindung zwischen den beiden Standorten ist komplett unterbrochen.", "label": "Netzwerk", "priority": "Critical", "group": "g0474", "style": "standard", "source": "author_v2"}
+{"id": "t0536", "text": "Ping auf den Fileserver hat hohe Paketverluste.", "label": "Netzwerk", "priority": "Medium", "group": "g0475", "style": "standard", "source": "author_v2"}
+{"id": "t0537", "text": "Pakete gehen zum Fileserver verloren, Ping springt.", "label": "Netzwerk", "priority": "Medium", "group": "g0475", "style": "abbreviation", "source": "author_v2"}
+{"id": "t0538", "text": "Der Citrix-Zugang ist aus dem Homeoffice nicht erreichbar.", "label": "Netzwerk", "priority": "Medium", "group": "g0476", "style": "standard", "source": "author_v2"}
+{"id": "t0539", "text": "Die Rohrpost-Steuerung meldet 'keine Netzwerkverbindung'.", "label": "Netzwerk", "priority": "High", "group": "g0477", "style": "standard", "source": "author_v2"}
+{"id": "t0540", "text": "Ein Kabel im Flur der 6B liegt lose herum, danach ist der Arbeitsplatz offline.", "label": "Netzwerk", "priority": "Low", "group": "g0478", "style": "standard", "source": "author_v2"}
+{"id": "t0541", "text": "Im Kreißsaal ist das WLAN weg, die CTG-Übertragung funktioniert nicht.", "label": "Netzwerk", "priority": "Critical", "group": "g0479", "style": "standard", "source": "author_v2"}
+{"id": "t0542", "text": "Kreißsaal ohne Funknetz, CTG kommt nicht mehr an.", "label": "Netzwerk", "priority": "Critical", "group": "g0479", "style": "hard", "source": "author_v2"}
+{"id": "t0543", "text": "Die Netzwerkverbindung des Arbeitsplatzes in der Ambulanz bricht jede Stunde kurz ab.", "label": "Netzwerk", "priority": "Medium", "group": "g0480", "style": "standard", "source": "author_v2"}
+{"id": "t0544", "text": "Bitte eine zusätzliche Netzwerkdose im neuen Büro der Personalabteilung.", "label": "Netzwerk", "priority": "Low", "group": "g0481", "style": "standard", "source": "author_v2"}
+{"id": "t0545", "text": "Das WLAN für die Patiententelefone in der Geriatrie ist ausgefallen.", "label": "Netzwerk", "priority": "Medium", "group": "g0482", "style": "standard", "source": "author_v2"}
+{"id": "t0546", "text": "Der Zugriff auf Internetseiten ist sehr langsam, interne Seiten gehen normal.", "label": "Netzwerk", "priority": "Medium", "group": "g0483", "style": "standard", "source": "author_v2"}
+{"id": "t0547", "text": "Die Server im Rechenzentrum sind von der Kinderklinik aus nicht erreichbar.", "label": "Netzwerk", "priority": "Critical", "group": "g0484", "style": "standard", "source": "author_v2"}
+{"id": "t0548", "text": "Kinderklinik: kein Zugriff mehr auf die Server im RZ.", "label": "Netzwerk", "priority": "Critical", "group": "g0484", "style": "abbreviation", "source": "author_v2"}
+{"id": "t0549", "text": "Mein Laptop verbindet sich nicht mehr automatisch mit dem Klinik-WLAN.", "label": "Netzwerk", "priority": "Low", "group": "g0485", "style": "standard", "source": "author_v2"}
+{"id": "t0550", "text": "Die Zeitstempel der Geräte sind falsch, der Zeitserver ist nicht erreichbar.", "label": "Netzwerk", "priority": "Medium", "group": "g0486", "style": "standard", "source": "author_v2"}
+{"id": "t0551", "text": "Die Verbindung zum Teleradiologie-Partner ist unterbrochen.", "label": "Netzwerk", "priority": "High", "group": "g0487", "style": "standard", "source": "author_v2"}
+{"id": "t0552", "text": "Teleradiologie nachts nicht erreichbar, Leitung tot.", "label": "Netzwerk", "priority": "High", "group": "g0487", "style": "colloquial", "source": "author_v2"}
+{"id": "t0553", "text": "Bei Regen fällt die Richtfunkstrecke zum Parkhaus aus.", "label": "Netzwerk", "priority": "Low", "group": "g0488", "style": "standard", "source": "author_v2"}
+{"id": "t0554", "text": "Das Netzwerk in der Zentralsterilisation ist seit dem Stromausfall gestört.", "label": "Netzwerk", "priority": "High", "group": "g0489", "style": "standard", "source": "author_v2"}
+{"id": "t0555", "text": "Die IP-Telefone auf der Station 1 haben kein Freizeichen.", "label": "Netzwerk", "priority": "High", "group": "g0490", "style": "standard", "source": "author_v2"}
+{"id": "t0556", "text": "Die Dateiübertragung zum externen Schreibdienst schlägt mit Timeout fehl.", "label": "Netzwerk", "priority": "Medium", "group": "g0491", "style": "standard", "source": "author_v2"}
+{"id": "t0557", "text": "Die WLAN-Abdeckung im Treppenhaus reicht nicht für die mobilen Geräte.", "label": "Netzwerk", "priority": "Low", "group": "g0492", "style": "standard", "source": "author_v2"}
+{"id": "t0558", "text": "Alle Verbindungen nach außen sind blockiert, keine Mails, kein Internet.", "label": "Netzwerk", "priority": "Critical", "group": "g0493", "style": "standard", "source": "author_v2"}
+{"id": "t0559", "text": "Nichts geht mehr raus: keine Mail, kein Internet, im ganzen Haus.", "label": "Netzwerk", "priority": "Critical", "group": "g0493", "style": "colloquial", "source": "author_v2"}
+{"id": "t0560", "text": "Die Netzwerkkarte am Rechner der Stationsleitung meldet 'eingeschränkte Konnektivität'.", "label": "Netzwerk", "priority": "Medium", "group": "g0494", "style": "standard", "source": "author_v2"}
+{"id": "t0561", "text": "Die Verbindung zum Labor des Partnerkrankenhauses ist sehr instabil.", "label": "Netzwerk", "priority": "High", "group": "g0495", "style": "standard", "source": "author_v2"}
+{"id": "t0562", "text": "Seit dem Switch-Tausch sind zwei Räume in der Ambulanz offline.", "label": "Netzwerk", "priority": "Medium", "group": "g0496", "style": "standard", "source": "author_v2"}
+{"id": "t0563", "text": "Die virtuellen Desktops der Pflege trennen sich mehrmals pro Schicht.", "label": "Netzwerk", "priority": "High", "group": "g0497", "style": "standard", "source": "author_v2"}
+{"id": "t0564", "text": "Pflege fliegt ständig aus der virtuellen Sitzung raus.", "label": "Netzwerk", "priority": "High", "group": "g0497", "style": "hard", "source": "author_v2"}
+{"id": "t0565", "text": "Bitte das WLAN im Personalwohnheim prüfen, es ist sehr langsam.", "label": "Netzwerk", "priority": "Low", "group": "g0498", "style": "standard", "source": "author_v2"}
+{"id": "t0566", "text": "Bei mir öffnet sich keine Webseite, andere im Raum haben Internet.", "label": "Netzwerk", "priority": "Low", "group": "g0499", "style": "hard", "source": "author_v2"}
+{"id": "t0567", "text": "Der Zugang zum Patienten-WLAN verlangt ständig ein neues Passwort.", "label": "Netzwerk", "priority": "Low", "group": "g0500", "style": "standard", "source": "author_v2"}
+{"id": "t0568", "text": "Die Medizingeräte in der Dialyse senden keine Daten mehr ans Netz.", "label": "Netzwerk", "priority": "Critical", "group": "g0501", "style": "standard", "source": "author_v2"}
+{"id": "t0569", "text": "Die Verbindung zum Cloud-Speicher der Forschung ist blockiert.", "label": "Netzwerk", "priority": "Low", "group": "g0502", "style": "standard", "source": "author_v2"}
+{"id": "t0570", "text": "Das Netzwerk im Notarztstandort an der Feuerwache ist ausgefallen.", "label": "Netzwerk", "priority": "High", "group": "g0503", "style": "standard", "source": "author_v2"}
+{"id": "t0571", "text": "Mehrere Access Points im Neubau blinken rot.", "label": "Netzwerk", "priority": "High", "group": "g0504", "style": "standard", "source": "author_v2"}
+{"id": "t0572", "text": "Im Neubau leuchten die WLAN-Sender an der Decke rot.", "label": "Netzwerk", "priority": "High", "group": "g0504", "style": "hard", "source": "author_v2"}
+{"id": "t0573", "text": "Die Übertragung der Bilder vom mobilen Röntgengerät ins Netz klappt nicht.", "label": "Netzwerk", "priority": "High", "group": "g0505", "style": "standard", "source": "author_v2"}
+{"id": "t0574", "text": "Die Verbindung bricht immer ab, wenn ich mit dem Laptop von der 3 zur 4 gehe.", "label": "Netzwerk", "priority": "Medium", "group": "g0506", "style": "colloquial", "source": "author_v2"}
+{"id": "t0575", "text": "Der Netzwerkspeicher der Fotodokumentation ist nicht erreichbar.", "label": "Netzwerk", "priority": "Medium", "group": "g0507", "style": "standard", "source": "author_v2"}
+{"id": "t0576", "text": "Das Netz im Pflegestützpunkt der Onkologie ist sehr langsam.", "label": "Netzwerk", "priority": "Medium", "group": "g0508", "style": "standard", "source": "author_v2"}
+{"id": "t0577", "text": "Bitte die Bandbreite für die Videosprechstunde in der Psychiatrie erhöhen.", "label": "Netzwerk", "priority": "Low", "group": "g0509", "style": "standard", "source": "author_v2"}
+{"id": "t0578", "text": "Die Firewall blockiert seit gestern das Update-Portal des Herstellers.", "label": "Netzwerk", "priority": "Low", "group": "g0510", "style": "standard", "source": "author_v2"}
+{"id": "t0579", "text": "In der Notaufnahme fällt das Netz alle 10 Minuten für einige Sekunden aus.", "label": "Netzwerk", "priority": "Critical", "group": "g0511", "style": "standard", "source": "author_v2"}
+{"id": "t0580", "text": "ZNA: Netz bricht alle 10 Minuten kurz weg.", "label": "Netzwerk", "priority": "Critical", "group": "g0511", "style": "abbreviation", "source": "author_v2"}
+{"id": "t0581", "text": "Der Drucker im Netzwerk hat dieselbe IP-Adresse wie ein anderes Gerät.", "label": "Netzwerk", "priority": "Medium", "group": "g0512", "style": "standard", "source": "author_v2"}
+{"id": "t0582", "text": "Die Verbindung zum Rechenzentrum ist seit der Wartung auf ein Zehntel der Geschwindigkeit gefallen.", "label": "Netzwerk", "priority": "High", "group": "g0513", "style": "standard", "source": "author_v2"}
+{"id": "t0583", "text": "Die Tablets der Physiotherapie verbinden sich nur noch mit dem Gäste-WLAN.", "label": "Netzwerk", "priority": "Medium", "group": "g0514", "style": "standard", "source": "author_v2"}
+{"id": "t0584", "text": "Die Netzwerkleitung zum Hubschrauberlandeplatz ist gestört, die Kamera ist offline.", "label": "Netzwerk", "priority": "Medium", "group": "g0515", "style": "standard", "source": "author_v2"}
+{"id": "t0585", "text": "Bitte den Netzwerkanschluss für den neuen Ultraschall im Raum 12 aktivieren.", "label": "Netzwerk", "priority": "Medium", "group": "g0516", "style": "standard", "source": "author_v2"}
+{"id": "t0586", "text": "Seit heute Morgen geht auf der Palliativstation kein Rechner mehr ins Netz.", "label": "Netzwerk", "priority": "High", "group": "g0517", "style": "standard", "source": "author_v2"}
+{"id": "t0587", "text": "Die Verbindung zur Rettungsleitstelle ist zeitweise unterbrochen.", "label": "Netzwerk", "priority": "Critical", "group": "g0518", "style": "standard", "source": "author_v2"}
+{"id": "t0588", "text": "Mein Rechner zeigt das Netzwerk-Symbol mit gelbem Ausrufezeichen.", "label": "Netzwerk", "priority": "Low", "group": "g0519", "style": "colloquial", "source": "author_v2"}
+{"id": "t0589", "text": "Das Funknetz in der Tiefgarage fehlt, die Parkschranken-Terminals sind offline.", "label": "Netzwerk", "priority": "Low", "group": "g0520", "style": "standard", "source": "author_v2"}
+{"id": "t0590", "text": "Die Synchronisation der mobilen Geräte mit dem Server klappt im ganzen Haus nicht.", "label": "Netzwerk", "priority": "High", "group": "g0521", "style": "standard", "source": "author_v2"}
+{"id": "t0591", "text": "Bitte prüfen, warum die Netzwerkverbindung im Schlaflabor nachts abbricht.", "label": "Netzwerk", "priority": "Medium", "group": "g0522", "style": "standard", "source": "author_v2"}
+{"id": "t0592", "text": "Der Netzwerkanschluss am Visitenwagen-Ladeplatz liefert keine Verbindung.", "label": "Netzwerk", "priority": "Low", "group": "g0523", "style": "standard", "source": "author_v2"}
+{"id": "t0593", "text": "Bitte das WLAN in der Cafeteria für die Patienten wieder freischalten.", "label": "Netzwerk", "priority": "Low", "group": "g0524", "style": "standard", "source": "author_v2"}
+{"id": "t0594", "text": "Die Verbindung zur zentralen Apotheke des Verbunds ist weg, Bestellungen gehen nicht raus.", "label": "Netzwerk", "priority": "High", "group": "g0525", "style": "standard", "source": "author_v2"}
+{"id": "t0595", "text": "Apotheke im Verbund nicht erreichbar, Leitung down.", "label": "Netzwerk", "priority": "High", "group": "g0525", "style": "colloquial", "source": "author_v2"}
+{"id": "t0596", "text": "Mein Rechner findet keine Netzwerklaufwerke mehr.", "label": "Netzwerk", "priority": "Medium", "group": "g0526", "style": "standard", "source": "author_v2"}
+{"id": "t0597", "text": "Die Netzwerkverbindung im Herzkatheterlabor ist instabil.", "label": "Netzwerk", "priority": "Critical", "group": "g0527", "style": "standard", "source": "author_v2"}
+{"id": "t0598", "text": "Router im Wohnheim neu starten bitte, nichts geht.", "label": "Netzwerk", "priority": "Low", "group": "g0528", "style": "colloquial", "source": "author_v2"}
+{"id": "t0599", "text": "Bei allen Rechnern im Erdgeschoss dauert das Laden jeder Seite eine Minute.", "label": "Netzwerk", "priority": "High", "group": "g0529", "style": "hard", "source": "author_v2"}
+{"id": "t0600", "text": "Seit dem Gewitter funktioniert das Netz im Haus C nur teilweise.", "label": "Netzwerk", "priority": "High", "group": "g0530", "style": "standard", "source": "author_v2"}

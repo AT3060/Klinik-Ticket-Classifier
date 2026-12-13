@@ -1,0 +1,301 @@
+{
+  "name": "rules_v2_test",
+  "n": 120,
+  "macro_f1": 0.6266,
+  "macro_f1_ci95": [
+    0.5367,
+    0.7135
+  ],
+  "exact_accuracy": 0.6083,
+  "within_one_level": 0.9417,
+  "under_triage_rate": 0.225,
+  "over_triage_rate": 0.1667,
+  "critical_recall": 0.7143,
+  "critical_missed_by_two_or_more_levels": 0,
+  "per_class": [
+    {
+      "label": "Low",
+      "precision": 0.541,
+      "recall": 0.645,
+      "f1": 0.588,
+      "support": 31
+    },
+    {
+      "label": "Medium",
+      "precision": 0.674,
+      "recall": 0.592,
+      "f1": 0.63,
+      "support": 49
+    },
+    {
+      "label": "High",
+      "precision": 0.5,
+      "recall": 0.538,
+      "f1": 0.519,
+      "support": 26
+    },
+    {
+      "label": "Critical",
+      "precision": 0.833,
+      "recall": 0.714,
+      "f1": 0.769,
+      "support": 14
+    }
+  ],
+  "confusion_matrix": {
+    "labels": [
+      "Low",
+      "Medium",
+      "High",
+      "Critical"
+    ],
+    "rows_gold_cols_pred": [
+      [
+        20,
+        8,
+        3,
+        0
+      ],
+      [
+        13,
+        29,
+        7,
+        0
+      ],
+      [
+        4,
+        6,
+        14,
+        2
+      ],
+      [
+        0,
+        0,
+        4,
+        10
+      ]
+    ]
+  },
+  "deciding_rule_counts": {
+    "default": 24,
+    "workstation_failure": 18,
+    "user_blocked": 13,
+    "core_system_impaired": 9,
+    "peripheral_issue": 7,
+    "unit_network_failure": 7,
+    "network_issue": 7,
+    "core_system_down": 6,
+    "request": 6,
+    "medication_id_failure": 4,
+    "critical_place_network_down": 4,
+    "clinical_admin_issue": 3,
+    "safety_hazard": 3,
+    "critical_place_failure": 3,
+    "site_wide_outage": 2,
+    "patient_system_issue": 1,
+    "outage": 1,
+    "patient_system_failure": 1,
+    "failure_many_users": 1
+  },
+  "under_triage_by_rule": {
+    "default": 14,
+    "core_system_impaired": 3,
+    "user_blocked": 3,
+    "peripheral_issue": 2,
+    "workstation_failure": 2,
+    "request": 1,
+    "clinical_admin_issue": 1,
+    "medication_id_failure": 1
+  },
+  "under_triaged": [
+    {
+      "id": "t0015",
+      "text": "Webcam für die Videosprechstunde wird nicht erkannt.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "peripheral_issue"
+    },
+    {
+      "id": "t0081",
+      "text": "Mobile Visitenwagen verlieren beim Stationswechsel die Verbindung.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0098",
+      "text": "IP-Adresskonflikt am Rechner in der Ambulanz.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0113",
+      "text": "Das Netzteil des Stationsrechners wird ungewöhnlich heiß.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0117",
+      "text": "Das PACS öffnet die Aufnahmen einer CT-Untersuchung nicht.",
+      "gold": "Critical",
+      "rules": "High",
+      "rule": "core_system_impaired"
+    },
+    {
+      "id": "t0119",
+      "text": "Die LIS-Anwendung übernimmt die neuen Laborbefunde nicht.",
+      "gold": "Critical",
+      "rules": "High",
+      "rule": "core_system_impaired"
+    },
+    {
+      "id": "t0129",
+      "text": "Eine Ärztin benötigt Berechtigungen für die elektronische Patientenakte.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "request"
+    },
+    {
+      "id": "t0132",
+      "text": "Für die neue Station muss meine Rolle im KIS angepasst werden.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0141",
+      "text": "Die Verbindung zur zentralen VDI-Plattform weist seit dem Morgen hohe Latenzen auf.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0204",
+      "text": "Beim Sichern von Einträgen in der elektronischen Akte erscheint ein Fehlerfenster.",
+      "gold": "High",
+      "rules": "Medium",
+      "rule": "clinical_admin_issue"
+    },
+    {
+      "id": "t0209",
+      "text": "Habe mein Kennwort nicht mehr im Kopf, bitte neu setzen.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0215",
+      "text": "Der Fernzugang von zu Hause reißt alle paar Minuten ab.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0265",
+      "text": "Visitenwagen macht nach einer Stunde schlapp, Strom alle.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0283",
+      "text": "Der Etikettendrucker in der Apotheke druckt verschobene Etiketten.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0292",
+      "text": "Die Webcam für die Videosprechstunde zeigt nur ein schwarzes Bild.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "peripheral_issue"
+    },
+    {
+      "id": "t0294",
+      "text": "Der Laptop der Hygienefachkraft hat einen gebrochenen Bildschirm.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0322",
+      "text": "Im LIS werden eingegangene Proben nicht mehr dem Auftrag zugeordnet.",
+      "gold": "Critical",
+      "rules": "High",
+      "rule": "core_system_impaired"
+    },
+    {
+      "id": "t0323",
+      "text": "Labor: Proben hängen ohne Auftrag im System.",
+      "gold": "Critical",
+      "rules": "High",
+      "rule": "medication_id_failure"
+    },
+    {
+      "id": "t0367",
+      "text": "Die Software für die Sterilgutverfolgung findet keine Chargen mehr.",
+      "gold": "High",
+      "rules": "Medium",
+      "rule": "workstation_failure"
+    },
+    {
+      "id": "t0430",
+      "text": "Die Signaturkarte ist gesperrt, ich kann keine Befunde mehr freigeben.",
+      "gold": "High",
+      "rules": "Medium",
+      "rule": "user_blocked"
+    },
+    {
+      "id": "t0451",
+      "text": "Das Single-Sign-On fragt bei jedem Programm erneut nach dem Passwort.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0464",
+      "text": "Meine Rechte für das Laborsystem sind nach dem Update verschwunden.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0471",
+      "text": "Mehrere Kolleginnen der Station 9 sind gleichzeitig gesperrt worden.",
+      "gold": "High",
+      "rules": "Medium",
+      "rule": "user_blocked"
+    },
+    {
+      "id": "t0472",
+      "text": "Auf der 9 kommt keiner mehr ins System, alle Konten gesperrt.",
+      "gold": "High",
+      "rules": "Medium",
+      "rule": "user_blocked"
+    },
+    {
+      "id": "t0534",
+      "text": "Die Rechner im Verwaltungsgebäude bekommen keine IP-Adresse.",
+      "gold": "High",
+      "rules": "Medium",
+      "rule": "workstation_failure"
+    },
+    {
+      "id": "t0571",
+      "text": "Mehrere Access Points im Neubau blinken rot.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "default"
+    },
+    {
+      "id": "t0572",
+      "text": "Im Neubau leuchten die WLAN-Sender an der Decke rot.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "default"
+    }
+  ]
+}

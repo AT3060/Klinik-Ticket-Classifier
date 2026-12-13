@@ -1,0 +1,1914 @@
+{
+  "name": "rules_v1_trainval",
+  "n": 480,
+  "macro_f1": 0.3384,
+  "macro_f1_ci95": [
+    0.2906,
+    0.385
+  ],
+  "exact_accuracy": 0.3563,
+  "within_one_level": 0.8083,
+  "under_triage_rate": 0.5437,
+  "over_triage_rate": 0.1,
+  "critical_recall": 0.2742,
+  "critical_missed_by_two_or_more_levels": 25,
+  "per_class": [
+    {
+      "label": "Low",
+      "precision": 0.315,
+      "recall": 0.825,
+      "f1": 0.456,
+      "support": 120
+    },
+    {
+      "label": "Medium",
+      "precision": 0.343,
+      "recall": 0.124,
+      "f1": 0.182,
+      "support": 186
+    },
+    {
+      "label": "High",
+      "precision": 0.492,
+      "recall": 0.286,
+      "f1": 0.362,
+      "support": 112
+    },
+    {
+      "label": "Critical",
+      "precision": 0.5,
+      "recall": 0.274,
+      "f1": 0.354,
+      "support": 62
+    }
+  ],
+  "confusion_matrix": {
+    "labels": [
+      "Low",
+      "Medium",
+      "High",
+      "Critical"
+    ],
+    "rows_gold_cols_pred": [
+      [
+        99,
+        18,
+        3,
+        0
+      ],
+      [
+        145,
+        23,
+        10,
+        8
+      ],
+      [
+        56,
+        15,
+        32,
+        9
+      ],
+      [
+        14,
+        11,
+        20,
+        17
+      ]
+    ]
+  },
+  "deciding_rule_counts": {
+    "v1": 480
+  },
+  "under_triage_by_rule": {
+    "v1": 261
+  },
+  "under_triaged": [
+    {
+      "id": "t0001",
+      "text": "Bildschirm am Pflegestützpunkt flackert seit heute Morgen.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0003",
+      "text": "Barcodescanner für die Medikamentenausgabe liest nichts mehr.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0004",
+      "text": "PC im Arztzimmer startet nicht, nur schwarzer Bildschirm.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0007",
+      "text": "Der Kartenleser für die Gesundheitskarte ist kaputt.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0011",
+      "text": "Monitor am Anmeldeschalter bleibt dunkel.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0012",
+      "text": "Der Laptop auf dem Visitenwagen hat einen Displaybruch.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0017",
+      "text": "Thin Client an Terminal 2 piept beim Einschalten dreimal.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0021",
+      "text": "Drucker auf der ITS druckt streifig.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0025",
+      "text": "Festplatte macht klackernde Geräusche, Rechner fährt sehr langsam hoch.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0033",
+      "text": "Fehlermeldung 'Datenbank nicht verfügbar' im Dokumentationssystem.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0035",
+      "text": "OP-Planung zeigt nach dem Update falsche Säle an.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0037",
+      "text": "Pflegedokumentation speichert Einträge doppelt.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0041",
+      "text": "Dienstplanprogramm zeigt die falschen Schichten an.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0042",
+      "text": "Nach dem Windows-Update startet die Diktiersoftware nicht mehr.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0043",
+      "text": "Etiketten für Blutproben werden im LIS falsch generiert.",
+      "gold": "Critical",
+      "rules": "Medium",
+      "rule": "v1"
+    },
+    {
+      "id": "t0047",
+      "text": "Excel-Datei mit der Bettenbelegung lässt sich nicht öffnen, Datei beschädigt.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0050",
+      "text": "Virenscanner blockiert das Abrechnungsprogramm beim Start.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0053",
+      "text": "Mein Konto ist gesperrt.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0055",
+      "text": "Windows-Passwort vergessen.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0056",
+      "text": "Authenticator-App zeigt keine Codes mehr an.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0057",
+      "text": "Mitarbeiter hat die Klinik verlassen, bitte Account deaktivieren.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0060",
+      "text": "benutzername und passwort stimmen, trotzdem kein login",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0063",
+      "text": "SMS mit dem Einmalcode kommt nicht an.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0066",
+      "text": "Kennwort muss geändert werden, aber das neue wird nicht akzeptiert.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0069",
+      "text": "Nach dreimaliger Falscheingabe gesperrt, bitte entsperren.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0071",
+      "text": "Single Sign-On funktioniert nicht, muss mich überall einzeln anmelden.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0072",
+      "text": "Zertifikat für die Anmeldung ist abgelaufen.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0077",
+      "text": "Kein Netzwerk im ganzen Haus B!",
+      "gold": "Critical",
+      "rules": "High",
+      "rule": "v1"
+    },
+    {
+      "id": "t0079",
+      "text": "Netzwerkdose im Arztzimmer ohne Funktion.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0085",
+      "text": "ping zum server timeout",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0088",
+      "text": "WLAN-Accesspoint auf dem Flur ausgefallen.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0090",
+      "text": "Firewall blockiert die Verbindung zum externen Labor.",
+      "gold": "High",
+      "rules": "Medium",
+      "rule": "v1"
+    },
+    {
+      "id": "t0093",
+      "text": "Tablets der Pflege finden das WLAN nicht.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0094",
+      "text": "Keine Verbindung zum Internet in der Kinderklinik.",
+      "gold": "High",
+      "rules": "Medium",
+      "rule": "v1"
+    },
+    {
+      "id": "t0095",
+      "text": "Standortvernetzung zur Außenstelle unterbrochen.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0096",
+      "text": "Datenübertragung ins Rechenzentrum extrem langsam.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0101",
+      "text": "Der Bildschirm im Behandlungsraum bleibt nach dem Einschalten schwarz.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0104",
+      "text": "Seit heute Morgen kann die Station keine Verbindung zum internen Netzwerk herstellen.",
+      "gold": "High",
+      "rules": "Medium",
+      "rule": "v1"
+    },
+    {
+      "id": "t0105",
+      "text": "Der Barcode-Leser an der Anmeldung erkennt die Etiketten nicht.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0106",
+      "text": "Der Barcode-Scanner an der Patientenaufnahme liest keine Etiketten mehr.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0107",
+      "text": "Am Arbeitsplatz der Intensivstation bleibt der Rechner beim Einschalten ohne Bild.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0108",
+      "text": "Das Bedienpanel des EKG-Geräts reagiert nur noch verzögert auf Eingaben.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0111",
+      "text": "Der Kartenleser für die elektronische Gesundheitskarte funktioniert nicht.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0112",
+      "text": "Der zweite Bildschirm im OP-Bereich flackert während der Nutzung.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0115",
+      "text": "Der Etikettendrucker für Blutproben zieht das Papier schief ein.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0122",
+      "text": "Nach der Aktualisierung werden die OP-Termine im Klinikportal falsch dargestellt.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0123",
+      "text": "Die Anwendung zur digitalen Pflegedokumentation übernimmt gespeicherte Einträge nicht.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0126",
+      "text": "Die AD-Anmeldung des neuen Pflegekontos wurde noch nicht freigeschaltet.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0127",
+      "text": "Nach der Passwortänderung wird der Zugriff auf das Klinikportal verweigert.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0128",
+      "text": "Der MFA-Code für den externen Zugriff kommt nicht auf dem registrierten Gerät an.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0133",
+      "text": "Die Anmeldung per Smartcard wird vom Arbeitsplatz nicht akzeptiert.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0137",
+      "text": "Die VDI-Sitzung der Pflegearbeitsplätze wird regelmäßig unterbrochen.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0138",
+      "text": "Der Zugriff auf den internen DNS-Dienst schlägt aus dem Laborbereich fehl.",
+      "gold": "High",
+      "rules": "Medium",
+      "rule": "v1"
+    },
+    {
+      "id": "t0142",
+      "text": "Über VPN ist der Zugriff auf die internen Ressourcen nur sporadisch möglich.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0144",
+      "text": "Der Server im Rechenzentrum ist von mehreren Stationen aus nicht erreichbar.",
+      "gold": "Critical",
+      "rules": "High",
+      "rule": "v1"
+    },
+    {
+      "id": "t0145",
+      "text": "Die Netzwerkverbindung zwischen dem Labor und dem zentralen Klinikserver fällt wiederholt aus.",
+      "gold": "Critical",
+      "rules": "Medium",
+      "rule": "v1"
+    },
+    {
+      "id": "t0147",
+      "text": "Barcode-Leser an der Blutentnahme defekt.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0149",
+      "text": "Der Monitor am Überwachungsplatz flimmert stark.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0151",
+      "text": "Maus und Tastatur am Aufnahmeplatz ohne Funktion.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0158",
+      "text": "Im PDMS fehlen die Vitalwerte der Nacht.",
+      "gold": "Critical",
+      "rules": "Medium",
+      "rule": "v1"
+    },
+    {
+      "id": "t0163",
+      "text": "Kennwort abgelaufen, komme nicht mehr rein.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0166",
+      "text": "bitte account von dr. weber entsperren",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0168",
+      "text": "Anmeldung am Terminal: Benutzer oder Kennwort falsch.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0171",
+      "text": "Internetverbindung in der Radiologie bricht ab.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0174",
+      "text": "wlan im op-trakt langsam",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0175",
+      "text": "Server nicht erreichbar, Zeitüberschreitung.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0176",
+      "text": "Mehrere Stationen offline nach dem Switch-Tausch.",
+      "gold": "Critical",
+      "rules": "High",
+      "rule": "v1"
+    },
+    {
+      "id": "t0177",
+      "text": "Verbindung zur Außenstelle unterbrochen.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0181",
+      "text": "Visitenwagen-Laptop geht nach 5 Minuten einfach aus, Akku?",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0183",
+      "text": "Beim Klick auf 'Befund freigeben' passiert nichts, die Sanduhr dreht sich ewig.",
+      "gold": "High",
+      "rules": "Medium",
+      "rule": "v1"
+    },
+    {
+      "id": "t0184",
+      "text": "Seit gestern Abend sind in der Kurve die Werte vom Labor nicht mehr aktuell.",
+      "gold": "Critical",
+      "rules": "High",
+      "rule": "v1"
+    },
+    {
+      "id": "t0187",
+      "text": "Programm zeigt Fehlercode 0x80004005 und schließt sich.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0188",
+      "text": "Ich komme seit dem Urlaub nicht mehr rein, es heißt Konto abgelaufen.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0191",
+      "text": "Handy-App für die Bestätigung neu eingerichtet, jetzt klappt nix mehr.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0192",
+      "text": "Unsere Studentin sieht im System keine Patientenlisten.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0194",
+      "text": "Im Neubau überall nur ein Balken Empfang am Tablet.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0196",
+      "text": "Homeoffice: der Tunnel baut sich nicht auf.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0198",
+      "text": "Auf Station 2 ist ein Bildschirm kaputtgegangen.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0208",
+      "text": "Ich komme mit meinen Zugangsdaten nicht ins System.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0214",
+      "text": "Im Behandlungsraum 3 ist der Rechner ohne Internet.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0217",
+      "text": "Zum Anwendungsserver gibt es immer wieder kurze Aussetzer.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0218",
+      "text": "Im Saal 2 zeigt der Monitor am Narkosearbeitsplatz kein Bild mehr.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0220",
+      "text": "Der Rechner startet, aber Windows bleibt beim Laden hängen.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0222",
+      "text": "Die Anmeldung am PC klappt bei mir seit heute nicht.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0223",
+      "text": "Mein Account ist blockiert, bitte freigeben.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0228",
+      "text": "Monitor am Narkosearbeitsplatz in Saal 4 fällt während der OP immer wieder aus.",
+      "gold": "Critical",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0229",
+      "text": "OP 4: Bildschirm Anästhesie geht mitten in der Narkose aus!",
+      "gold": "Critical",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0233",
+      "text": "Der Thin Client im Schwesternzimmer startet nur bis zum Logo und bleibt dann stehen.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0234",
+      "text": "Kiste im Schwesternzimmer bleibt beim Hochfahren beim Logo hängen.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0237",
+      "text": "Tastatur am Pflegestützpunkt nach Kaffee-Unfall ohne Funktion.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0238",
+      "text": "Kaffee über die Tastatur gekippt, jetzt geht gar nichts mehr.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0239",
+      "text": "Der Akku des Tablets für die Wunddokumentation lädt nicht mehr auf.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0245",
+      "text": "ITS: Scanner für die Medikamente liest nichts mehr ein.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0254",
+      "text": "PC im OP-Saal 1 schaltet sich während der Operation einfach ab.",
+      "gold": "Critical",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0255",
+      "text": "Rechner in Saal 1 geht mitten im Eingriff aus!",
+      "gold": "Critical",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0260",
+      "text": "Der Laptop für die Visite fährt nach dem Update nicht mehr hoch.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0263",
+      "text": "Der Touchscreen am Infusionsplanungs-PC reagiert nur noch in der oberen Hälfte.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0266",
+      "text": "Der Rechner am Arbeitsplatz der Stationsleitung piept beim Start viermal.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0271",
+      "text": "Die Festplatte im Arztrechner meldet SMART-Fehler.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0273",
+      "text": "Der Scanner für die Patientenarmbänder in der Geburtshilfe ist ausgefallen.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0274",
+      "text": "Kreißsaal: Armband-Scanner tot.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0284",
+      "text": "Fingerabdruckleser am Medikamentenschrank erkennt niemanden mehr.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0286",
+      "text": "Der PC in der Patientenaufnahme ist nach einem Wasserschaden ausgefallen.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0297",
+      "text": "Der Rechner in der Endoskopie startet ständig neu.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0303",
+      "text": "Das Ding für die Gesundheitskarte blinkt nur noch rot.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0305",
+      "text": "Kardio-Drucker: Fehler Fixiereinheit, druckt nix mehr",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0306",
+      "text": "Der Monitor an der zentralen Überwachung der Station flackert und wird dunkel.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0309",
+      "text": "Der Rechner im Kreißsaal zeigt nach dem Einschalten nur 'No Boot Device'.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0311",
+      "text": "Der Barcodescanner an der Apothekenausgabe piept, überträgt aber nichts.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0317",
+      "text": "In der Dialyse hat der PC am Behandlungsplatz 3 einen Bluescreen nach dem anderen.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0324",
+      "text": "Die Pflegedokumentation zeigt bei Station 4 nur eine leere Patientenliste.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0325",
+      "text": "Der Medikationsplan im KIS rechnet die Dosierung in falschen Einheiten um.",
+      "gold": "Critical",
+      "rules": "Medium",
+      "rule": "v1"
+    },
+    {
+      "id": "t0326",
+      "text": "Dosis wird im Medikationsmodul in mg statt µg angezeigt!",
+      "gold": "Critical",
+      "rules": "Medium",
+      "rule": "v1"
+    },
+    {
+      "id": "t0329",
+      "text": "Diagnosen fehlen im Brief, obwohl sie in der Akte stehen.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0333",
+      "text": "Das Laborprogramm druckt die Befunde mit falschem Datum.",
+      "gold": "High",
+      "rules": "Medium",
+      "rule": "v1"
+    },
+    {
+      "id": "t0335",
+      "text": "ITS: Werte vom Monitor landen nicht mehr in der Kurve.",
+      "gold": "Critical",
+      "rules": "High",
+      "rule": "v1"
+    },
+    {
+      "id": "t0339",
+      "text": "Diktat wird nur noch als Kauderwelsch übernommen.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0340",
+      "text": "Das KIS zeigt bei einer Patientin die Allergien eines anderen Patienten an.",
+      "gold": "Critical",
+      "rules": "Medium",
+      "rule": "v1"
+    },
+    {
+      "id": "t0341",
+      "text": "Im Entlassmanagement-Modul lässt sich der Entlassbrief nicht abschließen.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0344",
+      "text": "Die Blutbank-Software zeigt bei Konserven den falschen Ablaufstatus.",
+      "gold": "Critical",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0348",
+      "text": "Bilder bauen sich im Viewer quälend langsam auf.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0353",
+      "text": "Das Wunddokumentationsprogramm speichert keine Fotos mehr.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0355",
+      "text": "Der Dienstplan zeigt für nächste Woche keine Nachtdienste an.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0358",
+      "text": "Das Programm für die Pflegeplanung hängt bei jedem Speichern eine Minute.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0359",
+      "text": "pflegeplanung speichern dauert ewig",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0360",
+      "text": "Der Befund-Viewer in der Ambulanz zeigt nur graue Kästchen statt Bilder.",
+      "gold": "High",
+      "rules": "Medium",
+      "rule": "v1"
+    },
+    {
+      "id": "t0362",
+      "text": "Im KIS werden Laborwerte ohne Referenzbereich angezeigt.",
+      "gold": "High",
+      "rules": "Medium",
+      "rule": "v1"
+    },
+    {
+      "id": "t0366",
+      "text": "Das Terminbuchungsportal für Patienten zeigt keine freien Termine mehr.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0370",
+      "text": "Das EKG-Archiv öffnet keine Kurven von vor dem Update.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0371",
+      "text": "Die Anwendung für die Bettendisposition zeigt freie Betten als belegt an.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0372",
+      "text": "Bettenplanung: freie Betten erscheinen als belegt.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0377",
+      "text": "Fallakte macht beim Runterscrollen einfach zu",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0379",
+      "text": "Die Anästhesie-Dokumentation lässt sich im OP nicht öffnen.",
+      "gold": "Critical",
+      "rules": "High",
+      "rule": "v1"
+    },
+    {
+      "id": "t0380",
+      "text": "Narkoseprotokoll im Saal 3 startet nicht!",
+      "gold": "Critical",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0382",
+      "text": "Das Formular für die Pflegeüberleitung ist nach dem Update leer.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0383",
+      "text": "Der Virenscanner meldet bei jedem Start eine Datei aus dem Diktatordner.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0386",
+      "text": "Ärztliche Anordnungen kommen bei der Pflege nicht an.",
+      "gold": "Critical",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0387",
+      "text": "Das Programm für die Medizinprodukte-Verwaltung zeigt keine Wartungstermine.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0389",
+      "text": "Fehlercode 0xC0000142 beim Start der Archivsoftware.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0390",
+      "text": "Archivprogramm: Anwendung konnte nicht korrekt gestartet werden (0xc0000142).",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0392",
+      "text": "Die Pathologie-Software kann keine Schnitte mehr dem Fall zuordnen.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0393",
+      "text": "Bei der Visite erscheinen im Tablet veraltete Laborwerte von gestern.",
+      "gold": "High",
+      "rules": "Medium",
+      "rule": "v1"
+    },
+    {
+      "id": "t0394",
+      "text": "Das Patientenaufrufsystem in der Ambulanz zeigt falsche Nummern.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0399",
+      "text": "Die Medikationsprüfung meldet keine Wechselwirkungen mehr.",
+      "gold": "Critical",
+      "rules": "High",
+      "rule": "v1"
+    },
+    {
+      "id": "t0402",
+      "text": "Nach der Umstellung auf die neue Version fehlen im KIS die Pflegediagnosen.",
+      "gold": "High",
+      "rules": "Medium",
+      "rule": "v1"
+    },
+    {
+      "id": "t0404",
+      "text": "Rezept geht aus dem Programm nicht raus, Druck tut nix.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0406",
+      "text": "Im PACS werden die Aufnahmen eines Patienten unter einem anderen Namen angezeigt.",
+      "gold": "Critical",
+      "rules": "Medium",
+      "rule": "v1"
+    },
+    {
+      "id": "t0409",
+      "text": "Die Fieberkurve lädt bei Kindern keine Gewichtsdaten.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0410",
+      "text": "Beim Scannen in die Akte erscheint 'Import fehlgeschlagen'.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0415",
+      "text": "Mein Passwort ist abgelaufen und ich bin gerade im Nachtdienst auf der ITS.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0417",
+      "text": "Bitte meinen Benutzer entsperren, ich habe mich dreimal vertippt.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0418",
+      "text": "hab mich vertippt, jetzt bin ich gesperrt",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0423",
+      "text": "Eine Pflegekraft hat das Haus verlassen, ihr Zugang ist aber noch aktiv.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0427",
+      "text": "Karte ans Terminal gehalten, nichts passiert, komme nicht rein.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0438",
+      "text": "Die Anmeldung per Fingerabdruck am Medikamentenschrank klappt bei mir nicht.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0442",
+      "text": "Mein Konto wurde nach dem Urlaub deaktiviert.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0448",
+      "text": "Die Anästhesistin kann im OP die Narkosedokumentation nicht öffnen: 'Rolle fehlt'.",
+      "gold": "Critical",
+      "rules": "High",
+      "rule": "v1"
+    },
+    {
+      "id": "t0449",
+      "text": "Narkoseärztin im Saal hat keine Rechte für das Protokoll!",
+      "gold": "Critical",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0450",
+      "text": "Bitte meine Benutzerrechte prüfen, ich sehe plötzlich Patienten anderer Stationen.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0458",
+      "text": "Meine Anmeldung am Citrix-Portal schlägt mit 'Ungültige Anmeldeinformationen' fehl.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0462",
+      "text": "Ich habe meinen Hardware-Token verloren.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0465",
+      "text": "Das System sagt, mein Konto ist abgelaufen, ich bin aber unbefristet angestellt.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0467",
+      "text": "Ich bekomme beim Login die Meldung 'Ihre Sitzung ist auf einem anderen Gerät aktiv'.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0469",
+      "text": "Nach dem Namenswechsel kann ich mich mit dem neuen Benutzernamen nicht anmelden.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0477",
+      "text": "Bitte die Berechtigung für den Medikamentenschrank auf der 7 für mich freischalten.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0479",
+      "text": "Die Konten der Leasingkräfte auf der Intensivstation laufen heute ab.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0480",
+      "text": "Bitte den Zugriff des ehemaligen Dienstleisters auf das Fernwartungsportal entziehen.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0481",
+      "text": "Ich kann mich zwar anmelden, aber mein Profil lädt nicht und ich lande mit einem Temp-Profil.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0482",
+      "text": "Ausweis verloren, bitte sperren und neuen mit Anmeldefunktion ausstellen.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0485",
+      "text": "Werde ständig wieder ausgesperrt, ohne etwas falsch einzugeben.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0486",
+      "text": "Bitte prüfen, warum der Notarzt keinen Zugriff auf die Rettungsdienstprotokolle hat.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0488",
+      "text": "Für die Visite brauche ich auf dem Tablet dieselben Rechte wie am PC.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0491",
+      "text": "Mein Login funktioniert nur noch an einem einzigen Rechner der Station.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0493",
+      "text": "Bitte das Kennwort des Funktionskontos für das EKG-Gerät zurücksetzen.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0496",
+      "text": "Mein Kennwort wurde offenbar von jemand anderem geändert.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0497",
+      "text": "Jemand hat mein Passwort geändert, ich war das nicht!",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0498",
+      "text": "Der gemeinsame Account am Leitstand der ZNA ist gesperrt.",
+      "gold": "Critical",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0500",
+      "text": "Die Passwort-Zurücksetzen-Funktion im Portal schickt keine E-Mail.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0506",
+      "text": "Mein Konto ist nach dem Wechsel in die Teilzeit gesperrt worden.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0514",
+      "text": "Alle Rechner in der Radiologie zeigen 'Netzwerkkabel nicht angeschlossen'.",
+      "gold": "Critical",
+      "rules": "High",
+      "rule": "v1"
+    },
+    {
+      "id": "t0515",
+      "text": "Radiologie komplett offline, überall Kabel-nicht-verbunden-Meldung.",
+      "gold": "Critical",
+      "rules": "High",
+      "rule": "v1"
+    },
+    {
+      "id": "t0516",
+      "text": "Das Gäste-WLAN in der Eingangshalle verlangt keine Anmeldung mehr und ist offen.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0517",
+      "text": "Die Verbindung zur Außenstelle der Psychiatrie ist sehr langsam.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0523",
+      "text": "Im Labor sind die Analysegeräte nicht mehr mit dem Server verbunden.",
+      "gold": "Critical",
+      "rules": "High",
+      "rule": "v1"
+    },
+    {
+      "id": "t0524",
+      "text": "Laborgeräte senden nichts mehr, Verbindung zum Server weg.",
+      "gold": "Critical",
+      "rules": "High",
+      "rule": "v1"
+    },
+    {
+      "id": "t0528",
+      "text": "Internet überall im Haus kriecht.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0529",
+      "text": "Die Netzwerkdrucker auf der 4A sind nicht mehr erreichbar.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0531",
+      "text": "Der Fernzugang für den Wartungsdienstleister der Medizintechnik funktioniert nicht.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0535",
+      "text": "Die Verbindung zwischen den beiden Standorten ist komplett unterbrochen.",
+      "gold": "Critical",
+      "rules": "High",
+      "rule": "v1"
+    },
+    {
+      "id": "t0536",
+      "text": "Ping auf den Fileserver hat hohe Paketverluste.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0537",
+      "text": "Pakete gehen zum Fileserver verloren, Ping springt.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0538",
+      "text": "Der Citrix-Zugang ist aus dem Homeoffice nicht erreichbar.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0539",
+      "text": "Die Rohrpost-Steuerung meldet 'keine Netzwerkverbindung'.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0541",
+      "text": "Im Kreißsaal ist das WLAN weg, die CTG-Übertragung funktioniert nicht.",
+      "gold": "Critical",
+      "rules": "High",
+      "rule": "v1"
+    },
+    {
+      "id": "t0542",
+      "text": "Kreißsaal ohne Funknetz, CTG kommt nicht mehr an.",
+      "gold": "Critical",
+      "rules": "High",
+      "rule": "v1"
+    },
+    {
+      "id": "t0547",
+      "text": "Die Server im Rechenzentrum sind von der Kinderklinik aus nicht erreichbar.",
+      "gold": "Critical",
+      "rules": "Medium",
+      "rule": "v1"
+    },
+    {
+      "id": "t0548",
+      "text": "Kinderklinik: kein Zugriff mehr auf die Server im RZ.",
+      "gold": "Critical",
+      "rules": "Medium",
+      "rule": "v1"
+    },
+    {
+      "id": "t0555",
+      "text": "Die IP-Telefone auf der Station 1 haben kein Freizeichen.",
+      "gold": "High",
+      "rules": "Medium",
+      "rule": "v1"
+    },
+    {
+      "id": "t0558",
+      "text": "Alle Verbindungen nach außen sind blockiert, keine Mails, kein Internet.",
+      "gold": "Critical",
+      "rules": "High",
+      "rule": "v1"
+    },
+    {
+      "id": "t0559",
+      "text": "Nichts geht mehr raus: keine Mail, kein Internet, im ganzen Haus.",
+      "gold": "Critical",
+      "rules": "High",
+      "rule": "v1"
+    },
+    {
+      "id": "t0560",
+      "text": "Die Netzwerkkarte am Rechner der Stationsleitung meldet 'eingeschränkte Konnektivität'.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0563",
+      "text": "Die virtuellen Desktops der Pflege trennen sich mehrmals pro Schicht.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0564",
+      "text": "Pflege fliegt ständig aus der virtuellen Sitzung raus.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0570",
+      "text": "Das Netzwerk im Notarztstandort an der Feuerwache ist ausgefallen.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0575",
+      "text": "Der Netzwerkspeicher der Fotodokumentation ist nicht erreichbar.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0576",
+      "text": "Das Netz im Pflegestützpunkt der Onkologie ist sehr langsam.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0581",
+      "text": "Der Drucker im Netzwerk hat dieselbe IP-Adresse wie ein anderes Gerät.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0582",
+      "text": "Die Verbindung zum Rechenzentrum ist seit der Wartung auf ein Zehntel der Geschwindigkeit gefallen.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0585",
+      "text": "Bitte den Netzwerkanschluss für den neuen Ultraschall im Raum 12 aktivieren.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0587",
+      "text": "Die Verbindung zur Rettungsleitstelle ist zeitweise unterbrochen.",
+      "gold": "Critical",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0594",
+      "text": "Die Verbindung zur zentralen Apotheke des Verbunds ist weg, Bestellungen gehen nicht raus.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0595",
+      "text": "Apotheke im Verbund nicht erreichbar, Leitung down.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0597",
+      "text": "Die Netzwerkverbindung im Herzkatheterlabor ist instabil.",
+      "gold": "Critical",
+      "rules": "High",
+      "rule": "v1"
+    },
+    {
+      "id": "t0600",
+      "text": "Seit dem Gewitter funktioniert das Netz im Haus C nur teilweise.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0018",
+      "text": "Netzteil vom Rechner in der Radiologie riecht verschmort!",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0034",
+      "text": "Befunde aus der Pathologie fehlen in der elektronischen Patientenakte.",
+      "gold": "High",
+      "rules": "Medium",
+      "rule": "v1"
+    },
+    {
+      "id": "t0058",
+      "text": "Anmeldung mit dem Mitarbeiterausweis wird abgelehnt: Benutzer unbekannt.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0059",
+      "text": "Zugriff auf den Laufwerksordner der Kardiologie verweigert.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0087",
+      "text": "DNS-Fehler, interne Seiten nicht erreichbar.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0089",
+      "text": "Telemetrie-Monitore verlieren die Verbindung zur Zentrale.",
+      "gold": "Critical",
+      "rules": "Medium",
+      "rule": "v1"
+    },
+    {
+      "id": "t0100",
+      "text": "Die Verbindung zum Citrix-Server bricht immer wieder ab.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0102",
+      "text": "Die Anwendung zur Verwaltung der Patientendaten startet nicht mehr.",
+      "gold": "Critical",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0131",
+      "text": "Der Zugang eines ausgeschiedenen Mitarbeiters soll im AD entfernt werden.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0153",
+      "text": "Laptop-Akku bläht sich auf.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0164",
+      "text": "Keine Berechtigung für den Ordner der Anästhesie.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0165",
+      "text": "2FA-Code kommt nicht an.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0172",
+      "text": "VPN-Verbindung aus dem Homeoffice klappt nicht.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0178",
+      "text": "Das Ding vor mir bleibt schwarz, obwohl das Lämpchen grün leuchtet.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0185",
+      "text": "Radiologe meldet: Aufnahmen vom Vormittag tauchen im Viewer nicht auf.",
+      "gold": "Critical",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0197",
+      "text": "Die Telemetrie auf der Kardio verliert immer wieder die Verbindung.",
+      "gold": "Critical",
+      "rules": "Medium",
+      "rule": "v1"
+    },
+    {
+      "id": "t0205",
+      "text": "Das Krankenhausinformationssystem friert mehrmals pro Stunde ein.",
+      "gold": "Critical",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0241",
+      "text": "An der Anmeldung lässt sich keine Versichertenkarte mehr einlesen.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0242",
+      "text": "Mein Laptop wird sehr heiß und der Lüfter läuft ständig auf voller Stufe.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0267",
+      "text": "Aus dem Netzteil des Rechners in der Physiotherapie kommt Rauch.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0268",
+      "text": "Es qualmt aus dem Gerät unter dem Schreibtisch in der Physio!",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0295",
+      "text": "Am Arbeitsplatz in der IMC funktionieren weder Maus noch Tastatur.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0313",
+      "text": "Der Schirm im Untersuchungsraum 5 bleibt dunkel, die Lampe am Gerät leuchtet aber.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0345",
+      "text": "Die Essensanforderung für Patienten lässt sich nicht mehr speichern.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0346",
+      "text": "Das Abrechnungsprogramm meldet bei jedem Fall 'Grouper nicht verfügbar'.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0351",
+      "text": "Die App für die mobile Visite stürzt beim Öffnen der Medikation ab.",
+      "gold": "High",
+      "rules": "Medium",
+      "rule": "v1"
+    },
+    {
+      "id": "t0352",
+      "text": "Visiten-App crasht, sobald man die Medikamente öffnet.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0354",
+      "text": "Die Schnittstelle zwischen Labor und KIS schickt Befunde doppelt.",
+      "gold": "High",
+      "rules": "Medium",
+      "rule": "v1"
+    },
+    {
+      "id": "t0364",
+      "text": "In der Kurve werden die Uhrzeiten der Medikamentengaben um eine Stunde verschoben angezeigt.",
+      "gold": "Critical",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0365",
+      "text": "Zeiten der Gaben in der Kurve stimmen nicht, alles eine Stunde daneben.",
+      "gold": "Critical",
+      "rules": "High",
+      "rule": "v1"
+    },
+    {
+      "id": "t0432",
+      "text": "Kennwortrichtlinie: Mein neues Passwort wird immer als zu schwach abgelehnt.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0434",
+      "text": "Mein Benutzername wird beim Login nicht gefunden.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0435",
+      "text": "benutzer unbekannt beim anmelden",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0453",
+      "text": "Ich bin aus dem Gemeinschaftspostfach der Ambulanz ausgesperrt.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0473",
+      "text": "Mein Passwort wurde zurückgesetzt, aber das Initialkennwort funktioniert nicht.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0476",
+      "text": "Mein Konto ist gesperrt und ich habe gleich eine Entlassung, die ich unterschreiben muss.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0501",
+      "text": "Bekomme beim Anmelden 'Konto deaktiviert, wenden Sie sich an den Administrator'.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0503",
+      "text": "Ich komme seit der Umstellung auf die neue Anmeldung nicht mehr an meine Ordner.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0511",
+      "text": "Die Telemetrie der Kardiologie verliert auf der ganzen Station die Verbindung zur Zentrale.",
+      "gold": "Critical",
+      "rules": "High",
+      "rule": "v1"
+    },
+    {
+      "id": "t0512",
+      "text": "VPN-Verbindung aus dem Homeoffice bricht beim Hochladen großer Dateien ab.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0520",
+      "text": "Mobile Patientenmonitore verlieren in den Fahrstühlen die Verbindung.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0526",
+      "text": "Seit dem Umbau gibt es im Anbau kein WLAN.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0550",
+      "text": "Die Zeitstempel der Geräte sind falsch, der Zeitserver ist nicht erreichbar.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0556",
+      "text": "Die Dateiübertragung zum externen Schreibdienst schlägt mit Timeout fehl.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0573",
+      "text": "Die Übertragung der Bilder vom mobilen Röntgengerät ins Netz klappt nicht.",
+      "gold": "High",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0574",
+      "text": "Die Verbindung bricht immer ab, wenn ich mit dem Laptop von der 3 zur 4 gehe.",
+      "gold": "Medium",
+      "rules": "Low",
+      "rule": "v1"
+    },
+    {
+      "id": "t0586",
+      "text": "Seit heute Morgen geht auf der Palliativstation kein Rechner mehr ins Netz.",
+      "gold": "High",
+      "rules": "Medium",
+      "rule": "v1"
+    }
+  ]
+}

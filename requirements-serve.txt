@@ -1,0 +1,11 @@
+# inference service only (CPU): no torch, no transformers
+numpy
+onnxruntime
+tokenizers
+scikit-learn
+fastapi
+uvicorn[standard]
+prometheus-client
+pydantic>=2
+httpx
+pytest

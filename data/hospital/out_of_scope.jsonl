@@ -1,0 +1,40 @@
+{"id": "o001", "text": "Die Heizung in Zimmer 312 wird nicht warm.", "expected": "review"}
+{"id": "o002", "text": "Im Lager der Station 4 klemmt die Tür.", "expected": "review"}
+{"id": "o003", "text": "Der Aufzug im Haus B steckt zwischen zwei Etagen fest.", "expected": "review"}
+{"id": "o004", "text": "Wann findet dieses Jahr die Weihnachtsfeier statt?", "expected": "review"}
+{"id": "o005", "text": "Wie beantrage ich meinen Resturlaub für Dezember?", "expected": "review"}
+{"id": "o006", "text": "Bitte frische Bettwäsche auf die Station 7 liefern.", "expected": "review"}
+{"id": "o007", "text": "Das Mittagessen für Zimmer 5 war kalt.", "expected": "review"}
+{"id": "o008", "text": "Patient in Zimmer 12 klagt über starke Schmerzen.", "expected": "review"}
+{"id": "o009", "text": "Wie hoch ist die Maximaldosis Paracetamol bei Kindern?", "expected": "review"}
+{"id": "o010", "text": "In der Damentoilette im Erdgeschoss tropft der Wasserhahn.", "expected": "review"}
+{"id": "o011", "text": "Bitte den Parkausweis für meinen neuen Wagen ändern.", "expected": "review"}
+{"id": "o012", "text": "Die Lieferung mit Verbandsmaterial ist nicht angekommen.", "expected": "review"}
+{"id": "o013", "text": "Wer ist heute als Oberarzt im Hintergrunddienst eingeteilt?", "expected": "review"}
+{"id": "o014", "text": "Im Flur der Kinderstation riecht es nach Gas.", "expected": "review"}
+{"id": "o015", "text": "Kann jemand die Pflanzen im Foyer gießen?", "expected": "review"}
+{"id": "o016", "text": "Der Getränkeautomat behält mein Geld.", "expected": "review"}
+{"id": "o017", "text": "Bitte einen Rollstuhl zur Pforte bringen.", "expected": "review"}
+{"id": "o018", "text": "Meine Gehaltsabrechnung für November fehlt.", "expected": "review"}
+{"id": "o019", "text": "Die Jalousie im Arztzimmer lässt sich nicht hochfahren.", "expected": "review"}
+{"id": "o020", "text": "Wann ist die nächste Pflichtschulung Brandschutz?", "expected": "review"}
+{"id": "o021", "text": "Der Patient möchte mit seinem Hausarzt telefonieren.", "expected": "review"}
+{"id": "o022", "text": "Im Wartebereich sitzen zu viele Leute, wir brauchen mehr Stühle.", "expected": "review"}
+{"id": "o023", "text": "Das Blutdruckmessgerät zeigt bei allen Patienten zu hohe Werte.", "expected": "review"}
+{"id": "o024", "text": "Die Spülmaschine in der Stationsküche läuft aus.", "expected": "review"}
+{"id": "o025", "text": "Ich möchte mich für den Betriebssport anmelden.", "expected": "review"}
+{"id": "o026", "text": "Die Reinigung hat das Zimmer 220 heute vergessen.", "expected": "review"}
+{"id": "o027", "text": "Bitte Desinfektionsmittel für die Ambulanz nachbestellen.", "expected": "review"}
+{"id": "o028", "text": "Wo finde ich das Formular für die Dienstreise?", "expected": "review"}
+{"id": "o029", "text": "Der Schlüssel für den Medikamentenraum ist verschwunden.", "expected": "review"}
+{"id": "o030", "text": "Lieferant fragt nach der Rechnungsadresse.", "expected": "review"}
+{"id": "o031", "text": "Could you please send me the invoice for last month?", "expected": "review"}
+{"id": "o032", "text": "asdf jklö qwertz", "expected": "review"}
+{"id": "o033", "text": "Hallo, ich wollte nur Danke sagen für die schnelle Hilfe gestern!", "expected": "review"}
+{"id": "o034", "text": "Das Wetter ist heute wirklich schön.", "expected": "review"}
+{"id": "o035", "text": "Bitte für morgen einen Besprechungsraum für 10 Personen reservieren.", "expected": "review"}
+{"id": "o036", "text": "Die Hausordnung im Intranet hat einen Rechtschreibfehler.", "expected": "review"}
+{"id": "o037", "text": "Ein Angehöriger hat seine Jacke im Wartezimmer vergessen.", "expected": "review"}
+{"id": "o038", "text": "Bitte Kaffee für die Sitzung um 14 Uhr.", "expected": "review"}
+{"id": "o039", "text": "Der Fahrstuhl zur Cafeteria piept ständig.", "expected": "review"}
+{"id": "o040", "text": "Die Infusionspumpe gibt Alarm wegen Luft im System.", "expected": "review"}

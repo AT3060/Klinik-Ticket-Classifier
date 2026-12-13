@@ -1,0 +1,326 @@
+{
+  "name": "tfidf_word_test",
+  "n": 120,
+  "macro_f1": 0.7982,
+  "macro_f1_ci95": [
+    0.7191,
+    0.8676
+  ],
+  "accuracy": 0.8,
+  "accuracy_ci95": [
+    0.725,
+    0.8667
+  ],
+  "per_class": [
+    {
+      "label": "Hardware",
+      "precision": 0.84,
+      "recall": 0.7,
+      "f1": 0.764,
+      "support": 30
+    },
+    {
+      "label": "Software/Kliniksystem",
+      "precision": 0.818,
+      "recall": 0.9,
+      "f1": 0.857,
+      "support": 30
+    },
+    {
+      "label": "Access/Identity",
+      "precision": 0.815,
+      "recall": 0.733,
+      "f1": 0.772,
+      "support": 30
+    },
+    {
+      "label": "Netzwerk",
+      "precision": 0.743,
+      "recall": 0.867,
+      "f1": 0.8,
+      "support": 30
+    }
+  ],
+  "confusion_matrix": {
+    "labels": [
+      "Hardware",
+      "Software/Kliniksystem",
+      "Access/Identity",
+      "Netzwerk"
+    ],
+    "rows_gold_cols_pred": [
+      [
+        21,
+        3,
+        3,
+        3
+      ],
+      [
+        0,
+        27,
+        1,
+        2
+      ],
+      [
+        3,
+        1,
+        22,
+        4
+      ],
+      [
+        1,
+        2,
+        1,
+        26
+      ]
+    ]
+  },
+  "by_style": {
+    "abbreviation": {
+      "n": 3,
+      "accuracy": 1.0
+    },
+    "colloquial": {
+      "n": 8,
+      "accuracy": 0.625
+    },
+    "hard": {
+      "n": 5,
+      "accuracy": 1.0
+    },
+    "standard": {
+      "n": 104,
+      "accuracy": 0.798
+    }
+  },
+  "coverage_curve": [
+    {
+      "threshold": 0.0,
+      "coverage": 1.0,
+      "accuracy_on_auto": 0.8,
+      "n_auto": 120
+    },
+    {
+      "threshold": 0.4,
+      "coverage": 0.858,
+      "accuracy_on_auto": 0.903,
+      "n_auto": 103
+    },
+    {
+      "threshold": 0.5,
+      "coverage": 0.733,
+      "accuracy_on_auto": 0.932,
+      "n_auto": 88
+    },
+    {
+      "threshold": 0.6,
+      "coverage": 0.575,
+      "accuracy_on_auto": 0.971,
+      "n_auto": 69
+    },
+    {
+      "threshold": 0.7,
+      "coverage": 0.442,
+      "accuracy_on_auto": 1.0,
+      "n_auto": 53
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.242,
+      "accuracy_on_auto": 1.0,
+      "n_auto": 29
+    },
+    {
+      "threshold": 0.9,
+      "coverage": 0.058,
+      "accuracy_on_auto": 1.0,
+      "n_auto": 7
+    },
+    {
+      "threshold": 0.95,
+      "coverage": 0.008,
+      "accuracy_on_auto": 1.0,
+      "n_auto": 1
+    }
+  ],
+  "ece": 0.213,
+  "errors": [
+    {
+      "id": "t0015",
+      "text": "Webcam für die Videosprechstunde wird nicht erkannt.",
+      "gold": "Hardware",
+      "pred": "Access/Identity",
+      "confidence": 0.378
+    },
+    {
+      "id": "t0070",
+      "text": "Adminrechte für eine Softwareinstallation im Labor beantragen.",
+      "gold": "Access/Identity",
+      "pred": "Netzwerk",
+      "confidence": 0.296
+    },
+    {
+      "id": "t0073",
+      "text": "PIN der Signaturkarte vergessen.",
+      "gold": "Access/Identity",
+      "pred": "Hardware",
+      "confidence": 0.37
+    },
+    {
+      "id": "t0098",
+      "text": "IP-Adresskonflikt am Rechner in der Ambulanz.",
+      "gold": "Netzwerk",
+      "pred": "Hardware",
+      "confidence": 0.595
+    },
+    {
+      "id": "t0099",
+      "text": "Funkabdeckung im Keller bei der Sterilgutversorgung zu schwach.",
+      "gold": "Netzwerk",
+      "pred": "Software/Kliniksystem",
+      "confidence": 0.639
+    },
+    {
+      "id": "t0113",
+      "text": "Das Netzteil des Stationsrechners wird ungewöhnlich heiß.",
+      "gold": "Hardware",
+      "pred": "Access/Identity",
+      "confidence": 0.524
+    },
+    {
+      "id": "t0118",
+      "text": "Im RIS fehlt die heute geplante radiologische Untersuchung.",
+      "gold": "Software/Kliniksystem",
+      "pred": "Netzwerk",
+      "confidence": 0.301
+    },
+    {
+      "id": "t0129",
+      "text": "Eine Ärztin benötigt Berechtigungen für die elektronische Patientenakte.",
+      "gold": "Access/Identity",
+      "pred": "Hardware",
+      "confidence": 0.364
+    },
+    {
+      "id": "t0148",
+      "text": "rechner auf stat 4 geht nicht mehr an",
+      "gold": "Hardware",
+      "pred": "Netzwerk",
+      "confidence": 0.352
+    },
+    {
+      "id": "t0227",
+      "text": "Blutentnahme: Etiketten für die Röhrchen kommen nicht mehr raus.",
+      "gold": "Hardware",
+      "pred": "Software/Kliniksystem",
+      "confidence": 0.523
+    },
+    {
+      "id": "t0249",
+      "text": "Die USV im Serverraum der Radiologie piept dauerhaft.",
+      "gold": "Hardware",
+      "pred": "Netzwerk",
+      "confidence": 0.534
+    },
+    {
+      "id": "t0252",
+      "text": "Der Diktiergerät-Fußschalter im Schreibbüro wird nicht erkannt.",
+      "gold": "Hardware",
+      "pred": "Software/Kliniksystem",
+      "confidence": 0.385
+    },
+    {
+      "id": "t0270",
+      "text": "Der Beamer im Hörsaal schaltet sich nach zehn Minuten ab.",
+      "gold": "Hardware",
+      "pred": "Netzwerk",
+      "confidence": 0.378
+    },
+    {
+      "id": "t0289",
+      "text": "Die Kamera für die Wundfotos wird am PC nicht erkannt.",
+      "gold": "Hardware",
+      "pred": "Access/Identity",
+      "confidence": 0.485
+    },
+    {
+      "id": "t0316",
+      "text": "Der Arbeitsplatzrechner der Sozialberatung startet nicht mehr.",
+      "gold": "Hardware",
+      "pred": "Software/Kliniksystem",
+      "confidence": 0.638
+    },
+    {
+      "id": "t0323",
+      "text": "Labor: Proben hängen ohne Auftrag im System.",
+      "gold": "Software/Kliniksystem",
+      "pred": "Netzwerk",
+      "confidence": 0.357
+    },
+    {
+      "id": "t0356",
+      "text": "Bitte die neue Version der Statistiksoftware auf meinem Rechner installieren.",
+      "gold": "Software/Kliniksystem",
+      "pred": "Access/Identity",
+      "confidence": 0.445
+    },
+    {
+      "id": "t0444",
+      "text": "Der Servicetechniker der Medizintechnik braucht morgen einen Gastzugang.",
+      "gold": "Access/Identity",
+      "pred": "Hardware",
+      "confidence": 0.379
+    },
+    {
+      "id": "t0446",
+      "text": "Beim Einloggen in die mobile Visite kommt 'Token ungültig'.",
+      "gold": "Access/Identity",
+      "pred": "Software/Kliniksystem",
+      "confidence": 0.359
+    },
+    {
+      "id": "t0457",
+      "text": "Das Kennwort für das WLAN-Zertifikat auf dem Dienst-Tablet wird abgelehnt.",
+      "gold": "Access/Identity",
+      "pred": "Netzwerk",
+      "confidence": 0.456
+    },
+    {
+      "id": "t0471",
+      "text": "Mehrere Kolleginnen der Station 9 sind gleichzeitig gesperrt worden.",
+      "gold": "Access/Identity",
+      "pred": "Netzwerk",
+      "confidence": 0.403
+    },
+    {
+      "id": "t0489",
+      "text": "Die Konsiliarärztin aus der Partnerklinik braucht Lesezugriff auf zwei Fälle.",
+      "gold": "Access/Identity",
+      "pred": "Netzwerk",
+      "confidence": 0.379
+    },
+    {
+      "id": "t0568",
+      "text": "Die Medizingeräte in der Dialyse senden keine Daten mehr ans Netz.",
+      "gold": "Netzwerk",
+      "pred": "Software/Kliniksystem",
+      "confidence": 0.393
+    },
+    {
+      "id": "t0596",
+      "text": "Mein Rechner findet keine Netzwerklaufwerke mehr.",
+      "gold": "Netzwerk",
+      "pred": "Access/Identity",
+      "confidence": 0.326
+    }
+  ],
+  "policy": {
+    "min_confidence": 0.85,
+    "min_margin": 0.0,
+    "temperature": 1.0,
+    "auto_rate": 0.125,
+    "accuracy_on_auto": 1.0,
+    "errors_auto_routed": 0,
+    "errors_sent_to_review": 24
+  }
+}

@@ -1,0 +1,15 @@
+# training + evaluation (GPU for scripts/train.py; everything else runs on CPU)
+transformers>=5.0
+datasets
+accelerate
+sentencepiece
+protobuf
+scikit-learn
+pandas
+matplotlib
+huggingface_hub
+onnx
+onnxruntime
+onnxscript
+tokenizers
+-r requirements-serve.txt

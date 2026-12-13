@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+runs/
+*.onnx
+*.safetensors
+models/*/
+!models/registry.json
+data/processed/
+feedback/
+.env
+.env.*
