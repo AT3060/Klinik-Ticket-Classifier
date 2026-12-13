@@ -11,6 +11,9 @@ Two stages:
 
   Cross-validation (5 grouped folds over train+val; the test split is not used):
     python scripts/train.py cv --model runs/geberta/stage1/model --output runs/geberta/cv
+
+  Recalibrate an already trained stage-2 model (new policy, same weights, no retraining):
+    python scripts/train.py recalibrate --model runs/geberta/stage2_ce/model --output runs/geberta/stage2_ce --loss ce
 """
 from __future__ import annotations
 
@@ -28,7 +31,7 @@ from sklearn.metrics import accuracy_score, f1_score
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from ktc.clinical_text import prepare_text  # noqa: E402
 from ktc.data import augment_train  # noqa: E402
-from ktc.evaluation import choose_policy, evaluate, reliability  # noqa: E402
+from ktc.evaluation import choose_policy, decision_summary, evaluate, reliability  # noqa: E402
 from ktc.metrics import fit_temperature  # noqa: E402
 from ktc.predictor import Policy, softmax  # noqa: E402
 from scripts.prepare_data import LABELS, read_jsonl  # noqa: E402
@@ -169,31 +172,57 @@ def stage2(args) -> None:
     model.save_pretrained(out / "model")
     tok.save_pretrained(out / "model")
 
-    # calibration + decision policy: validation split only
+    calibrate_and_evaluate(model, tok, args, out, val_metrics)
+
+
+def calibrate_and_evaluate(model, tok, args, out: Path, val_metrics: dict) -> None:
+    """Temperature + decision policy on the validation split only, then ONE evaluation on the
+    test split and on the reliability sets (out-of-scope, ambiguous)."""
+    val, test = (read_jsonl(DATA / f"hospital_{s}.jsonl") for s in ("val", "test"))
     lv = predict_logits(model, tok, val, args.max_len)
     y_val = np.array([L2I[r["label"]] for r in val])
     temperature = fit_temperature(lv, y_val)
-    policy = choose_policy([r["label"] for r in val], softmax(lv / temperature), LABELS, args.target_accuracy)
+    pv = softmax(lv / temperature)
+    policy = choose_policy([r["label"] for r in val], pv, LABELS, args.target_accuracy,
+                           review_budget=args.review_budget)
     policy = Policy(min_confidence=policy.min_confidence, min_margin=policy.min_margin, temperature=temperature)
     (out / "model" / "policy.json").write_text(json.dumps(policy.__dict__, indent=2))
+    (out / "eval").mkdir(parents=True, exist_ok=True)
+    np.save(out / "eval" / "val_probs.npy", pv)
 
-    # the test split, once
     res = {}
     for name, rows in (("test", test),):
         p = softmax(predict_logits(model, tok, rows, args.max_len) / temperature)
-        res[name] = evaluate(rows, p, LABELS, out / "eval", f"{Path(args.output).name}_{name}", policy)
+        res[name] = evaluate(rows, p, LABELS, out / "eval", f"{out.name}_{name}", policy)
         np.save(out / "eval" / f"{name}_probs.npy", p)
     oos = read_jsonl(DATA / "out_of_scope.jsonl")
     amb = read_jsonl(DATA / "ambiguous.jsonl")
-    rel = reliability(softmax(predict_logits(model, tok, oos, args.max_len) / temperature), amb,
-                      softmax(predict_logits(model, tok, amb, args.max_len) / temperature), LABELS, policy)
+    p_oos = softmax(predict_logits(model, tok, oos, args.max_len) / temperature)
+    p_amb = softmax(predict_logits(model, tok, amb, args.max_len) / temperature)
+    np.save(out / "eval" / "oos_probs.npy", p_oos)
+    np.save(out / "eval" / "amb_probs.npy", p_amb)
+    rel = reliability(p_oos, amb, p_amb, LABELS, policy)
     summary = {"model": args.model, "loss": args.loss, "val": val_metrics, "policy": policy.__dict__,
+               "review_budget": args.review_budget,
+               "val_policy": decision_summary([r["label"] for r in val], pv, LABELS, policy),
                "test_macro_f1": res["test"]["macro_f1"], "test_macro_f1_ci95": res["test"]["macro_f1_ci95"],
                "test_accuracy": res["test"]["accuracy"], "test_by_style": res["test"]["by_style"],
                "test_policy": res["test"]["policy"], "reliability": rel, "args": vars(args)}
     (out / "summary.json").write_text(json.dumps(summary, indent=2, ensure_ascii=False, default=str))
-    print(json.dumps({k: summary[k] for k in ("test_macro_f1", "test_macro_f1_ci95", "test_policy", "reliability")},
-                     indent=2, ensure_ascii=False))
+    print(json.dumps({k: summary[k] for k in ("policy", "val_policy", "test_macro_f1", "test_macro_f1_ci95",
+                                              "test_policy", "reliability")}, indent=2, ensure_ascii=False))
+
+
+def recalibrate(args) -> None:
+    """Re-run calibration + evaluation for an already trained stage-2 model (no retraining).
+    --model points to <run>/model, --output to <run>."""
+    from transformers import AutoModelForSequenceClassification
+    out = Path(args.output)
+    prev = json.loads((out / "summary.json").read_text()) if (out / "summary.json").exists() else {}
+    tok = load_tokenizer(args.model)
+    model = AutoModelForSequenceClassification.from_pretrained(args.model)
+    model.to("cuda" if torch.cuda.is_available() else "cpu")
+    calibrate_and_evaluate(model, tok, args, out, prev.get("val", {}))
 
 
 def cv(args) -> None:
@@ -220,7 +249,7 @@ def cv(args) -> None:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("mode", choices=["stage1", "stage2", "cv"])
+    ap.add_argument("mode", choices=["stage1", "stage2", "cv", "recalibrate"])
     ap.add_argument("--model", required=True)
     ap.add_argument("--output", required=True)
     ap.add_argument("--augment_copies", type=int, default=15)
@@ -233,12 +262,14 @@ def main() -> None:
     ap.add_argument("--seed", type=int, default=42)
     ap.add_argument("--target_accuracy", type=float, default=0.97,
                     help="accuracy required on auto-routed VALIDATION tickets when choosing thresholds")
+    ap.add_argument("--review_budget", type=float, default=0.10,
+                    help="minimum share of VALIDATION tickets sent to human review (0 = off)")
     ap.add_argument("--no_fp16", action="store_true", help="use if the loss becomes NaN (DeBERTa + fp16)")
     args = ap.parse_args()
-    defaults = {"stage1": (3, 3e-5), "stage2": (8, 2e-5), "cv": (8, 2e-5)}[args.mode]
+    defaults = {"stage1": (3, 3e-5), "stage2": (8, 2e-5), "cv": (8, 2e-5), "recalibrate": (8, 2e-5)}[args.mode]
     args.epochs = args.epochs or defaults[0]
     args.lr = args.lr or defaults[1]
-    {"stage1": stage1, "stage2": stage2, "cv": cv}[args.mode](args)
+    {"stage1": stage1, "stage2": stage2, "cv": cv, "recalibrate": recalibrate}[args.mode](args)
 
 
 if __name__ == "__main__":

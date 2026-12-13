@@ -88,9 +88,15 @@ def reliability(oos_probs: np.ndarray, amb_rows: list[dict], amb_probs: np.ndarr
 
 
 def choose_policy(y_val, probs_val: np.ndarray, labels, target_accuracy: float = 0.97,
-                  margins=(0.0, 0.1, 0.2, 0.3)) -> Policy:
+                  margins=(0.0, 0.1, 0.2, 0.3), review_budget: float = 0.0) -> Policy:
     """Largest auto-routing share on VALIDATION whose accuracy on auto-routed tickets is
-    >= target. Ties -> the stricter policy."""
+    >= target. Ties -> the stricter policy.
+
+    review_budget: minimum share of validation tickets that must go to human review. A
+    well-fitted model can reach the accuracy target with every ticket, and then nothing would
+    ever be held back - including tickets that belong to no category. The budget raises the
+    confidence threshold to the review_budget-quantile of validation confidence. It is chosen
+    up front as an operating decision (review capacity), not tuned on test or out-of-scope data."""
     y_val = np.asarray(y_val)
     pred = np.array(labels)[probs_val.argmax(axis=1)]
     best, best_cov = Policy(min_confidence=0.99, min_margin=0.3), -1.0
@@ -102,6 +108,12 @@ def choose_policy(y_val, probs_val: np.ndarray, labels, target_accuracy: float =
                 continue
             if (pred[auto] == y_val[auto]).mean() >= target_accuracy and auto.mean() > best_cov + 1e-9:
                 best, best_cov = pol, float(auto.mean())
+    if review_budget > 0:
+        top = probs_val.max(axis=1)
+        floor = float(np.quantile(top, review_budget))
+        if floor > best.min_confidence:
+            # keep full precision: confidences of a fitted model sit close to 1.0
+            best = Policy(min_confidence=round(floor, 4), min_margin=best.min_margin)
     return best
 
 

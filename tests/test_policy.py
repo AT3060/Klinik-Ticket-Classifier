@@ -54,3 +54,18 @@ def test_batch_keeps_order_and_skips_empty():
 def test_softmax_rows_sum_to_one():
     s = softmax(np.array([[1.0, 2.0, 3.0], [0.0, 0.0, 0.0]]))
     assert np.allclose(s.sum(axis=1), 1.0)
+
+
+def test_review_budget_holds_back_least_confident_share():
+    import numpy as np
+    from ktc.evaluation import choose_policy, decide
+    labels = ["A", "B"]
+    rng = np.random.default_rng(0)
+    top = np.sort(rng.uniform(0.9, 1.0, 100))
+    probs = np.stack([top, 1 - top], axis=1)
+    y = ["A"] * 100                                   # all correct -> accuracy target always met
+    loose = choose_policy(y, probs, labels, 0.97)
+    assert decide(probs, loose).mean() == 1.0        # without a budget everything is auto-routed
+    strict = choose_policy(y, probs, labels, 0.97, review_budget=0.10)
+    share_review = 1 - decide(probs, strict).mean()
+    assert 0.08 <= share_review <= 0.12

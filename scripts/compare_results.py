@@ -24,7 +24,7 @@ def main() -> None:
          "|---|---|---|---|---|---|---|---|"]
 
     def row(name, cv_mean, cv_sd, s):
-        pol, rel = s.get("policy") or s.get("test_policy") or {}, s.get("reliability", {})
+        pol, rel = s.get("test_policy") or s.get("policy") or {}, s.get("reliability", {})
         cv = f"{cv_mean:.3f} ± {cv_sd:.3f}" if cv_mean is not None else "–"
         L.append(f"| {name} | {cv} | {s['test_macro_f1']:.3f} {ci(s.get('test_macro_f1_ci95'))} | "
                  f"{s['test_accuracy']:.3f} | {pol.get('auto_rate', 0):.0%} | {pol.get('accuracy_on_auto')} | "
